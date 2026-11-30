@@ -1,0 +1,50 @@
+name: Correction
+description: Report a factual error, broken link, or misattributed excerpt.
+title: "[Correction]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve accuracy. Please include a source for the
+        correct information. Do not include personal details about private
+        individuals. Safety-related requests are prioritized.
+  - type: input
+    id: page
+    attributes:
+      label: Country or page
+      description: Which page or country entry is affected?
+      placeholder: e.g. Nigeria, FAQ, About
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What is wrong
+      description: Quote the claim or describe the error.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed correction
+      description: What should it say instead?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: A public source that supports the correction.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: Urgency
+      options:
+        - Normal
+        - Safety-related (risk to a person or community)
+        - Legal or removal request
+    validations:
+      required: true

@@ -103,6 +103,7 @@ PAGE = """\
       </section>
       {archive_notes}
       {recent_incidents}
+      <p class="provenance-note">Historical and modern summaries are curated from the cited sources. Scores, excerpts, and incident samples are fetched automatically from the named public sources; severity bands are set by the maintainer. See <a href="/persecutio/about.html#governance-methodology">methodology and governance</a>.</p>
       <section>
         <h2>All References</h2>
         <ul>
@@ -112,12 +113,55 @@ PAGE = """\
     </div>
   </main>
   <footer class="site-footer">
-    <p id="data-updated">Loading data freshness…</p>
+    <p id="data-updated">Data updated {updated_label}</p>
     <div id="data-sources" class="site-footer__sources" hidden></div>
   </footer>
   <button id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
   <script src="../assets/js/sources.js" defer data-meta="../assets/data/meta.json"></script>
   <script src="../assets/js/back-to-top.js" defer></script>
+</body>
+</html>
+"""
+
+BROWSE = """\
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b132b" />
+  <title>All countries | Christian Persecution World Map</title>
+  <link rel="icon" href="/persecutio/assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'self'; object-src 'none'; frame-ancestors 'none'" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="/persecutio/index.html">Christian Persecution World Map</a>
+      <nav>
+        <a href="/persecutio/index.html">Map</a>
+        <a href="/persecutio/faq.html">FAQ</a>
+        <a href="/persecutio/act.html">Act</a>
+        <a href="/persecutio/about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <div class="card">
+      <article class="post">
+        <h1>All countries</h1>
+        <p>Plain-text list of every tracked country. This page does not require JavaScript.
+        Data updated {updated_label}. See <a href="/persecutio/about.html#governance-methodology">methodology and governance</a>.</p>
+        <ul>
+          {items}
+        </ul>
+        <a class="back-link" href="/persecutio/index.html">&larr; Back to map</a>
+      </article>
+    </div>
+  </main>
 </body>
 </html>
 """
@@ -684,6 +728,7 @@ def main():
         raise SystemExit("data/sources.yml is missing or has no 'sources' mapping")
 
     meta_sources = build_meta_sources(all_sources_lookup, source_statuses)
+    updated_label = data.get("fetched", {}).get("generated_at") or "unknown"
     high_severity = sum(
         1 for c in countries if isinstance(c, dict) and c.get("status") in HIGH_SEVERITY_STATUSES
     )
@@ -748,9 +793,29 @@ def main():
             data_fields=render_data_fields(c),
             archive_notes=render_archive_notes(c),
             recent_incidents=render_recent_incidents(c),
+            updated_label=esc(updated_label),
         )
         out_path.write_text(page_html, encoding="utf-8")
         print("wrote", slug)
+
+    browse_rows = []
+    for c in sorted(countries, key=lambda entry: str(entry.get("title", "")).casefold()):
+        status = c.get("status", "")
+        label = LABELS.get(status, status.title() if status else "Unknown")
+        browse_rows.append(
+            f'<li><a href="/persecutio/countries/{esc(c["slug"])}.html">{esc(c["title"])}</a>'
+            f' &mdash; {esc(c.get("persecution_level", ""))} ({esc(label)})</li>'
+        )
+    browse_dir = ROOT / "browse"
+    browse_dir.mkdir(parents=True, exist_ok=True)
+    (browse_dir / "index.html").write_text(
+        BROWSE.format(
+            updated_label=esc(updated_label),
+            items="\n          ".join(browse_rows),
+        ),
+        encoding="utf-8",
+    )
+    print("wrote browse/index.html")
 
     geo = {
         "type": "FeatureCollection",
