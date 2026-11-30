@@ -139,6 +139,7 @@ jobs:
             data/sources.yml \
             assets/data/ \
             countries/ \
+            browse/ \
             index.html \
             about.html \
             faq.html \
@@ -156,7 +157,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html about.html faq.html act.html LICENSE _site/
-          cp -R countries assets _site/
+          cp -R countries browse assets _site/
           touch _site/.nojekyll
           # Do not publish scrape caches, scripts, tests, or local backups
           find _site/assets -name '*.bak-*' -delete 2>/dev/null || true

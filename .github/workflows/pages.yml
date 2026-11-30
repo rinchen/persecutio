@@ -12,6 +12,7 @@ on:
       - 'faq.html'
       - 'act.html'
       - 'countries/**'
+      - 'browse/**'
       - 'assets/**'
       - 'LICENSE'
       - '.github/workflows/pages.yml'
@@ -35,7 +36,7 @@ jobs:
           set -euo pipefail
           mkdir -p _site
           cp index.html about.html faq.html act.html LICENSE _site/
-          cp -R countries assets _site/
+          cp -R countries browse assets _site/
           touch _site/.nojekyll
           find _site/assets -name '*.bak-*' -delete 2>/dev/null || true
           rm -rf _site/assets/data/fetched 2>/dev/null || true

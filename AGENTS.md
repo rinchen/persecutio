@@ -60,6 +60,10 @@ Christian or religious persons as trafficking / forced-labor / forced-marriage *
 
 ## Pointers
 
+- Governance / decisions / corrections: [GOVERNANCE.md](GOVERNANCE.md), [docs/decisions.md](docs/decisions.md), [docs/corrections.md](docs/corrections.md)
+- Method, provenance, limitations: [METHODOLOGY.md](METHODOLOGY.md)
+- Deployment and security: [DEPLOYMENT.md](DEPLOYMENT.md), [SECURITY.md](SECURITY.md)
+- Contributing: [CONTRIBUTING.md](CONTRIBUTING.md)
 - Source registry: [scripts/source_registry.py](scripts/source_registry.py)
 - Archive terms: [data/archives/NOTICE](data/archives/NOTICE)
 - Used / unused tables: [about.html](about.html)

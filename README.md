@@ -31,8 +31,18 @@ Curated country narratives live in `scripts/collect_data.py` (`COUNTRIES_DATA`, 
 - `assets/data/search.json` — Lunr search index input
 - `assets/data/meta.json` — source status chips for the map footer
 - `countries/*.html` — per-country pages (70, one per registry country)
+- `browse/index.html` — no-JavaScript list of every tracked country
 
 Collect and generate keep the five most recent `.bak-*` snapshots of `data/countries.yml` and the `assets/data/*.json` files. They are gitignored and stripped from the published site.
+
+## Project documentation
+
+- [GOVERNANCE.md](GOVERNANCE.md) — owner and accountability, decision states, review triggers, corrections and appeals, continuity limits.
+- [METHODOLOGY.md](METHODOLOGY.md) — curated vs. automated provenance, severity model, filters, limitations, coverage bias, validation and concordance.
+- [DEPLOYMENT.md](DEPLOYMENT.md) — local build and fork-to-live deployment, secrets, publishing boundaries, troubleshooting, dry-run record.
+- [SECURITY.md](SECURITY.md) — supported version, reporting channel, response targets.
+- [CONTRIBUTING.md](CONTRIBUTING.md) — contribution and review process.
+- [docs/decisions.md](docs/decisions.md), [docs/corrections.md](docs/corrections.md), [docs/cdcf-self-assessment.md](docs/cdcf-self-assessment.md).
 
 ## Sources
 

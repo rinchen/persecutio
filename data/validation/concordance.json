@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-11-30T14:44:17Z",
+  "inputs": "data/countries.yml",
+  "method": "Spearman rank correlation with average ranks for ties",
+  "metricCount": 5,
+  "metrics": [
+    {
+      "id": "band_vs_opendoors_score",
+      "description": "Curated severity band vs Open Doors score",
+      "expectedDirection": "positive",
+      "n": 49,
+      "spearman": 0.546
+    },
+    {
+      "id": "opendoors_vs_freedomhouse",
+      "description": "Open Doors score vs Freedom House PR+CL total",
+      "expectedDirection": "positive",
+      "n": 48,
+      "spearman": 0.466
+    },
+    {
+      "id": "opendoors_vs_vdem",
+      "description": "Open Doors score vs V-Dem freedom of religion (higher = more freedom)",
+      "expectedDirection": "negative",
+      "n": 47,
+      "spearman": -0.429
+    },
+    {
+      "id": "opendoors_vs_ohchr",
+      "description": "Open Doors score vs OHCHR recommendation count",
+      "expectedDirection": "positive",
+      "n": 49,
+      "spearman": -0.312,
+      "note": "OHCHR recommendation counts track review cycles and reporting volume, not persecution severity. An inverse result is a reporting artifact, not evidence of lower harm."
+    },
+    {
+      "id": "opendoors_vs_uscirf_cpc",
+      "description": "Open Doors score vs USCIRF Country of Particular Concern designation (1/0)",
+      "expectedDirection": "positive",
+      "n": 49,
+      "spearman": 0.52
+    }
+  ],
+  "notes": [
+    "Descriptive only: these are not thresholds and do not gate publish.",
+    "Overlap varies by source; n is the number of countries with both values.",
+    "Independent measurement here means a different provider, not a third-party audit."
+  ]
+}
