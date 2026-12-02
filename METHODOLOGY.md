@@ -141,7 +141,7 @@ source-linked reporting.
   |---|---|---|---|---|
   | Curated band vs Open Doors score | 49 | +0.55 | positive | Bands track the primary index |
   | Open Doors vs Freedom House PR+CL | 48 | +0.47 | positive | Independent indexes agree moderately |
-  | Open Doors vs V-Dem FoRB | 47 | −0.43 | negative | Higher freedom ↔ higher OD score, as expected |
+  | Open Doors vs V-Dem FoRB | 47 | −0.43 | negative | Higher freedom ↔ lower OD score, as expected |
   | Open Doors vs USCIRF CPC | 49 | +0.52 | positive | Designations align with severity |
   | Open Doors vs OHCHR recommendations | 49 | −0.31 | positive | Inconclusive: OHCHR counts track review cycles, not harm |
 
