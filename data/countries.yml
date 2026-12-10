@@ -226,11 +226,11 @@ countries:
       title: USCIRF 2023 Annual Report - Afghanistan
       url: https://www.uscirf.gov/countries/afghanistan
       date: '2023'
-    - &id081
+    - &id080
       title: U.S. State Department IRF Report 2023 - Afghanistan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/afghanistan/
       date: '2023'
-    - &id082
+    - &id081
       title: Open Doors WWL 2025 Persecution Dynamics — Afghanistan
       url: https://www.opendoors.org/persecution/reports/Afghanistan-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -254,11 +254,11 @@ countries:
       title: Aid to the Church in Need - Religious Freedom Report 2025
       url: https://acninternational.org/religiousfreedomreport/
       date: '2025'
-    - &id010
+    - &id011
       title: Voice of the Martyrs - Stories
       url: https://www.persecution.com/
       date: '2026'
-    - &id011
+    - &id012
       title: Info Chrétienne - Actualités chrétiennes
       url: https://www.infochretienne.com/
       date: '2026'
@@ -286,8 +286,17 @@ countries:
       armed groups drive this violence. Boko Haram, the Islamic State West Africa
       Province (ISWAP), Fulani ethnic militias, an
     acn_classification: persecution
-    vom_articles: 1
+    vom_articles: 2
     vom_samples:
+    - title: Christian Sentenced to Death
+      url: https://www.persecution.com/stories/christian-sentenced-to-death
+      date: '2026-12-10'
+      description: A Christian in Afghanistan has been sentenced to death for sharing
+        the gospel inside the country. Afghan Christians report that all appeals have
+        failed and that three different courts have confirmed the death sentence.
+        The sentenced man said he is exhausted and worries that the execution could
+        be ca
+      source: Voice of the Martyrs
     - title: Afghan Christians Spread the Gospel
       url: https://www.persecution.com/stories/afghan-christians-spread-the-gospel
       date: '2026-11-26'
@@ -497,6 +506,15 @@ countries:
       rights mechanisms ,  including  treaty bodies  and other  s pecial  procedures  of
       the Human Rights Council .</p>
     recent_incidents:
+    - title: Christian Sentenced to Death
+      url: https://www.persecution.com/stories/christian-sentenced-to-death
+      date: '2026-12-10'
+      description: A Christian in Afghanistan has been sentenced to death for sharing
+        the gospel inside the country. Afghan Christians report that all appeals have
+        failed and that three different courts have confirmed the death sentence.
+        The sentenced man said he is exhausted and worries that the execution could
+        be ca
+      source: Voice of the Martyrs
     - title: 'Afghanistan : l’effacement des femmes, une double peine pour les chrétiennes'
       url: https://www.infochretienne.com/articles/afghanistan-leffacement-des-femmes-une-double-peine-pour-les-chretiennes
       date: '2026-12-08'
@@ -580,9 +598,9 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
+    - icc2026
     - releaseintl
-    - chinaaid
-    - hrwf
+    - hrw
     - ohchr2024
     - vdem2025forb
   pew_slug: china
@@ -1092,9 +1110,9 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
+    - icc2026
     - releaseintl
-    - chinaaid
-    - hrwf
+    - hrw
     - ohchr2024
     - vdem2025forb
     sources:
@@ -1107,11 +1125,11 @@ countries:
       title: USCIRF 2023 Annual Report - China
       url: https://www.uscirf.gov/countries/china
       date: '2023'
-    - &id083
+    - &id082
       title: U.S. State Department IRF Report 2023 - China
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/china/
       date: '2023'
-    - &id084
+    - &id083
       title: Open Doors WWL 2025 Persecution Dynamics — China
       url: https://www.opendoors.org/persecution/reports/China-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -1121,16 +1139,16 @@ countries:
     - *id005
     - *id006
     - &id009
+      title: International Christian Concern - Global Persecution Reports
+      url: https://www.persecution.org/
+      date: '2026'
+    - &id010
       title: Release International - Serving the Persecuted Church
       url: https://releaseinternational.org/
       date: '2026'
-    - &id018
-      title: ChinaAid - Persecution Monitoring
-      url: https://www.chinaaid.org/
-      date: '2026'
-    - &id014
-      title: Human Rights Without Frontiers
-      url: https://hrwf.eu/
+    - &id013
+      title: Human Rights Watch
+      url: https://www.hrw.org/
       date: '2026'
     - *id007
     - *id008
@@ -1149,6 +1167,16 @@ countries:
       2025, drew international condemnation. The charges were "illegally using information
       networks," a vague offense punish
     acn_classification: persecution
+    icc_articles: 1
+    icc_samples:
+    - title: China Begins Annual Christmas Trials With Long Sentence for Pastor
+      url: https://persecution.org/2026/12/09/china-begins-annual-christmas-trials-with-long-sentence-for-pastor
+      date: '2026-12-09'
+      description: The Chinese Communist Party (CCP) has begun its annual Christmas-season
+        campaign of prosecuting and imprisoning religious leaders and human rights
+        advocates, sentencing a Christian pastor in eastern China to six and a half
+        years in prison. Pastor Huang Yizi, who leads a church in Wenzhou city, Zheji
+      source: International Christian Concern
     releaseintl_articles: 1
     releaseintl_samples:
     - title: Chinese pastor released!
@@ -1157,45 +1185,16 @@ countries:
       description: Chinese Pastor Zhang Shaojie is released from prison. The post
         Chinese pastor released! appeared first on Release International .
       source: Release International
-    chinaaid_articles: 10
-    chinaaid_samples:
-    - title: Chinese Authorities Formally Arrest House Church Leader Over Overseas
-        Christian Training
-      url: https://chinaaid.org/news/chinese-authorities-formally-arrest-house-church-leader-over-overseas-christian-training/?utm_source=rss&utm_medium=rss&utm_campaign=chinese-authorities-formally-arrest-house-church-leader-over-overseas-christian-training
-      date: '2026-12-09'
-      description: (JIANGXI, CHINA — Dec. 9, 2026) Chinese authorities have formally
-        arrested house church leader Ding Xing’an in southeastern China, despite appeals
-        from his family and defense attorneys, in a case stemming from his participation
-        in overseas Christian training. An official arrest notice issued Nov. 24
-      source: ChinaAid
-    - title: Chinese pastor Huang Yizi sentenced to over 6 years in prison for distributing
-        Bible audio players
-      url: https://chinaaid.org/news/chinese-pastor-huang-yizi-sentenced-to-over-6-years-in-prison-for-distributing-bible-audio-players/?utm_source=rss&utm_medium=rss&utm_campaign=chinese-pastor-huang-yizi-sentenced-to-over-6-years-in-prison-for-distributing-bible-audio-players
-      date: '2026-12-08'
-      description: (ZHEJIANG, CHINA — Dec. 8, 2026) A prominent Christian pastor in
-        eastern China who has long opposed government restrictions on religious freedom
-        was sentenced Tuesday to six years and six months in prison in a case involving
-        the distribution of Bible audio players. After repeated delays and more tha
-      source: ChinaAid
-    - title: Chinese pastor and deacon sentenced to prison over house church sermons
-      url: https://chinaaid.org/news/chinese-pastor-and-deacon-sentenced-to-prison-over-house-church-sermons/?utm_source=rss&utm_medium=rss&utm_campaign=chinese-pastor-and-deacon-sentenced-to-prison-over-house-church-sermons
-      date: '2026-12-08'
-      description: (GUANGDONG, CHINA – Dec. 8, 2026) A court in southern China has
-        sentenced a Protestant house church pastor and deacon to prison over the content
-        and online distribution of sermons, using a broadly defined criminal charge
-        frequently employed by authorities to suppress dissent. According to a criminal
-      source: ChinaAid
-    hrwf_articles: 1
-    hrwf_samples:
-    - title: 'CHINA: Religious persecution and issues – Bimonthly Digest November
-        16-30'
-      url: https://hrwf.eu/china-religious-persecution-and-issues-bimonthly-digest-november-16-30-2
-      date: '2026-12-01'
-      description: Religious persecution and issues – Bimonthly Digest November 16-30
-        General 16.11.2026 Sam Brownback gives names and faces to China’s War on faith
-        Bitter Winter The former US Ambassador-at-Large for International Religious
-        Freedom tells the stories of Christians, Tibetan Buddhists, Falun Gong practit
-      source: Human Rights Without Frontiers
+    hrw_articles: 1
+    hrw_samples:
+    - title: 'China: New Xinjiang Rules Entrench Ideological Control'
+      url: https://www.hrw.org/news/2026/12/10/china-new-xinjiang-rules-entrench-ideological-control
+      date: '2026-12-10'
+      description: Click to expand Image The entrance to the Peyzawat Bilingual High
+        School with a sign that reads "Entering school grounds, please speak Mandarin,”
+        in China's Xinjiang region, August 31, 2018. © 2018 Ng Han Guan/AP Photo (Tokyo)
+        – The Chinese government’s new regulations in Xinjiang codify policies th
+      source: Human Rights Watch
     uscirf_designation: CPC
     uscirf_key_findings:
     - Religious communities in China face persecution when they refuse to submit to
@@ -1245,107 +1244,22 @@ countries:
       law, including agreements on the protection of international trade and investment
       and on mutual enforcement of judicial decisions.</p>
     recent_incidents:
-    - title: Chinese Authorities Formally Arrest House Church Leader Over Overseas
-        Christian Training
-      url: https://chinaaid.org/news/chinese-authorities-formally-arrest-house-church-leader-over-overseas-christian-training/?utm_source=rss&utm_medium=rss&utm_campaign=chinese-authorities-formally-arrest-house-church-leader-over-overseas-christian-training
+    - title: 'China: New Xinjiang Rules Entrench Ideological Control'
+      url: https://www.hrw.org/news/2026/12/10/china-new-xinjiang-rules-entrench-ideological-control
+      date: '2026-12-10'
+      description: Click to expand Image The entrance to the Peyzawat Bilingual High
+        School with a sign that reads "Entering school grounds, please speak Mandarin,”
+        in China's Xinjiang region, August 31, 2018. © 2018 Ng Han Guan/AP Photo (Tokyo)
+        – The Chinese government’s new regulations in Xinjiang codify policies th
+      source: Human Rights Watch
+    - title: China Begins Annual Christmas Trials With Long Sentence for Pastor
+      url: https://persecution.org/2026/12/09/china-begins-annual-christmas-trials-with-long-sentence-for-pastor
       date: '2026-12-09'
-      description: (JIANGXI, CHINA — Dec. 9, 2026) Chinese authorities have formally
-        arrested house church leader Ding Xing’an in southeastern China, despite appeals
-        from his family and defense attorneys, in a case stemming from his participation
-        in overseas Christian training. An official arrest notice issued Nov. 24
-      source: ChinaAid
-    - title: Chinese pastor Huang Yizi sentenced to over 6 years in prison for distributing
-        Bible audio players
-      url: https://chinaaid.org/news/chinese-pastor-huang-yizi-sentenced-to-over-6-years-in-prison-for-distributing-bible-audio-players/?utm_source=rss&utm_medium=rss&utm_campaign=chinese-pastor-huang-yizi-sentenced-to-over-6-years-in-prison-for-distributing-bible-audio-players
-      date: '2026-12-08'
-      description: (ZHEJIANG, CHINA — Dec. 8, 2026) A prominent Christian pastor in
-        eastern China who has long opposed government restrictions on religious freedom
-        was sentenced Tuesday to six years and six months in prison in a case involving
-        the distribution of Bible audio players. After repeated delays and more tha
-      source: ChinaAid
-    - title: Chinese pastor and deacon sentenced to prison over house church sermons
-      url: https://chinaaid.org/news/chinese-pastor-and-deacon-sentenced-to-prison-over-house-church-sermons/?utm_source=rss&utm_medium=rss&utm_campaign=chinese-pastor-and-deacon-sentenced-to-prison-over-house-church-sermons
-      date: '2026-12-08'
-      description: (GUANGDONG, CHINA – Dec. 8, 2026) A court in southern China has
-        sentenced a Protestant house church pastor and deacon to prison over the content
-        and online distribution of sermons, using a broadly defined criminal charge
-        frequently employed by authorities to suppress dissent. According to a criminal
-      source: ChinaAid
-    - title: Beijing police block house church gatherings, forcibly confine church
-        elder
-      url: https://chinaaid.org/news/beijing-police-block-house-church-gatherings-forcibly-confine-church-elder/?utm_source=rss&utm_medium=rss&utm_campaign=beijing-police-block-house-church-gatherings-forcibly-confine-church-elder
-      date: '2026-12-04'
-      description: (BEIJING, CHINA — Dec. 4, 2026) Amid continuing restrictions on
-        unregistered churches in China’s capital, police prevented two gatherings
-        of Holy Love Fellowship last week, forcibly removing its leader from his residence
-        and confining him to a hotel. In a Dec. 1 blog post, Elder Xu Yonghai, leader
-        o
-      source: ChinaAid
-    - title: Lawyers challenge Chinese authorities for barring public access to pastors’
-        trials
-      url: https://chinaaid.org/news/lawyers-challenge-chinese-authorities-for-barring-public-access-to-pastors-trials/?utm_source=rss&utm_medium=rss&utm_campaign=lawyers-challenge-chinese-authorities-for-barring-public-access-to-pastors-trials
-      date: '2026-12-04'
-      description: (SHAANXI, CHINA — Dec. 4, 2026) Two Chinese human rights advocates
-        have filed a complaint against a court in northwestern China, alleging that
-        authorities repeatedly and unlawfully prevented them from attending public
-        trials of house church leaders facing fraud charges involving church offerings.
-        In
-      source: ChinaAid
-    - title: Christian woman detained after seven months in hiding in Guangzhou religious
-        books case
-      url: https://chinaaid.org/news/christian-woman-detained-after-seven-months-in-hiding-in-guangzhou-religious-books-case/?utm_source=rss&utm_medium=rss&utm_campaign=christian-woman-detained-after-seven-months-in-hiding-in-guangzhou-religious-books-case
-      date: '2026-12-02'
-      description: (GUANGDONG, CHINA December 2, 2026) Chinese authorities have detained
-        a Christian woman who spent seven months in hiding amid an ongoing investigation
-        in southern China targeting Christians involved in the printing and distribution
-        of religious publications. Yan Jianling, accompanied by a lawyer, re
-      source: ChinaAid
-    - title: 'CHINA: Religious persecution and issues – Bimonthly Digest November
-        16-30'
-      url: https://hrwf.eu/china-religious-persecution-and-issues-bimonthly-digest-november-16-30-2
-      date: '2026-12-01'
-      description: Religious persecution and issues – Bimonthly Digest November 16-30
-        General 16.11.2026 Sam Brownback gives names and faces to China’s War on faith
-        Bitter Winter The former US Ambassador-at-Large for International Religious
-        Freedom tells the stories of Christians, Tibetan Buddhists, Falun Gong practit
-      source: Human Rights Without Frontiers
-    - title: Wife of detained Chinese church leader questions delays in legal defense
-      url: https://chinaaid.org/news/wife-of-detained-chinese-church-leader-questions-delays-in-legal-defense/?utm_source=rss&utm_medium=rss&utm_campaign=wife-of-detained-chinese-church-leader-questions-delays-in-legal-defense
-      date: '2026-11-20'
-      description: (JIANGXI, CHINA — Nov. 20, 2026) — The wife of a detained house
-        church leader in southeastern China is challenging restrictions on his lawyers
-        access in a case reportedly linked to overseas Christian training. Zhang Yanxia
-        said attorneys representing her husband, Ding Xing’an, faced delays meeting
-        h
-      source: ChinaAid
-    - title: China Freedom Alliance calls for U.S. trade policy tied to religious
-        freedom
-      url: https://chinaaid.org/news/china-freedom-alliance-calls-for-u-s-trade-policy-tied-to-religious-freedom/?utm_source=rss&utm_medium=rss&utm_campaign=china-freedom-alliance-calls-for-u-s-trade-policy-tied-to-religious-freedom
-      date: '2026-11-20'
-      description: By Josh Shepherd (Washington, D.C. — November 20, 2026) Former
-        U.S. Sen. Sam Brownback called his vote to grant China permanent normal trade
-        relations “the worst vote I cast while I was in the United States Senate.”
-        Now he wants Congress to reverse that decision and make religious freedom
-        a conditio
-      source: ChinaAid
-    - title: Chinese house church pastor Chang Shun released; another remains jailed
-      url: https://chinaaid.org/news/chinese-house-church-pastor-chang-shun-released-another-remains-jailed/?utm_source=rss&utm_medium=rss&utm_campaign=chinese-house-church-pastor-chang-shun-released-another-remains-jailed
-      date: '2026-11-19'
-      description: (ANHUI PROVINCE, CHINA — Nov. 19, 2026) A Chinese house church
-        pastor imprisoned for organizing religious gatherings outside the government-approved
-        church system was released Wednesday after serving an 18-month sentence. One
-        of two other church leaders convicted alongside him remains behind bars. P
-      source: ChinaAid
-    - title: Chinese mother detained in Thailand faces possible forced return, ChinaAid
-        warns
-      url: https://chinaaid.org/news/chinese-mother-detained-in-thailand-faces-possible-forced-return-chinaaid-warns/?utm_source=rss&utm_medium=rss&utm_campaign=chinese-mother-detained-in-thailand-faces-possible-forced-return-chinaaid-warns
-      date: '2026-11-19'
-      description: '(PHUKET, THAILAND — Nov. 19, 2026) — A Chinese mother who fled
-        religious persecution in her homeland about a decade ago remains detained
-        in southern Thailand, facing possible forced repatriation to China. ChinaAid
-        is urging international intervention, warning that her detention reflects
-        the Chinese '
-      source: ChinaAid
+      description: The Chinese Communist Party (CCP) has begun its annual Christmas-season
+        campaign of prosecuting and imprisoning religious leaders and human rights
+        advocates, sentencing a Christian pastor in eastern China to six and a half
+        years in prison. Pastor Huang Yizi, who leads a church in Wenzhou city, Zheji
+      source: International Christian Concern
     - title: Chinese pastor released!
       url: https://releaseinternational.org/pastorzhangshaojie
       date: '2025-11-17'
@@ -1661,11 +1575,11 @@ countries:
       title: USCIRF 2023 Annual Report - Colombia
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
-    - &id085
+    - &id084
       title: U.S. State Department IRF Report 2023 - Colombia
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/colombia/
       date: '2023'
-    - &id086
+    - &id085
       title: Open Doors WWL 2025 Persecution Dynamics — Colombia
       url: https://www.opendoors.org/persecution/reports/Colombia-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -1673,7 +1587,7 @@ countries:
     - *id003
     - *id004
     - *id006
-    - &id012
+    - &id014
       title: Agenzia Fides - Pontifical Mission Societies News
       url: https://www.fides.org/en
       date: '2026'
@@ -1970,11 +1884,11 @@ countries:
       title: USCIRF 2023 Annual Report - Cuba
       url: https://www.uscirf.gov/countries/cuba
       date: '2023'
-    - &id087
+    - &id086
       title: U.S. State Department IRF Report 2023 - Cuba
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/cuba/
       date: '2023'
-    - &id088
+    - &id087
       title: Open Doors WWL 2025 Persecution Dynamics — Cuba
       url: https://www.opendoors.org/persecution/reports/Cuba-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -2311,11 +2225,11 @@ countries:
       title: USCIRF 2023 Annual Report - Eritrea
       url: https://www.uscirf.gov/countries/eritrea
       date: '2023'
-    - &id089
+    - &id088
       title: U.S. State Department IRF Report 2023 - Eritrea
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/
       date: '2023'
-    - &id090
+    - &id089
       title: Open Doors WWL 2025 Persecution Dynamics — Eritrea
       url: https://www.opendoors.org/persecution/reports/Eritrea-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -2484,6 +2398,7 @@ countries:
     - releaseintl
     - vom2026
     - infochretienne
+    - hrw
     - fides
     - adf
     - ohchr2024
@@ -2788,6 +2703,7 @@ countries:
     - releaseintl
     - vom2026
     - infochretienne
+    - hrw
     - fides
     - adf
     - ohchr2024
@@ -2798,11 +2714,11 @@ countries:
       title: USCIRF 2023 Annual Report - India
       url: https://www.uscirf.gov/countries/india
       date: '2023'
-    - &id091
+    - &id090
       title: U.S. State Department IRF Report 2023 - India
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/india/
       date: '2023'
-    - &id092
+    - &id091
       title: Open Doors WWL 2025 Persecution Dynamics — India
       url: https://www.opendoors.org/persecution/reports/India-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -2811,19 +2727,17 @@ countries:
     - *id004
     - *id005
     - *id006
-    - &id013
+    - &id015
       title: Morning Star News - Christian Persecution Reports
       url: https://morningstarnews.org/
-      date: '2026'
-    - &id015
-      title: International Christian Concern - Global Persecution Reports
-      url: https://www.persecution.org/
       date: '2026'
     - *id009
     - *id010
     - *id011
     - *id012
-    - &id016
+    - *id013
+    - *id014
+    - &id017
       title: ADF International
       url: https://adfinternational.org/
       date: '2026'
@@ -2929,6 +2843,16 @@ countries:
       date: '2026-11-23'
       description: ''
       source: Info Chrétienne
+    hrw_articles: 1
+    hrw_samples:
+    - title: 'India: Anti-Christian Violence on the Rise'
+      url: https://www.hrw.org/news/2026/12/09/india-anti-christian-violence-on-the-rise
+      date: '2026-12-09'
+      description: 'Click to expand Image Members of the Christian community take
+        part in a prayer rally to protest the spread of hatred and persecution of
+        religious believers in Kolkata, India, November 5, 2026. © 2026 Rupak De Chowdhuri/NurPhoto
+        via AP Photo (Tokyo) – Hindu vigilante groups in Indian states ruled by '
+      source: Human Rights Watch
     fides_articles: 1
     fides_samples:
     - title: 'ASIA/INDIA - Bishops and Catholic laity call for referendum on electoral
@@ -3015,6 +2939,14 @@ countries:
       \ employment, healthcare and housing, with a view to creating an empirical basis\
       \ for assessing the equal enjoyment of the rights enshrined in the Convention."
     recent_incidents:
+    - title: 'India: Anti-Christian Violence on the Rise'
+      url: https://www.hrw.org/news/2026/12/09/india-anti-christian-violence-on-the-rise
+      date: '2026-12-09'
+      description: 'Click to expand Image Members of the Christian community take
+        part in a prayer rally to protest the spread of hatred and persecution of
+        religious believers in Kolkata, India, November 5, 2026. © 2026 Rupak De Chowdhuri/NurPhoto
+        via AP Photo (Tokyo) – Hindu vigilante groups in Indian states ruled by '
+      source: Human Rights Watch
     - title: Hindu Mob Threatens to Mutilate Christian Family
       url: https://persecution.org/2026/12/07/hindu-mob-threatens-to-mutilate-christian-family
       date: '2026-12-07'
@@ -3698,18 +3630,18 @@ countries:
       title: USCIRF 2023 Annual Report - Indonesia
       url: https://www.uscirf.gov/countries/indonesia
       date: '2023'
-    - &id093
+    - &id092
       title: U.S. State Department IRF Report 2023 - Indonesia
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/indonesia/
       date: '2023'
-    - &id094
+    - &id093
       title: Open Doors WWL 2025 Persecution Dynamics — Indonesia
       url: https://www.opendoors.org/research-reports/country-dossiers/WWL-2025-Indonesia-Persecution-Dynamics
       date: '2025'
     - *id002
     - *id004
     - *id006
-    - *id013
+    - *id015
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -4037,11 +3969,11 @@ countries:
       title: USCIRF 2023 Annual Report - Iran
       url: https://www.uscirf.gov/countries/iran
       date: '2023'
-    - &id095
+    - &id094
       title: U.S. State Department IRF Report 2023 - Iran
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/iran/
       date: '2023'
-    - &id096
+    - &id095
       title: Open Doors WWL 2025 Persecution Dynamics — Iran
       url: https://www.opendoors.org/persecution/reports/Iran-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -4054,9 +3986,12 @@ countries:
       title: Middle East Concern - News
       url: https://www.meconcern.org/
       date: '2026'
-    - *id009
     - *id010
-    - *id014
+    - *id011
+    - &id023
+      title: Human Rights Without Frontiers
+      url: https://hrwf.eu/
+      date: '2026'
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -4344,7 +4279,6 @@ countries:
     - gcr2026
     - acn2025
     - fides
-    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -4433,7 +4367,6 @@ countries:
     - gcr2026
     - acn2025
     - fides
-    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
@@ -4442,11 +4375,11 @@ countries:
       title: USCIRF 2023 Annual Report - Iraq
       url: https://www.uscirf.gov/countries/iraq
       date: '2023'
-    - &id097
+    - &id096
       title: U.S. State Department IRF Report 2023 - Iraq
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/iraq/
       date: '2023'
-    - &id098
+    - &id097
       title: Open Doors WWL 2025 Persecution Dynamics — Iraq
       url: https://www.opendoors.org/persecution/reports/Iraq-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -4455,11 +4388,7 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id012
-    - &id071
-      title: GDELT Global Database of Events, Language, and Tone
-      url: https://www.gdeltproject.org/
-      date: '2025'
+    - *id014
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -4487,17 +4416,6 @@ countries:
         of Mosul and Akra announced the news on its official Facebook page. On 27
         No
       source: Agenzia Fides
-    gdelt_articles: 1
-    gdelt_samples:
-    - title: Christian Filmmaker Who Fled Persecution In Iraq Warns Of Rising Islamification
-        In U . S .
-      url: https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
-      date: '2026-11-29'
-      description: ''
-      source: GDELT
-    gdelt_recent_articles: 1
-    gdelt_sample_urls:
-    - https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
     uscirf_designation: SWL
     uscirf_key_findings:
     - Iraq’s religious communities face ongoing challenges 11 years after the Islamic
@@ -4584,12 +4502,6 @@ countries:
         of Mosul and Akra announced the news on its official Facebook page. On 27
         No
       source: Agenzia Fides
-    - title: Christian Filmmaker Who Fled Persecution In Iraq Warns Of Rising Islamification
-        In U . S .
-      url: https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
-      date: '2026-11-29'
-      description: ''
-      source: GDELT
     archive_modern_excerpt: The main focus of pressure on Iraqi Christians following
       the territorial losses by the Islamic State group (IS) has been the Shia militias
       backed by Iran. However, IS continued its attacks against civilians, infrastructure
@@ -4777,11 +4689,11 @@ countries:
       title: USCIRF 2023 Annual Report - Laos
       url: https://www.uscirf.gov/countries/laos
       date: '2023'
-    - &id099
+    - &id098
       title: U.S. State Department IRF Report 2023 - Laos
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/laos/
       date: '2023'
-    - &id100
+    - &id099
       title: Open Doors WWL 2025 Persecution Dynamics — Laos
       url: https://www.opendoors.org/persecution/reports/Laos-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -5273,11 +5185,11 @@ countries:
       title: USCIRF 2023 Annual Report - Mexico
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
-    - &id101
+    - &id100
       title: U.S. State Department IRF Report 2023 - Mexico
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/mexico/
       date: '2023'
-    - &id102
+    - &id101
       title: Open Doors WWL 2025 Persecution Dynamics — Mexico
       url: https://www.opendoors.org/persecution/reports/Mexico-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -5384,6 +5296,7 @@ countries:
     - odwwl2026
     - owid2024
     - acn2025
+    - aciprensa
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -5511,6 +5424,7 @@ countries:
     - odwwl2026
     - owid2024
     - acn2025
+    - aciprensa
     - ohchr2024
     - vdem2025forb
     sources:
@@ -5519,11 +5433,11 @@ countries:
       title: USCIRF 2023 Annual Report - Nicaragua
       url: https://www.uscirf.gov/countries/nicaragua
       date: '2023'
-    - &id103
+    - &id102
       title: U.S. State Department IRF Report 2023 - Nicaragua
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/nicaragua/
       date: '2023'
-    - &id104
+    - &id103
       title: Open Doors WWL 2025 Persecution Dynamics — Nicaragua
       url: https://www.opendoors.org/persecution/reports/Nicaragua-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -5531,6 +5445,10 @@ countries:
     - *id003
     - *id004
     - *id006
+    - &id016
+      title: ACI Prensa - Noticias católicas
+      url: https://www.aciprensa.com/
+      date: '2026'
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -5541,6 +5459,16 @@ countries:
     christian_population: 5567748
     christian_percentage: 84.81
     acn_classification: persecution
+    aciprensa_articles: 1
+    aciprensa_samples:
+    - title: Sacerdotes de Nicaragua en el exilio se sienten “olvidados y abandonados”
+        en medio de la persecución
+      url: https://www.ewtnnews.com/es/mundo/america/sacerdotes-nicaragua-exilio-olvidados-persecucion
+      date: '2026-12-10'
+      description: Además, señalaron ejercer su ministerio sacerdotal “después de
+        haber sido arrancados de nuestras parroquias y comunidades y desterrados de
+        nuestro país”.
+      source: ACI Prensa
     uscirf_designation: CPC
     uscirf_key_findings:
     - The Nicaraguan regime continues to enforce a total crackdown on religious organizations.
@@ -5577,6 +5505,15 @@ countries:
       their citizenship.
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1358
+    recent_incidents:
+    - title: Sacerdotes de Nicaragua en el exilio se sienten “olvidados y abandonados”
+        en medio de la persecución
+      url: https://www.ewtnnews.com/es/mundo/america/sacerdotes-nicaragua-exilio-olvidados-persecucion
+      date: '2026-12-10'
+      description: Además, señalaron ejercer su ministerio sacerdotal “después de
+        haber sido arrancados de nuestras parroquias y comunidades y desterrados de
+        nuestro país”.
+      source: ACI Prensa
     archive_modern_excerpt: Under President Ortega, churches and Christians are viewed
       as destabilizing agents, thus making them a target for intimidation, harassment,
       monitoring, legal prosecution, closure and expropriation of many Christian organizations
@@ -5815,11 +5752,11 @@ countries:
       title: USCIRF 2023 Annual Report - Nigeria
       url: https://www.uscirf.gov/countries/nigeria
       date: '2023'
-    - &id105
+    - &id104
       title: U.S. State Department IRF Report 2023 - Nigeria
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/nigeria/
       date: '2023'
-    - &id106
+    - &id105
       title: Open Doors WWL 2025 Persecution Dynamics — Nigeria
       url: https://www.opendoors.org/persecution/reports/Nigeria-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -5828,8 +5765,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id015
-    - *id011
+    - *id009
+    - *id012
     - &id022
       title: Barnabas Aid - Persecuted Church News
       url: https://www.barnabasaid.org/
@@ -5842,12 +5779,9 @@ countries:
       title: Catholic News Agency
       url: https://www.catholicnewsagency.com/
       date: '2026'
-    - &id023
-      title: ACI Prensa - Noticias católicas
-      url: https://www.aciprensa.com/
-      date: '2026'
     - *id016
-    - &id017
+    - *id017
+    - &id018
       title: Jubilee Campaign
       url: https://jubileecampaign.org/
       date: '2026'
@@ -5868,7 +5802,7 @@ countries:
       "name": "What are the main causes of modern Christian persecution?", "acceptedAnswer":
       { "@type": "Answer", "tex'
     acn_classification: persecution
-    icc_articles: 4
+    icc_articles: 3
     icc_samples:
     - title: 98 Christians Buried After Attacks in Nigeria
       url: https://persecution.org/2026/12/07/98-christians-buried-after-attacks-in-nigeria
@@ -5944,7 +5878,7 @@ countries:
       date: ''
       description: ''
       source: Christian Solidarity International
-    cna_articles: 3
+    cna_articles: 2
     cna_samples:
     - title: U.S. State Department condemns slaughter of over 130 Nigerian Christians
       url: https://www.ewtnnews.com/world/us/state-department-condemns-advent-slaughter-of-over-130-nigerian-christians
@@ -5960,14 +5894,6 @@ countries:
       description: A new report issued by the Catholic Church as well as other emergency
         and aid agencies said the humanitarian impact of the attacks is “considerably
         greater” than initially reported.
-      source: Catholic News Agency
-    - title: Gunmen kill at least 80, mostly Christians, in house-to-house attacks
-        in Nigeria’s Plateau state
-      url: https://www.ewtnnews.com/world/africa/gunmen-kill-at-least-80-mostly-christians-in-house-to-house-attacks-in-nigeria-s-plateau-state
-      date: '2026-12-07'
-      description: Local leaders say at least 80 people, most of them Christians,
-        were killed in three days of attacks on Berom villages. Some report up to
-        100 deaths.
       source: Catholic News Agency
     aciprensa_articles: 1
     aciprensa_samples:
@@ -6086,14 +6012,6 @@ countries:
       date: '2026-12-07'
       description: ''
       source: Info Chrétienne
-    - title: Gunmen kill at least 80, mostly Christians, in house-to-house attacks
-        in Nigeria’s Plateau state
-      url: https://www.ewtnnews.com/world/africa/gunmen-kill-at-least-80-mostly-christians-in-house-to-house-attacks-in-nigeria-s-plateau-state
-      date: '2026-12-07'
-      description: Local leaders say at least 80 people, most of them Christians,
-        were killed in three days of attacks on Berom villages. Some report up to
-        100 deaths.
-      source: Catholic News Agency
     - title: 'Nigeria : un village en deuil après une attaque nocturne visant des
         chrétiens'
       url: https://www.infochretienne.com/articles/nigeria-un-village-en-deuil-apres-une-attaque-nocturne-visant-des-chretiens
@@ -6116,15 +6034,6 @@ countries:
         during a Sunday church service in Kurmin Wali community, Chikun Local Government
         Area of Kaduna state, according to church leaders. The Christian Association
         of Nigeria (CAN), Kaduna state chapter, disclosed the abduction on Tu
-      source: International Christian Concern
-    - title: 19-Year-Old Christian Farmer in Nigeria Loses Hand in Attack
-      url: https://persecution.org/2026/11/24/19-year-old-christian-farmer-in-nigeria-loses-hand-in-attack
-      date: '2026-11-24'
-      description: 'A 19-year-old Christian farmer, Jesse Monday, lost one of his
-        hands after suspected Fulani herdsmen attacked three young men working on
-        their farmland in Rewienku Village, Miango District, Bassa Local Government
-        Area of Plateau state, on Monday, Nov. 23. The attack reportedly occurred
-        around 3 p.m. '
       source: International Christian Concern
     - title: 'Nigeria : un rapport alerte sur la hausse des meurtres et des enlèvements'
       url: https://www.infochretienne.com/articles/nigeria-un-rapport-alerte-sur-la-hausse-des-meurtres-et-des-enlevements
@@ -6185,7 +6094,6 @@ countries:
       date: ''
       description: ''
       source: ADF International
-    historical_incidents:
     - title: Press Release October 19, 2026 Nigerian Christian mother acquitted of
         “blasphemy” charges receives First Step Forum Shahbaz Bhatti Freedom Award
         Read More
@@ -6200,6 +6108,7 @@ countries:
       date: ''
       description: ''
       source: ADF International
+    historical_incidents:
     - title: Press Release August 27, 2026 Nigerian Journalist Cleared of Criminal
         Defamation Charges After Reporting on Christian Persecution Read More
       url: https://adfinternational.org/news/nigerian-journalist-cleared-of-criminal-defamation-charges-after-reporting-on-christian-persecution
@@ -6518,11 +6427,11 @@ countries:
       title: USCIRF 2023 Annual Report - North Korea
       url: https://www.uscirf.gov/countries/north-korea
       date: '2023'
-    - &id107
+    - &id106
       title: U.S. State Department IRF Report 2023 - North Korea
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/north-korea/
       date: '2023'
-    - &id108
+    - &id107
       title: Open Doors WWL 2025 Persecution Dynamics — North Korea
       url: https://www.opendoors.org/persecution/reports/North-Korea-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -6531,7 +6440,7 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id011
+    - *id012
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -6856,11 +6765,11 @@ countries:
       title: USCIRF 2023 Annual Report - Pakistan
       url: https://www.uscirf.gov/countries/pakistan
       date: '2023'
-    - &id109
+    - &id108
       title: U.S. State Department IRF Report 2023 - Pakistan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/pakistan/
       date: '2023'
-    - &id110
+    - &id109
       title: Open Doors WWL 2025 Persecution Dynamics — Pakistan
       url: https://www.opendoors.org/persecution/reports/Pakistan-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -6869,13 +6778,13 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id013
-    - &id025
+    - *id015
+    - &id026
       title: Bitter Winter - Religious Liberty and Human Rights
       url: https://bitterwinter.org/
       date: '2026'
-    - *id016
     - *id017
+    - *id018
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -6893,8 +6802,16 @@ countries:
       "What are the main causes of modern Christian persecution?", "acceptedAnswer":
       { "@type": "Answer", "text": "Islam'
     acn_classification: persecution
-    morningstarnews_articles: 1
+    morningstarnews_articles: 2
     morningstarnews_samples:
+    - title: Marriage Age Legislation Approved in Province in Pakistan
+      url: https://morningstarnews.org/2026/12/marriage-age-legislation-approved-in-province-in-pakistan
+      date: '2026-12-10'
+      description: 'LAHORE, Pakistan (Christian Daily International Morning Star News)
+        – Khyber Pakhtunkhwa, Pakistan’s only province where girls can legally marry
+        at 16, is set to raise its minimum marriage age to 18 under a draft ordinance
+        in an effort to protect against forced early marriages. The legislation would '
+      source: Morning Star News
     - title: Harsher Blasphemy Law Resolution Passed in Punjab, Pakistan
       url: https://morningstarnews.org/2026/11/harsher-blasphemy-law-resolution-passed-in-punjab-pakistan
       date: '2026-11-25'
@@ -7056,6 +6973,14 @@ countries:
       \ and in practice and that no arbitrary detention, enforced disappearance or\
       \ extrajudicial killing is carried out under the guise of countering terrorism."
     recent_incidents:
+    - title: Marriage Age Legislation Approved in Province in Pakistan
+      url: https://morningstarnews.org/2026/12/marriage-age-legislation-approved-in-province-in-pakistan
+      date: '2026-12-10'
+      description: 'LAHORE, Pakistan (Christian Daily International Morning Star News)
+        – Khyber Pakhtunkhwa, Pakistan’s only province where girls can legally marry
+        at 16, is set to raise its minimum marriage age to 18 under a draft ordinance
+        in an effort to protect against forced early marriages. The legislation would '
+      source: Morning Star News
     - title: 'Pakistan: How Many More Christian Lives Must Be Lost Before the Government
         Acts?'
       url: https://bitterwinter.org/pakistan-how-many-more-christian-lives-must-be-lost-before-the-government-acts
@@ -7415,11 +7340,11 @@ countries:
       title: USCIRF 2023 Annual Report - Saudi Arabia
       url: https://www.uscirf.gov/countries/saudi-arabia
       date: '2023'
-    - &id111
+    - &id110
       title: U.S. State Department IRF Report 2023 - Saudi Arabia
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/saudi-arabia/
       date: '2023'
-    - &id112
+    - &id111
       title: Open Doors WWL 2025 Persecution Dynamics — Saudi Arabia
       url: https://www.opendoors.org/persecution/reports/Saudi-Arabia-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -7810,11 +7735,11 @@ countries:
       title: USCIRF 2023 Annual Report - Somalia
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
-    - &id113
+    - &id112
       title: U.S. State Department IRF Report 2023 - Somalia
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/somalia/
       date: '2023'
-    - &id114
+    - &id113
       title: Open Doors WWL 2025 Persecution Dynamics — Somalia
       url: https://www.opendoors.org/persecution/reports/Somalia-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -7823,7 +7748,7 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id013
+    - *id015
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -8120,11 +8045,11 @@ countries:
       title: USCIRF 2023 Annual Report - Syria
       url: https://www.uscirf.gov/countries/syria
       date: '2023'
-    - &id115
+    - &id114
       title: U.S. State Department IRF Report 2023 - Syria
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/syria/
       date: '2023'
-    - &id116
+    - &id115
       title: Open Doors WWL 2025 Persecution Dynamics — Syria
       url: https://www.opendoors.org/persecution/reports/Syria-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -8133,8 +8058,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id011
-    - *id016
+    - *id012
+    - *id017
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -8428,18 +8353,18 @@ countries:
       title: USCIRF 2023 Annual Report - Vietnam
       url: https://www.uscirf.gov/countries/vietnam
       date: '2023'
-    - &id117
+    - &id116
       title: U.S. State Department IRF Report 2023 - Vietnam
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/vietnam/
       date: '2023'
-    - &id118
+    - &id117
       title: Open Doors WWL 2025 Persecution Dynamics — Vietnam
       url: https://www.opendoors.org/persecution/reports/Vietnam-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
     - *id002
     - *id004
     - *id006
-    - *id012
+    - *id014
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -8709,11 +8634,11 @@ countries:
       title: USCIRF 2023 Annual Report - Yemen
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
-    - &id119
+    - &id118
       title: U.S. State Department IRF Report 2023 - Yemen
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/yemen/
       date: '2023'
-    - &id120
+    - &id119
       title: Open Doors WWL 2025 Persecution Dynamics — Yemen
       url: https://www.opendoors.org/persecution/reports/Yemen-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -8838,11 +8763,11 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - chinaaid
     - hrw
     - csi
     - cna
     - adf
+    - wea
     - jubilee
     - ohchr2024
     - vdem2025forb
@@ -9763,11 +9688,11 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - chinaaid
     - hrw
     - csi
     - cna
     - adf
+    - wea
     - jubilee
     - ohchr2024
     - vdem2025forb
@@ -9784,15 +9709,15 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id018
-    - &id026
-      title: Human Rights Watch
-      url: https://www.hrw.org/
-      date: '2026'
+    - *id013
     - *id019
     - *id020
-    - *id016
     - *id017
+    - &id024
+      title: World Evangelical Alliance - Religious Liberty
+      url: https://worldea.org/
+      date: '2026'
+    - *id018
     - *id007
     - *id008
     freedom_house_status: Free
@@ -9808,18 +9733,6 @@ countries:
       score surged from 7 to 16.1 out of a possible 16.7, and its overall persecution
       score jumped 12 points to 90. The worst
     acn_classification: unclassified
-    chinaaid_articles: 1
-    chinaaid_samples:
-    - title: China Freedom Alliance calls for U.S. trade policy tied to religious
-        freedom
-      url: https://chinaaid.org/news/china-freedom-alliance-calls-for-u-s-trade-policy-tied-to-religious-freedom/?utm_source=rss&utm_medium=rss&utm_campaign=china-freedom-alliance-calls-for-u-s-trade-policy-tied-to-religious-freedom
-      date: '2026-11-20'
-      description: By Josh Shepherd (Washington, D.C. — November 20, 2026) Former
-        U.S. Sen. Sam Brownback called his vote to grant China permanent normal trade
-        relations “the worst vote I cast while I was in the United States Senate.”
-        Now he wants Congress to reverse that decision and make religious freedom
-        a conditio
-      source: ChinaAid
     hrw_articles: 1
     hrw_samples:
     - title: 'US: Excessive Force by ICE as Arrests Mount'
@@ -9849,8 +9762,16 @@ countries:
       date: ''
       description: ''
       source: Christian Solidarity International
-    cna_articles: 2
+    cna_articles: 3
     cna_samples:
+    - title: U.S. Supreme Court justices press lawyer over Ohio city’s threat to halt
+        prayer gathering
+      url: https://www.ewtnnews.com/world/us/supreme-court-justices-press-lawyer-over-city-threat-to-halt-prayer-gathering
+      date: '2026-12-09'
+      description: The U.S. Supreme Court will determine whether a Jewish man can
+        sue a city for allegedly halting a prayer gathering. America’s Catholic bishops
+        have asked the court to rule in favor of a right to sue.
+      source: Catholic News Agency
     - title: U.S. State Department condemns slaughter of over 130 Nigerian Christians
       url: https://www.ewtnnews.com/world/us/state-department-condemns-advent-slaughter-of-over-130-nigerian-christians
       date: '2026-12-08'
@@ -9887,6 +9808,17 @@ countries:
       date: ''
       description: ''
       source: ADF International
+    wea_articles: 1
+    wea_samples:
+    - title: Open Doors US presents four-year global petition to United Nations
+      url: https://worldea.org/open-doors-arise-africa-petition-un
+      date: '2026-12-10'
+      description: Over one million people commit to advocate against persecution
+        in Africa NEW YORK — This week, the World Evangelical Alliance (WEA) welcomed
+        Open Doors US to present the United Nations with its Arise Africa petition
+        marking the culmination of a four-year global campaign. The petition holds
+        over 1.04
+      source: WEA
     jubilee_articles: 1
     jubilee_samples:
     - title: Calls for US Congress to End Impunity Surrounding Forced Religious Conversions
@@ -9900,6 +9832,23 @@ countries:
       source: Jubilee Campaign
     ohchr_recommendation_count: 2030
     recent_incidents:
+    - title: Open Doors US presents four-year global petition to United Nations
+      url: https://worldea.org/open-doors-arise-africa-petition-un
+      date: '2026-12-10'
+      description: Over one million people commit to advocate against persecution
+        in Africa NEW YORK — This week, the World Evangelical Alliance (WEA) welcomed
+        Open Doors US to present the United Nations with its Arise Africa petition
+        marking the culmination of a four-year global campaign. The petition holds
+        over 1.04
+      source: WEA
+    - title: U.S. Supreme Court justices press lawyer over Ohio city’s threat to halt
+        prayer gathering
+      url: https://www.ewtnnews.com/world/us/supreme-court-justices-press-lawyer-over-city-threat-to-halt-prayer-gathering
+      date: '2026-12-09'
+      description: The U.S. Supreme Court will determine whether a Jewish man can
+        sue a city for allegedly halting a prayer gathering. America’s Catholic bishops
+        have asked the court to rule in favor of a right to sue.
+      source: Catholic News Agency
     - title: 'US: Excessive Force by ICE as Arrests Mount'
       url: https://www.hrw.org/news/2026/12/08/us-excessive-force-by-ice-as-arrests-mount
       date: '2026-12-08'
@@ -9922,16 +9871,6 @@ countries:
         to persecuted Christians through advocacy and policy recommendations as he
         begins the new role.
       source: Catholic News Agency
-    - title: China Freedom Alliance calls for U.S. trade policy tied to religious
-        freedom
-      url: https://chinaaid.org/news/china-freedom-alliance-calls-for-u-s-trade-policy-tied-to-religious-freedom/?utm_source=rss&utm_medium=rss&utm_campaign=china-freedom-alliance-calls-for-u-s-trade-policy-tied-to-religious-freedom
-      date: '2026-11-20'
-      description: By Josh Shepherd (Washington, D.C. — November 20, 2026) Former
-        U.S. Sen. Sam Brownback called his vote to grant China permanent normal trade
-        relations “the worst vote I cast while I was in the United States Senate.”
-        Now he wants Congress to reverse that decision and make religious freedom
-        a conditio
-      source: ChinaAid
     - title: Calls for US Congress to End Impunity Surrounding Forced Religious Conversions
         and Child Marriage in Pakistan
       url: https://jubileecampaign.org/calls-for-us-congress-to-end-impunity-surrounding-forced-religious-conversions-and-child-marriage-in-pakistan
@@ -10499,14 +10438,14 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id121
+    - &id120
       title: U.S. State Department IRF Report 2023 - Brazil
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/brazil/
       date: '2023'
     - *id002
     - *id004
     - *id006
-    - *id016
+    - *id017
     - *id007
     - *id008
     freedom_house_status: Free
@@ -10680,6 +10619,7 @@ countries:
     - owid2024
     - acn2025
     - morningstarnews2026
+    - fides
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -10761,6 +10701,7 @@ countries:
     - owid2024
     - acn2025
     - morningstarnews2026
+    - fides
     - ohchr2024
     - vdem2025forb
     sources:
@@ -10768,18 +10709,19 @@ countries:
       title: USCIRF 2023 Annual Report - Uganda
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
-    - &id122
+    - &id121
       title: U.S. State Department IRF Report 2023 - Uganda
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/uganda/
       date: '2023'
-    - &id123
+    - &id122
       title: Open Doors WWL 2025 Persecution Dynamics — Uganda
       url: https://www.opendoors.org/research-reports/country-dossiers/WWL-2025-Uganda-Persecution-Dynamics
       date: '2025'
     - *id002
     - *id004
     - *id006
-    - *id013
+    - *id015
+    - *id014
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -10808,6 +10750,16 @@ countries:
         Musede, 32, of Kaliro Town Council, drowned after five Muslims threw him into
         Lake '
       source: Morning Star News
+    fides_articles: 1
+    fides_samples:
+    - title: AFRICA/MALAWI - Appointment of coadjutor bishop of Chikwawa
+      url: https://www.fides.org/en/news/78526-AFRICA_MALAWI_Appointment_of_coadjutor_bishop_of_Chikwawa
+      date: '2026-12-08'
+      description: Vatican City - The Holy Father has appointed the Reverend Fr. James
+        Milward Kasitomu, M.C.C.J., until now episcopal vicar for the urban pastoral
+        region of the diocese of Tete, Mozambique, and parish priest of the parish
+        of Santos Mártires de Uganda in Matundo. Msgr. James Milward Kasitomu, M.C.C.J.,
+      source: Agenzia Fides
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/uganda/
     state_dept_executive_summary: The constitution prohibits religious discrimination
       and stipulates there shall be no state religion. It provides for freedom of
@@ -10833,6 +10785,14 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1227
     recent_incidents:
+    - title: AFRICA/MALAWI - Appointment of coadjutor bishop of Chikwawa
+      url: https://www.fides.org/en/news/78526-AFRICA_MALAWI_Appointment_of_coadjutor_bishop_of_Chikwawa
+      date: '2026-12-08'
+      description: Vatican City - The Holy Father has appointed the Reverend Fr. James
+        Milward Kasitomu, M.C.C.J., until now episcopal vicar for the urban pastoral
+        region of the diocese of Tete, Mozambique, and parish priest of the parish
+        of Santos Mártires de Uganda in Matundo. Msgr. James Milward Kasitomu, M.C.C.J.,
+      source: Agenzia Fides
     - title: Sudanese Christian Mother in Uganda Attacked, Threatened
       url: https://morningstarnews.org/2026/12/sudanese-christian-mother-in-uganda-attacked-threatened
       date: '2026-12-07'
@@ -11063,11 +11023,11 @@ countries:
       title: USCIRF 2023 Annual Report - Algeria
       url: https://www.uscirf.gov/countries/algeria
       date: '2023'
-    - &id124
+    - &id123
       title: U.S. State Department IRF Report 2023 - Algeria
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/algeria/
       date: '2023'
-    - &id125
+    - &id124
       title: Open Doors WWL 2025 Persecution Dynamics — Algeria
       url: https://www.opendoors.org/persecution/reports/Algeria-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -11390,11 +11350,11 @@ countries:
       title: USCIRF 2023 Annual Report - Bangladesh
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
-    - &id126
+    - &id125
       title: U.S. State Department IRF Report 2023 - Bangladesh
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/bangladesh/
       date: '2023'
-    - &id127
+    - &id126
       title: Open Doors WWL 2025 Persecution Dynamics — Bangladesh
       url: https://www.opendoors.org/persecution/reports/Bangladesh-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -11717,11 +11677,11 @@ countries:
       title: USCIRF 2023 Annual Report - Central African Republic
       url: https://www.uscirf.gov/countries/central-african-republic
       date: '2023'
-    - &id128
+    - &id127
       title: U.S. State Department IRF Report 2023 - Central African Republic
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/central-african-republic/
       date: '2023'
-    - &id129
+    - &id128
       title: Open Doors WWL 2025 Persecution Dynamics — Central African Republic
       url: https://www.opendoors.org/persecution/reports/CAR-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -11982,11 +11942,11 @@ countries:
       title: USCIRF 2023 Annual Report - Egypt
       url: https://www.uscirf.gov/countries/egypt
       date: '2023'
-    - &id130
+    - &id129
       title: U.S. State Department IRF Report 2023 - Egypt
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/egypt/
       date: '2023'
-    - &id131
+    - &id130
       title: Open Doors WWL 2025 Persecution Dynamics — Egypt
       url: https://www.opendoors.org/persecution/reports/Egypt-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -11994,8 +11954,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id016
     - *id017
+    - *id018
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -12254,7 +12214,7 @@ countries:
       title: USCIRF 2023 Annual Report - Haiti
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
-    - &id132
+    - &id131
       title: U.S. State Department IRF Report 2023 - Haiti
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/haiti/
       date: '2023'
@@ -12494,11 +12454,11 @@ countries:
       title: USCIRF 2023 Annual Report - Libya
       url: https://www.uscirf.gov/countries/libya
       date: '2023'
-    - &id133
+    - &id132
       title: U.S. State Department IRF Report 2023 - Libya
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/libya/
       date: '2023'
-    - &id134
+    - &id133
       title: Open Doors WWL 2025 Persecution Dynamics — Libya
       url: https://www.opendoors.org/persecution/reports/Libya-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -12806,11 +12766,11 @@ countries:
       title: USCIRF 2023 Annual Report - Malaysia
       url: https://www.uscirf.gov/countries/malaysia
       date: '2023'
-    - &id135
+    - &id134
       title: U.S. State Department IRF Report 2023 - Malaysia
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/malaysia/
       date: '2023'
-    - &id136
+    - &id135
       title: Open Doors WWL 2025 Persecution Dynamics — Malaysia
       url: https://www.opendoors.org/research-reports/country-dossiers/WWL-2025-Malaysia-Persecution-Dynamics
       date: '2025'
@@ -13014,6 +12974,7 @@ countries:
     - acn2025
     - vom2026
     - barnabas
+    - fides
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -13182,6 +13143,7 @@ countries:
     - acn2025
     - vom2026
     - barnabas
+    - fides
     - ohchr2024
     - vdem2025forb
     sources:
@@ -13190,11 +13152,11 @@ countries:
       title: USCIRF 2023 Annual Report - Myanmar
       url: https://www.uscirf.gov/countries/burma
       date: '2023'
-    - &id137
+    - &id136
       title: U.S. State Department IRF Report 2023 - Myanmar
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/burma/
       date: '2023'
-    - &id138
+    - &id137
       title: Open Doors WWL 2025 Persecution Dynamics — Myanmar
       url: https://www.opendoors.org/persecution/reports/Myanmar-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -13203,8 +13165,9 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id010
+    - *id011
     - *id022
+    - *id014
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -13241,6 +13204,18 @@ countries:
       date: ''
       description: ''
       source: Barnabas Aid
+    fides_articles: 1
+    fides_samples:
+    - title: 'ASIA/MYANMAR - Advent of prayer and solidarity: Catholic communities
+        stand alongside displaced people'
+      url: https://www.fides.org/en/news/78532-ASIA_MYANMAR_Advent_of_prayer_and_solidarity_Catholic_communities_stand_alongside_displaced_people
+      date: '2026-12-10'
+      description: by Paolo Affatato Yangon – Donations for families in need, assistance
+        for sick children, liturgical celebrations in displacement camps, pastoral
+        visits and prayer initiatives shared by Christian communities. In Myanmar,
+        where the ongoing civil conflict continues to cause suffering and force people
+        t
+      source: Agenzia Fides
     uscirf_designation: CPC
     uscirf_key_findings:
     - Religious freedom conditions in Burma have deteriorated amid the country’s ongoing
@@ -13409,6 +13384,16 @@ countries:
       and include ethnic and religious minorities to reflect the diversity of the
       country.</p>
     recent_incidents:
+    - title: 'ASIA/MYANMAR - Advent of prayer and solidarity: Catholic communities
+        stand alongside displaced people'
+      url: https://www.fides.org/en/news/78532-ASIA_MYANMAR_Advent_of_prayer_and_solidarity_Catholic_communities_stand_alongside_displaced_people
+      date: '2026-12-10'
+      description: by Paolo Affatato Yangon – Donations for families in need, assistance
+        for sick children, liturgical celebrations in displacement camps, pastoral
+        visits and prayer initiatives shared by Christian communities. In Myanmar,
+        where the ongoing civil conflict continues to cause suffering and force people
+        t
+      source: Agenzia Fides
     - title: Pastor Arrested for Sharing the Gospel
       url: https://www.persecution.com/stories/pastor-arrested-for-sharing-the-gospel
       date: '2026-12-03'
@@ -13691,11 +13676,11 @@ countries:
       title: USCIRF 2023 Annual Report - Sudan
       url: https://www.uscirf.gov/countries/sudan
       date: '2023'
-    - &id139
+    - &id138
       title: U.S. State Department IRF Report 2023 - Sudan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/sudan/
       date: '2023'
-    - &id140
+    - &id139
       title: Open Doors WWL 2025 Persecution Dynamics — Sudan
       url: https://www.opendoors.org/persecution/reports/Sudan-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -13704,8 +13689,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id013
     - *id015
+    - *id009
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -13723,7 +13708,7 @@ countries:
       } }, { "@type": "Question", "name": "What are the main causes of modern Christian
       persecution?", "acceptedAnswer": '
     acn_classification: persecution
-    morningstarnews_articles: 3
+    morningstarnews_articles: 2
     morningstarnews_samples:
     - title: Relatives of Deceased Christian in Sudan Receive Death Threats
       url: https://morningstarnews.org/2026/12/relatives-of-deceased-christian-in-sudan-receive-death-threats
@@ -13743,16 +13728,17 @@ countries:
         who fled Sudan in 2016 due to persecution and conflict in the country, was
         at an o
       source: Morning Star News
-    - title: Two Pastors, other Christians Injured in Attack in South Sudan
-      url: https://morningstarnews.org/2026/11/two-pastors-other-christians-injured-in-attack-in-south-sudan
-      date: '2026-11-19'
-      description: 'JUBA, South Sudan (Morning Star News) – Muslim refugees from Sudan
-        on Sunday (Nov. 15) attacked a church service at a refugee camp in South Sudan,
-        leaving two pastors and several congregants injured, according to church sources.
-        After facing death threats earlier this year from refugees from Sudan, '
-      source: Morning Star News
-    icc_articles: 1
+    icc_articles: 2
     icc_samples:
+    - title: Drone Attack Claims More Than 30 Lives in West Kordofan
+      url: https://persecution.org/2026/12/09/drone-attack-claims-more-than-30-lives-in-west-kordofan
+      date: '2026-12-09'
+      description: A drone attack recently killed more than 30 people — 20 of whom
+        were Christians — as they traveled in the Dabab area of West Kordofan, Sudan.
+        The Sudan People’s Liberation Movement-North (SPLM-N), led by Abdelaziz Adam
+        Al-Hilu, has strongly condemned the attack, describing it as a war crime and
+        a gr
+      source: International Christian Concern
     - title: Violence Strikes Worshippers in South Sudan’s Gorom Refugee Camp
       url: https://persecution.org/2026/11/24/violence-strikes-worshippers-in-south-sudans-gorom-refugee-camp
       date: '2026-11-24'
@@ -13807,6 +13793,15 @@ countries:
         of the deceased Hassan Bakhit Hassan, a 96-year-old church elder nicknamed
         Al Jaali '
       source: Morning Star News
+    - title: Drone Attack Claims More Than 30 Lives in West Kordofan
+      url: https://persecution.org/2026/12/09/drone-attack-claims-more-than-30-lives-in-west-kordofan
+      date: '2026-12-09'
+      description: A drone attack recently killed more than 30 people — 20 of whom
+        were Christians — as they traveled in the Dabab area of West Kordofan, Sudan.
+        The Sudan People’s Liberation Movement-North (SPLM-N), led by Abdelaziz Adam
+        Al-Hilu, has strongly condemned the attack, describing it as a war crime and
+        a gr
+      source: International Christian Concern
     - title: Violence Strikes Worshippers in South Sudan’s Gorom Refugee Camp
       url: https://persecution.org/2026/11/24/violence-strikes-worshippers-in-south-sudans-gorom-refugee-camp
       date: '2026-11-24'
@@ -13816,14 +13811,6 @@ countries:
         by Baqir Muhammad Saleh launched a brutal attack. Stones were thrown, sticks
         were
       source: International Christian Concern
-    - title: Two Pastors, other Christians Injured in Attack in South Sudan
-      url: https://morningstarnews.org/2026/11/two-pastors-other-christians-injured-in-attack-in-south-sudan
-      date: '2026-11-19'
-      description: 'JUBA, South Sudan (Morning Star News) – Muslim refugees from Sudan
-        on Sunday (Nov. 15) attacked a church service at a refugee camp in South Sudan,
-        leaving two pastors and several congregants injured, according to church sources.
-        After facing death threats earlier this year from refugees from Sudan, '
-      source: Morning Star News
     archive_modern_excerpt: It was believed that the downfall of the al-Bashir regime
       in April 2019 would lead to an improvement of the situation of Christians. Initially,
       that seemed very likely; the intended reforms by the civilian Transitional Council
@@ -14068,11 +14055,11 @@ countries:
       title: USCIRF 2023 Annual Report - Turkey
       url: https://www.uscirf.gov/countries/turkey
       date: '2023'
-    - &id141
+    - &id140
       title: U.S. State Department IRF Report 2023 - Turkey
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/turkey/
       date: '2023'
-    - &id142
+    - &id141
       title: Open Doors WWL 2025 Persecution Dynamics — Turkey
       url: https://www.opendoors.org/persecution/reports/Turkey-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -14080,9 +14067,9 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id015
+    - *id009
     - *id019
-    - *id016
+    - *id017
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -14506,19 +14493,19 @@ countries:
       title: USCIRF 2023 Annual Report - Venezuela
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
-    - &id143
+    - &id142
       title: U.S. State Department IRF Report 2023 - Venezuela
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/venezuela/
       date: '2023'
-    - &id144
+    - &id143
       title: Open Doors WWL 2025 Persecution Dynamics — Venezuela
       url: https://www.opendoors.org/research-reports/country-dossiers/WWL-2025-Venezuela-Persecution-Dynamics
       date: '2025'
     - *id002
     - *id004
     - *id006
-    - *id012
-    - *id023
+    - *id014
+    - *id016
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -14738,7 +14725,7 @@ countries:
       title: USCIRF 2023 Annual Report - Zimbabwe
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
-    - &id145
+    - &id144
       title: U.S. State Department IRF Report 2023 - Zimbabwe
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/zimbabwe/
       date: '2023'
@@ -15011,11 +14998,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id146
+    - &id145
       title: U.S. State Department IRF Report 2023 - Mali
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/mali/
       date: '2023'
-    - &id147
+    - &id146
       title: Open Doors WWL 2025 Persecution Dynamics — Mali
       url: https://www.opendoors.org/persecution/reports/Mali-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -15275,11 +15262,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id148
+    - &id147
       title: U.S. State Department IRF Report 2023 - Burkina Faso
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/burkina-faso/
       date: '2023'
-    - &id149
+    - &id148
       title: Open Doors WWL 2025 Persecution Dynamics — Burkina Faso
       url: https://www.opendoors.org/persecution/reports/Burkina-Faso-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -15418,11 +15405,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id150
+    - &id149
       title: U.S. State Department IRF Report 2023 - Maldives
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/maldives/
       date: '2023'
-    - &id151
+    - &id150
       title: Open Doors WWL 2025 Persecution Dynamics — Maldives
       url: https://www.opendoors.org/persecution/reports/Maldives-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -15659,11 +15646,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id152
+    - &id151
       title: U.S. State Department IRF Report 2023 - Mauritania
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/mauritania/
       date: '2023'
-    - &id153
+    - &id152
       title: Open Doors WWL 2025 Persecution Dynamics — Mauritania
       url: https://www.opendoors.org/persecution/reports/Mauritania-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -15671,7 +15658,7 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id015
+    - *id009
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -15970,11 +15957,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id154
+    - &id153
       title: U.S. State Department IRF Report 2023 - Morocco
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/morocco/
       date: '2023'
-    - &id155
+    - &id154
       title: Open Doors WWL 2025 Persecution Dynamics — Morocco
       url: https://www.opendoors.org/persecution/reports/Morocco-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -16225,11 +16212,11 @@ countries:
       title: USCIRF 2025 Annual Report - Uzbekistan
       url: https://www.uscirf.gov/countries/uzbekistan
       date: '2025'
-    - &id156
+    - &id155
       title: U.S. State Department IRF Report 2023 - Uzbekistan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/uzbekistan/
       date: '2023'
-    - &id157
+    - &id156
       title: Open Doors WWL 2025 Persecution Dynamics — Uzbekistan
       url: https://www.opendoors.org/persecution/reports/Uzbekistan-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -16487,11 +16474,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id158
+    - &id157
       title: U.S. State Department IRF Report 2023 - Niger
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/niger/
       date: '2023'
-    - &id159
+    - &id158
       title: Open Doors WWL 2025 Persecution Dynamics — Niger
       url: https://www.opendoors.org/persecution/reports/Niger-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -16753,11 +16740,11 @@ countries:
       title: USCIRF 2025 Annual Report - Turkmenistan
       url: https://www.uscirf.gov/countries/turkmenistan
       date: '2025'
-    - &id160
+    - &id159
       title: U.S. State Department IRF Report 2023 - Turkmenistan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/turkmenistan/
       date: '2023'
-    - &id161
+    - &id160
       title: Open Doors WWL 2025 Persecution Dynamics — Turkmenistan
       url: https://www.opendoors.org/persecution/reports/Turkmenistan-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -16996,11 +16983,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id162
+    - &id161
       title: U.S. State Department IRF Report 2023 - Oman
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/oman/
       date: '2023'
-    - &id163
+    - &id162
       title: Open Doors WWL 2025 Persecution Dynamics — Oman
       url: https://www.opendoors.org/persecution/reports/Oman-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -17111,7 +17098,6 @@ countries:
     - owid2024
     - acn2025
     - morningstarnews2026
-    - vom2026
     - barnabas
     - ohchr2024
     - vdem2025forb
@@ -17258,17 +17244,16 @@ countries:
     - owid2024
     - acn2025
     - morningstarnews2026
-    - vom2026
     - barnabas
     - ohchr2024
     - vdem2025forb
     sources:
     - *id001
-    - &id164
+    - &id163
       title: U.S. State Department IRF Report 2023 - Ethiopia
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/ethiopia/
       date: '2023'
-    - &id165
+    - &id164
       title: Open Doors WWL 2025 Persecution Dynamics — Ethiopia
       url: https://www.opendoors.org/persecution/reports/Ethiopia-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -17276,8 +17261,7 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id013
-    - *id010
+    - *id015
     - *id022
     - *id007
     - *id008
@@ -17299,18 +17283,6 @@ countries:
         corruption and mismanagement, area Christians said. Authorities in Dimma District
         (Woreda) of Gambella Region on Nov. 20 detained the Rev. Nimayia Jobi Ochal
       source: Morning Star News
-    vom_articles: 1
-    vom_samples:
-    - title: 'ETHIOPIA: Christian Persecution Not Something We Pray For, But God Uses
-        It'
-      url: https://www.persecution.com/stories/ethiopia-christian-persecution-not-something-we-pray-for-but-god-uses-it
-      date: '2026-11-21'
-      description: As a young man, Pastor Desalegn Abebe was forced out of his family
-        home when he chose to follow Jesus Christ. For many months he lived in the
-        forest, foraging fruit and climbing trees at night to sleep out of reach of
-        wild animals. Despite so much difficulty, Desalegn says he often spent nights
-        in t
-      source: Voice of the Martyrs
     barnabas_articles: 1
     barnabas_samples:
     - title: Sixty Christians Killed by Militants in Oromia, Ethiopia
@@ -17356,16 +17328,6 @@ countries:
         corruption and mismanagement, area Christians said. Authorities in Dimma District
         (Woreda) of Gambella Region on Nov. 20 detained the Rev. Nimayia Jobi Ochal
       source: Morning Star News
-    - title: 'ETHIOPIA: Christian Persecution Not Something We Pray For, But God Uses
-        It'
-      url: https://www.persecution.com/stories/ethiopia-christian-persecution-not-something-we-pray-for-but-god-uses-it
-      date: '2026-11-21'
-      description: As a young man, Pastor Desalegn Abebe was forced out of his family
-        home when he chose to follow Jesus Christ. For many months he lived in the
-        forest, foraging fruit and climbing trees at night to sleep out of reach of
-        wild animals. Despite so much difficulty, Desalegn says he often spent nights
-        in t
-      source: Voice of the Martyrs
     - title: Sixty Christians Killed by Militants in Oromia, Ethiopia
       url: https://www.barnabasaid.org/us/news/sixty-christians-killed-by-militants-in-oromia-ethiopia
       date: ''
@@ -17535,11 +17497,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id166
+    - &id165
       title: U.S. State Department IRF Report 2023 - Tunisia
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/tunisia/
       date: '2023'
-    - &id167
+    - &id166
       title: Open Doors WWL 2025 Persecution Dynamics — Tunisia
       url: https://www.opendoors.org/persecution/reports/Tunisia-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -17938,11 +17900,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id168
+    - &id167
       title: U.S. State Department IRF Report 2023 - Democratic Republic of Congo
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/democratic-republic-of-the-congo/
       date: '2023'
-    - &id169
+    - &id168
       title: Open Doors WWL 2025 Persecution Dynamics — Democratic Republic of Congo
       url: https://www.opendoors.org/persecution/reports/DRC-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -17950,7 +17912,7 @@ countries:
     - *id004
     - *id006
     - *id022
-    - *id016
+    - *id017
     - *id007
     - *id008
     opendoors_ranking: 29
@@ -18150,11 +18112,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id170
+    - &id169
       title: U.S. State Department IRF Report 2023 - Bhutan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/bhutan/
       date: '2023'
-    - &id171
+    - &id170
       title: Open Doors WWL 2025 Persecution Dynamics — Bhutan
       url: https://www.opendoors.org/persecution/reports/Bhutan-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -18452,11 +18414,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id172
+    - &id171
       title: U.S. State Department IRF Report 2023 - Mozambique
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/mozambique/
       date: '2023'
-    - &id173
+    - &id172
       title: Open Doors WWL 2025 Persecution Dynamics — Mozambique
       url: https://www.opendoors.org/persecution/reports/Mozambique-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -18465,8 +18427,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id011
     - *id012
+    - *id014
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -18491,7 +18453,7 @@ countries:
       date: '2026-12-08'
       description: ''
       source: Info Chrétienne
-    fides_articles: 1
+    fides_articles: 2
     fides_samples:
     - title: 'AFRICA/MOZAMBIQUE - Violence in Cabo Delgado: differing figures on the
         humanitarian crisis'
@@ -18501,6 +18463,14 @@ countries:
         show a serious situation, although international organizations report different
         numbers. According to the United Nations, nearly 33,000 people were forced
         to flee their homes by the violence between November 15 and 25. The Interna
+      source: Agenzia Fides
+    - title: AFRICA/MALAWI - Appointment of coadjutor bishop of Chikwawa
+      url: https://www.fides.org/en/news/78526-AFRICA_MALAWI_Appointment_of_coadjutor_bishop_of_Chikwawa
+      date: '2026-12-08'
+      description: Vatican City - The Holy Father has appointed the Reverend Fr. James
+        Milward Kasitomu, M.C.C.J., until now episcopal vicar for the urban pastoral
+        region of the diocese of Tete, Mozambique, and parish priest of the parish
+        of Santos Mártires de Uganda in Matundo. Msgr. James Milward Kasitomu, M.C.C.J.,
       source: Agenzia Fides
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/mozambique/
     state_dept_executive_summary: The constitution provides for the right to practice
@@ -18610,6 +18580,14 @@ countries:
       date: '2026-12-08'
       description: ''
       source: Info Chrétienne
+    - title: AFRICA/MALAWI - Appointment of coadjutor bishop of Chikwawa
+      url: https://www.fides.org/en/news/78526-AFRICA_MALAWI_Appointment_of_coadjutor_bishop_of_Chikwawa
+      date: '2026-12-08'
+      description: Vatican City - The Holy Father has appointed the Reverend Fr. James
+        Milward Kasitomu, M.C.C.J., until now episcopal vicar for the urban pastoral
+        region of the diocese of Tete, Mozambique, and parish priest of the parish
+        of Santos Mártires de Uganda in Matundo. Msgr. James Milward Kasitomu, M.C.C.J.,
+      source: Agenzia Fides
     archive_modern_excerpt: In Mozambique, Christians face a multifaceted web of persecution
       stemming from violent Islamic militants, drug trafficking, government restrictions,
       conflict-related violence and social discrimination. The constitution provides
@@ -18936,11 +18914,11 @@ countries:
       title: USCIRF 2025 Annual Report - Kazakhstan
       url: https://www.uscirf.gov/countries/kazakhstan
       date: '2025'
-    - &id174
+    - &id173
       title: U.S. State Department IRF Report 2023 - Kazakhstan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/kazakhstan/
       date: '2023'
-    - &id175
+    - &id174
       title: Open Doors WWL 2025 Persecution Dynamics — Kazakhstan
       url: https://www.opendoors.org/persecution/reports/Kazakhstan-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -18948,11 +18926,11 @@ countries:
     - *id003
     - *id004
     - *id006
-    - &id024
+    - &id025
       title: Forum 18 - Freedom of Religion or Belief News
       url: https://www.forum18.org/
       date: '2026'
-    - *id014
+    - *id023
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -19235,11 +19213,11 @@ countries:
       title: USCIRF 2025 Annual Report - Tajikistan
       url: https://www.uscirf.gov/countries/tajikistan
       date: '2025'
-    - &id176
+    - &id175
       title: U.S. State Department IRF Report 2023 - Tajikistan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/tajikistan/
       date: '2023'
-    - &id177
+    - &id176
       title: Open Doors WWL 2025 Persecution Dynamics — Tajikistan
       url: https://www.opendoors.org/persecution/reports/Tajikistan-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -19421,15 +19399,15 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id178
+    - &id177
       title: USCIRF Annual Report - Qatar
       url: https://www.uscirf.gov/countries/qatar
       date: '2026'
-    - &id179
+    - &id178
       title: U.S. State Department IRF Report 2023 - Qatar
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/qatar/
       date: '2023'
-    - &id180
+    - &id179
       title: Open Doors WWL 2025 Persecution Dynamics — Qatar
       url: https://www.opendoors.org/persecution/reports/Qatar-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -19678,11 +19656,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id181
+    - &id180
       title: U.S. State Department IRF Report 2023 - Comoros
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/comoros/
       date: '2023'
-    - &id182
+    - &id181
       title: Open Doors WWL 2025 Persecution Dynamics — Comoros
       url: https://www.opendoors.org/persecution/reports/Comoros-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -19951,11 +19929,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id183
+    - &id182
       title: U.S. State Department IRF Report 2023 - Cameroon
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/cameroon/
       date: '2023'
-    - &id184
+    - &id183
       title: Open Doors WWL 2025 Persecution Dynamics — Cameroon
       url: https://www.opendoors.org/persecution/reports/Cameroon-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -20122,11 +20100,11 @@ countries:
     - ohchr2024
     sources:
     - *id001
-    - &id185
+    - &id184
       title: U.S. State Department IRF Report 2023 - Brunei
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/brunei/
       date: '2023'
-    - &id186
+    - &id185
       title: Open Doors WWL 2025 Persecution Dynamics — Brunei
       url: https://www.opendoors.org/persecution/reports/Brunei-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -20231,7 +20209,6 @@ countries:
     - freedomhouse2024
     - odwwl2026
     - owid2024
-    - vom2026
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -20326,7 +20303,6 @@ countries:
     - freedomhouse2024
     - odwwl2026
     - owid2024
-    - vom2026
     - ohchr2024
     - vdem2025forb
     sources:
@@ -20335,18 +20311,17 @@ countries:
       title: USCIRF 2025 Annual Report - Kyrgyzstan
       url: https://www.uscirf.gov/countries/kyrgyzstan
       date: '2025'
-    - &id187
+    - &id186
       title: U.S. State Department IRF Report 2023 - Kyrgyzstan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/kyrgyzstan/
       date: '2023'
-    - &id188
+    - &id187
       title: Open Doors WWL 2025 Persecution Dynamics — Kyrgyzstan
       url: https://www.opendoors.org/persecution/reports/Kyrgyzstan-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
     - *id002
     - *id003
     - *id004
-    - *id010
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -20356,17 +20331,6 @@ countries:
     opendoors_score: 68
     christian_population: 383412
     christian_percentage: 5.75
-    vom_articles: 1
-    vom_samples:
-    - title: Father Threatens to Strangle Son
-      url: https://www.persecution.com/stories/father-threatens-to-strangle-son
-      date: '2026-11-19'
-      description: A Kyrgyz convert has been locked inside his house by his Muslim
-        father, who threatened to kill him. The young adult, Ulan, came to know Christ
-        through relatives, but his conversion greatly angered his father, so Ulan
-        moved to a western country. When he returned to Kyrgyzstan, his father locked
-        him i
-      source: Voice of the Martyrs
     uscirf_designation: SWL
     uscirf_key_findings:
     - Religious freedom conditions in Kyrgyzstan are severely restricted. A 2025 religion
@@ -20513,16 +20477,6 @@ countries:
       is incompatible with the Convention on the Rights of Persons with Disabilities,
       and included a list of &ldquo;medical indications&rdquo;, which particularly
       concern persons with intellectual and psychosocial disabilities.</p>'
-    recent_incidents:
-    - title: Father Threatens to Strangle Son
-      url: https://www.persecution.com/stories/father-threatens-to-strangle-son
-      date: '2026-11-19'
-      description: A Kyrgyz convert has been locked inside his house by his Muslim
-        father, who threatened to kill him. The young adult, Ulan, came to know Christ
-        through relatives, but his conversion greatly angered his father, so Ulan
-        moved to a western country. When he returned to Kyrgyzstan, his father locked
-        him i
-      source: Voice of the Martyrs
     archive_modern_excerpt: The local authorities have considerable power and tend
       to be under the influence of the local Muslim community. This has strong repercussions
       for converts to Christianity. It is the indigenous Christians with a Muslim
@@ -20584,6 +20538,7 @@ countries:
     - acn2025
     - barnabas
     - wea
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -20649,15 +20604,16 @@ countries:
     - acn2025
     - barnabas
     - wea
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
     - *id001
-    - &id189
+    - &id188
       title: U.S. State Department IRF Report 2023 - Jordan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/jordan/
       date: '2023'
-    - &id190
+    - &id189
       title: Open Doors WWL 2025 Persecution Dynamics — Jordan
       url: https://www.opendoors.org/persecution/reports/Jordan-Full_Country_Dossier-ODI-2025.pdf
       date: '2025'
@@ -20666,10 +20622,11 @@ countries:
     - *id004
     - *id006
     - *id022
-    - &id080
-      title: World Evangelical Alliance - Religious Liberty
-      url: https://worldea.org/
-      date: '2026'
+    - *id024
+    - &id071
+      title: GDELT Global Database of Events, Language, and Tone
+      url: https://www.gdeltproject.org/
+      date: '2025'
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -20708,6 +20665,23 @@ countries:
         the attack by masked men that targeted a church funeral in the village of
         Hmoud in the
       source: WEA
+    gdelt_articles: 2
+    gdelt_samples:
+    - title: Jordan highest court confirms death sentences over church massacre |
+        JNS
+      url: https://www.clevelandjewishnews.com/jns/jordan-s-highest-court-confirms-death-sentences-over-church-massacre/article_31823b3a-bc22-54e5-947e-33982cde0879.html
+      date: '2026-11-29'
+      description: ''
+      source: GDELT
+    - title: Death sentences upheld for Jordan church attack shooters
+      url: https://www.jpost.com/middle-east/article-916493
+      date: '2026-11-29'
+      description: ''
+      source: GDELT
+    gdelt_recent_articles: 2
+    gdelt_sample_urls:
+    - https://www.clevelandjewishnews.com/jns/jordan-s-highest-court-confirms-death-sentences-over-church-massacre/article_31823b3a-bc22-54e5-947e-33982cde0879.html
+    - https://www.jpost.com/middle-east/article-916493
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/jordan/
     state_dept_executive_summary: The constitution declares Islam the religion of
       the state but safeguards “the free exercise of all forms of worship and religious
@@ -20738,6 +20712,17 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1525
     recent_incidents:
+    - title: Jordan highest court confirms death sentences over church massacre |
+        JNS
+      url: https://www.clevelandjewishnews.com/jns/jordan-s-highest-court-confirms-death-sentences-over-church-massacre/article_31823b3a-bc22-54e5-947e-33982cde0879.html
+      date: '2026-11-29'
+      description: ''
+      source: GDELT
+    - title: Death sentences upheld for Jordan church attack shooters
+      url: https://www.jpost.com/middle-east/article-916493
+      date: '2026-11-29'
+      description: ''
+      source: GDELT
     - title: WEA delegation lays wreath for Christians killed in Jordan church attack
       url: https://worldea.org/wea-delegation-karak-jordan-church-attack
       date: '2026-11-02'
@@ -22118,20 +22103,20 @@ countries:
       title: USCIRF 2025 Annual Report - Russia
       url: https://www.uscirf.gov/countries/russia
       date: '2025'
-    - &id191
+    - &id190
       title: U.S. State Department IRF Report 2023 - Russia
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/russia/
       date: '2023'
-    - &id192
+    - &id191
       title: Open Doors WWL 2025 Persecution Dynamics — Russia
       url: https://www.opendoors.org/research-reports/country-dossiers/WWL-2025-Russian-Federation-Persecution-Dynamics
       date: '2025'
     - *id002
     - *id004
     - *id006
-    - *id024
     - *id025
-    - *id014
+    - *id026
+    - *id023
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -22427,11 +22412,11 @@ countries:
       title: USCIRF 2025 Annual Report - Azerbaijan
       url: https://www.uscirf.gov/countries/azerbaijan
       date: '2025'
-    - &id193
+    - &id192
       title: U.S. State Department IRF Report 2023 - Azerbaijan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/azerbaijan/
       date: '2023'
-    - &id194
+    - &id193
       title: Open Doors WWL 2025 Persecution Dynamics — Azerbaijan
       url: https://www.opendoors.org/research-reports/country-dossiers/WWL-2025-Azerbaijan-Persecution-Dynamics
       date: '2025'
@@ -22597,11 +22582,11 @@ countries:
       title: USCIRF 2025 Annual Report - Sri Lanka
       url: https://www.uscirf.gov/countries/sri-lanka
       date: '2025'
-    - &id195
+    - &id194
       title: U.S. State Department IRF Report 2023 - Sri Lanka
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/sri-lanka/
       date: '2023'
-    - &id196
+    - &id195
       title: Open Doors WWL 2025 Persecution Dynamics — Sri Lanka
       url: https://www.opendoors.org/research-reports/country-dossiers/WWL-2025-Sri-Lanka-Persecution-Dynamics
       date: '2025'
@@ -22708,7 +22693,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - fides
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -22951,23 +22935,21 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - fides
     - ohchr2024
     - vdem2025forb
     sources:
     - *id001
-    - &id197
+    - &id196
       title: U.S. State Department IRF Report 2023 - Philippines
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/philippines/
       date: '2023'
-    - &id198
+    - &id197
       title: Open Doors WWL 2025 Persecution Dynamics — Philippines
       url: https://www.opendoors.org/research-reports/country-dossiers/WWL-2025-Philippines-Persecution-Dynamics
       date: '2025'
     - *id002
     - *id004
     - *id006
-    - *id012
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -22976,18 +22958,6 @@ countries:
     christian_population: 102510876
     christian_percentage: 91.46
     acn_classification: under_observation
-    fides_articles: 1
-    fides_samples:
-    - title: ASIA/PHILIPPINES - Truth Commission documents more than 8,000 victims
-        of former President Duterte’s “War on Drugs”
-      url: https://www.fides.org/en/news/78509-ASIA_PHILIPPINES_Truth_Commission_documents_more_than_8_000_victims_of_former_President_Duterte_s_War_on_Drugs
-      date: '2026-12-02'
-      description: by Paolo Affatato Manila – “Words can kill. And they have.” This
-        is what Vincentian Father Daniel Franklin Pilario, a Filipino theologian and
-        member of the Truth and Reconciliation Commission, told Agenzia Fides. The
-        Commission was established last May by religious leaders and civil society
-        organiza
-      source: Agenzia Fides
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/philippines/
     state_dept_executive_summary: The constitution provides for the free exercise
       of religion and religious worship and prohibits the establishment of a state
@@ -23050,17 +23020,6 @@ countries:
       powerful economic interests in the country. This has nothing to do with anti-terrorism
       or anti-communism. The gross overreaction to people trying to defend their right
       to a clean, healthy and sustainable environment is totally unacceptable.</p>'
-    recent_incidents:
-    - title: ASIA/PHILIPPINES - Truth Commission documents more than 8,000 victims
-        of former President Duterte’s “War on Drugs”
-      url: https://www.fides.org/en/news/78509-ASIA_PHILIPPINES_Truth_Commission_documents_more_than_8_000_victims_of_former_President_Duterte_s_War_on_Drugs
-      date: '2026-12-02'
-      description: by Paolo Affatato Manila – “Words can kill. And they have.” This
-        is what Vincentian Father Daniel Franklin Pilario, a Filipino theologian and
-        member of the Truth and Reconciliation Commission, told Agenzia Fides. The
-        Commission was established last May by religious leaders and civil society
-        organiza
-      source: Agenzia Fides
     archive_modern_excerpt: The constitution provides for the free exercise of religion
       and religious worship and prohibits the establishment of a state religion. The
       constitution provides for the separation of religion and state, and religious
@@ -23268,11 +23227,11 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id199
+    - &id198
       title: U.S. State Department IRF Report 2023 - Guinea
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/guinea/
       date: '2023'
-    - &id200
+    - &id199
       title: Open Doors WWL 2025 Persecution Dynamics — Guinea
       url: https://www.opendoors.org/research-reports/country-dossiers/WWL-2025-Guinea-Persecution-Dynamics
       date: '2025'
@@ -23363,7 +23322,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - fides
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -23389,27 +23347,25 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - fides
     - ohchr2024
     - vdem2025forb
     sources:
     - *id001
-    - &id201
+    - &id200
       title: USCIRF Annual Report - Bahrain
       url: https://www.uscirf.gov/countries/bahrain
       date: '2026'
-    - &id202
+    - &id201
       title: U.S. State Department IRF Report 2023 - Bahrain
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/bahrain/
       date: '2023'
-    - &id203
+    - &id202
       title: Open Doors WWL 2025 Persecution Dynamics — Bahrain
       url: https://www.opendoors.org/research-reports/country-dossiers/WWL-2025-Bahrain-Persecution-Dynamics
       date: '2025'
     - *id002
     - *id004
     - *id006
-    - *id012
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -23418,18 +23374,6 @@ countries:
     christian_population: 202789
     christian_percentage: 13.67
     acn_classification: discrimination
-    fides_articles: 1
-    fides_samples:
-    - title: 'ASIA/BAHRAIN - Bishop Berardi: “Let us stay awake and prepare to welcome
-        the Lord”'
-      url: https://www.fides.org/en/news/78510-ASIA_BAHRAIN_Bishop_Berardi_Let_us_stay_awake_and_prepare_to_welcome_the_Lord
-      date: '2026-12-03'
-      description: 'Awali – “What I say to you, I say to all: ''Stay awake!''” . These
-        words from the Gospel of Mark are the theme chosen by Bishop Aldo Berardi,
-        O.SS.T., Apostolic Vicar of Northern Arabia, for his 2026 Advent message to
-        the faithful in Bahrain, Kuwait, Qatar and Saudi Arabia. In his message, the
-        Bishop '
-      source: Agenzia Fides
     uscirf_designation: none
     uscirf_key_findings:
     - Religious freedom conditions in Bahrain are mostly stable, trending positive
@@ -23468,17 +23412,6 @@ countries:
       donations, by religious organizations.
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1359
-    recent_incidents:
-    - title: 'ASIA/BAHRAIN - Bishop Berardi: “Let us stay awake and prepare to welcome
-        the Lord”'
-      url: https://www.fides.org/en/news/78510-ASIA_BAHRAIN_Bishop_Berardi_Let_us_stay_awake_and_prepare_to_welcome_the_Lord
-      date: '2026-12-03'
-      description: 'Awali – “What I say to you, I say to all: ''Stay awake!''” . These
-        words from the Gospel of Mark are the theme chosen by Bishop Aldo Berardi,
-        O.SS.T., Apostolic Vicar of Northern Arabia, for his 2026 Advent message to
-        the faithful in Bahrain, Kuwait, Qatar and Saudi Arabia. In his message, the
-        Bishop '
-      source: Agenzia Fides
     archive_modern_excerpt: The constitution declares Islam to be the official religion
       and sharia the principal source for legislation. It provides for freedom of
       conscience, the inviolability of places of worship, and freedom to perform religious
@@ -23642,15 +23575,15 @@ countries:
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/kenya/
       date: '2023'
     - *id003
-    - &id204
+    - &id203
       title: Open Doors WWL 2025 Persecution Dynamics — Kenya
       url: https://www.opendoors.org/research-reports/country-dossiers/WWL-2025-Kenya-Persecution-Dynamics
       date: '2025'
     - *id002
     - *id004
     - *id006
-    - *id015
-    - *id011
+    - *id009
+    - *id012
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -24239,7 +24172,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - hrw
     - ohchr2024
   pew_slug: ''
   metadata:
@@ -24282,7 +24214,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - hrw
     - ohchr2024
     sources:
     - &id068
@@ -24292,7 +24223,6 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id026
     - *id007
     freedom_house_status: Partly Free
     freedom_house_pr: 5
@@ -24300,16 +24230,6 @@ countries:
     christian_population: 1591319
     christian_percentage: 27.91
     acn_classification: under_observation
-    hrw_articles: 1
-    hrw_samples:
-    - title: 'Lebanon: UN Peacekeeper Withdrawal Endangers Civilians'
-      url: https://www.hrw.org/news/2026/12/04/lebanon-un-peacekeeper-withdrawal-endangers-civilians
-      date: '2026-12-04'
-      description: Click to expand Image A convoy of the United Nations Interim Force
-        in Lebanon (UNIFIL), left, heads to Beirut after leaving a UNIFIL base, passing
-        an Israeli-occupied area near the coastal town of Naqoura, southern Lebanon,
-        November 24, 2026. © 2026 Hassan Ammar/AP Photo (Beirut) – The impending exp
-      source: Human Rights Watch
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/lebanon/
     state_dept_executive_summary: The constitution states there shall be “absolute
       freedom of conscience” and provides for the free exercise of religious rites
@@ -24338,15 +24258,6 @@ countries:
       Jesus Christ) said they registered as evangelical Protestants.
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1423
-    recent_incidents:
-    - title: 'Lebanon: UN Peacekeeper Withdrawal Endangers Civilians'
-      url: https://www.hrw.org/news/2026/12/04/lebanon-un-peacekeeper-withdrawal-endangers-civilians
-      date: '2026-12-04'
-      description: Click to expand Image A convoy of the United Nations Interim Force
-        in Lebanon (UNIFIL), left, heads to Beirut after leaving a UNIFIL base, passing
-        an Israeli-occupied area near the coastal town of Naqoura, southern Lebanon,
-        November 24, 2026. © 2026 Hassan Ammar/AP Photo (Beirut) – The impending exp
-      source: Human Rights Watch
     archive_modern_excerpt: The constitution states there shall be “absolute freedom
       of conscience” and provides for the free exercise of religious rites for all
       religious groups provided they do not disturb the public order.
@@ -24653,7 +24564,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - morningstarnews2026
     - icc2026
     - ohchr2024
   pew_slug: ''
@@ -24804,7 +24714,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - morningstarnews2026
     - icc2026
     - ohchr2024
     sources:
@@ -24815,8 +24724,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id013
-    - *id015
+    - *id009
     - *id007
     freedom_house_status: Not Free
     freedom_house_pr: 7
@@ -24824,16 +24732,6 @@ countries:
     christian_population: 6472748
     christian_percentage: 60.5
     acn_classification: under_observation
-    morningstarnews_articles: 1
-    morningstarnews_samples:
-    - title: Two Pastors, other Christians Injured in Attack in South Sudan
-      url: https://morningstarnews.org/2026/11/two-pastors-other-christians-injured-in-attack-in-south-sudan
-      date: '2026-11-19'
-      description: 'JUBA, South Sudan (Morning Star News) – Muslim refugees from Sudan
-        on Sunday (Nov. 15) attacked a church service at a refugee camp in South Sudan,
-        leaving two pastors and several congregants injured, according to church sources.
-        After facing death threats earlier this year from refugees from Sudan, '
-      source: Morning Star News
     icc_articles: 1
     icc_samples:
     - title: Violence Strikes Worshippers in South Sudan’s Gorom Refugee Camp
@@ -24883,14 +24781,6 @@ countries:
         by Baqir Muhammad Saleh launched a brutal attack. Stones were thrown, sticks
         were
       source: International Christian Concern
-    - title: Two Pastors, other Christians Injured in Attack in South Sudan
-      url: https://morningstarnews.org/2026/11/two-pastors-other-christians-injured-in-attack-in-south-sudan
-      date: '2026-11-19'
-      description: 'JUBA, South Sudan (Morning Star News) – Muslim refugees from Sudan
-        on Sunday (Nov. 15) attacked a church service at a refugee camp in South Sudan,
-        leaving two pastors and several congregants injured, according to church sources.
-        After facing death threats earlier this year from refugees from Sudan, '
-      source: Morning Star News
     archive_modern_excerpt: The transitional constitution, effective through February
       2025, provides for separation of religion and state, prohibits religious discrimination,
       and provides religious groups freedom to worship and assemble, organize themselves,
@@ -24972,10 +24862,10 @@ sources:
   uscirf2025turkmenistan: *id077
   uscirf2025uzbekistan: *id078
   uscirf2025tajikistan: *id079
-  morningstarnews2026: *id013
-  infochretienne: *id011
-  fides: *id012
-  aciprensa: *id023
+  morningstarnews2026: *id015
+  infochretienne: *id012
+  fides: *id014
+  aciprensa: *id016
   vid2026:
     title: Violent Incidents Database (IIRF/GCR)
     url: https://iirf.global/vid/
@@ -24986,18 +24876,21 @@ sources:
     title: Christian Solidarity Worldwide - Persecution Reports
     url: https://www.csw.org.uk/
     date: '2026'
-  icc2026: *id015
-  forum18: *id024
+  icc2026: *id009
+  forum18: *id025
   mec: *id021
-  bitterwinter: *id025
-  releaseintl: *id009
-  vom2026: *id010
-  chinaaid: *id018
+  bitterwinter: *id026
+  releaseintl: *id010
+  vom2026: *id011
+  chinaaid:
+    title: ChinaAid - Persecution Monitoring
+    url: https://www.chinaaid.org/
+    date: '2026'
   osce:
     title: OSCE / ODIHR - Freedom of Religion or Belief
     url: https://www.osce.org/odihr/freedom-of-religion-or-belief
     date: '2026'
-  hrw: *id026
+  hrw: *id013
   amnesty:
     title: Amnesty International
     url: https://www.amnesty.org/
@@ -25005,12 +24898,12 @@ sources:
   barnabas: *id022
   csi: *id019
   cna: *id020
-  hrwf: *id014
-  adf: *id016
-  wea: *id080
-  jubilee: *id017
-  statedepartment2023afghanistan: *id081
-  odwwl2025archiveafghanistan: *id082
+  hrwf: *id023
+  adf: *id017
+  wea: *id024
+  jubilee: *id018
+  statedepartment2023afghanistan: *id080
+  odwwl2025archiveafghanistan: *id081
   statedepartment2023archiveafghanistan:
     title: U.S. State Department IRF Report 2023 — Afghanistan
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/afghanistan/
@@ -25020,8 +24913,8 @@ sources:
     url: https://www.uscirf.gov/countries/afghanistan
     date: '2025'
   vdem2025forb: *id008
-  statedepartment2023china: *id083
-  odwwl2025archivechina: *id084
+  statedepartment2023china: *id082
+  odwwl2025archivechina: *id083
   statedepartment2023archivechina:
     title: U.S. State Department IRF Report 2023 — China
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/china/
@@ -25030,14 +24923,14 @@ sources:
     title: USCIRF Country Page — China
     url: https://www.uscirf.gov/countries/china
     date: '2025'
-  statedepartment2023colombia: *id085
-  odwwl2025archivecolombia: *id086
+  statedepartment2023colombia: *id084
+  odwwl2025archivecolombia: *id085
   statedepartment2023archivecolombia:
     title: U.S. State Department IRF Report 2023 — Colombia
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/colombia/
     date: '2023'
-  statedepartment2023cuba: *id087
-  odwwl2025archivecuba: *id088
+  statedepartment2023cuba: *id086
+  odwwl2025archivecuba: *id087
   statedepartment2023archivecuba:
     title: U.S. State Department IRF Report 2023 — Cuba
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/cuba/
@@ -25046,8 +24939,8 @@ sources:
     title: USCIRF Country Page — Cuba
     url: https://www.uscirf.gov/countries/cuba
     date: '2025'
-  statedepartment2023eritrea: *id089
-  odwwl2025archiveeritrea: *id090
+  statedepartment2023eritrea: *id088
+  odwwl2025archiveeritrea: *id089
   statedepartment2023archiveeritrea:
     title: U.S. State Department IRF Report 2023 — Eritrea
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/
@@ -25056,8 +24949,8 @@ sources:
     title: USCIRF Country Page — Eritrea
     url: https://www.uscirf.gov/countries/eritrea
     date: '2025'
-  statedepartment2023india: *id091
-  odwwl2025archiveindia: *id092
+  statedepartment2023india: *id090
+  odwwl2025archiveindia: *id091
   statedepartment2023archiveindia:
     title: U.S. State Department IRF Report 2023 — India
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/india/
@@ -25066,8 +24959,8 @@ sources:
     title: USCIRF Country Page — India
     url: https://www.uscirf.gov/countries/india
     date: '2025'
-  statedepartment2023indonesia: *id093
-  odwwl2025archiveindonesia: *id094
+  statedepartment2023indonesia: *id092
+  odwwl2025archiveindonesia: *id093
   statedepartment2023archiveindonesia:
     title: U.S. State Department IRF Report 2023 — Indonesia
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/indonesia/
@@ -25076,8 +24969,8 @@ sources:
     title: USCIRF Country Page — Indonesia
     url: https://www.uscirf.gov/countries/indonesia
     date: '2025'
-  statedepartment2023iran: *id095
-  odwwl2025archiveiran: *id096
+  statedepartment2023iran: *id094
+  odwwl2025archiveiran: *id095
   statedepartment2023archiveiran:
     title: U.S. State Department IRF Report 2023 — Iran
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/iran/
@@ -25086,8 +24979,8 @@ sources:
     title: USCIRF Country Page — Iran
     url: https://www.uscirf.gov/countries/iran
     date: '2025'
-  statedepartment2023iraq: *id097
-  odwwl2025archiveiraq: *id098
+  statedepartment2023iraq: *id096
+  odwwl2025archiveiraq: *id097
   statedepartment2023archiveiraq:
     title: U.S. State Department IRF Report 2023 — Iraq
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/iraq/
@@ -25096,8 +24989,8 @@ sources:
     title: USCIRF Country Page — Iraq
     url: https://www.uscirf.gov/countries/iraq
     date: '2025'
-  statedepartment2023laos: *id099
-  odwwl2025archivelaos: *id100
+  statedepartment2023laos: *id098
+  odwwl2025archivelaos: *id099
   statedepartment2023archivelaos:
     title: U.S. State Department IRF Report 2023 — Laos
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/laos/
@@ -25106,14 +24999,14 @@ sources:
     title: USCIRF Country Page — Laos
     url: https://www.uscirf.gov/countries/laos
     date: '2025'
-  statedepartment2023mexico: *id101
-  odwwl2025archivemexico: *id102
+  statedepartment2023mexico: *id100
+  odwwl2025archivemexico: *id101
   statedepartment2023archivemexico:
     title: U.S. State Department IRF Report 2023 — Mexico
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/mexico/
     date: '2023'
-  statedepartment2023nicaragua: *id103
-  odwwl2025archivenicaragua: *id104
+  statedepartment2023nicaragua: *id102
+  odwwl2025archivenicaragua: *id103
   statedepartment2023archivenicaragua:
     title: U.S. State Department IRF Report 2023 — Nicaragua
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/nicaragua/
@@ -25122,8 +25015,8 @@ sources:
     title: USCIRF Country Page — Nicaragua
     url: https://www.uscirf.gov/countries/nicaragua
     date: '2025'
-  statedepartment2023nigeria: *id105
-  odwwl2025archivenigeria: *id106
+  statedepartment2023nigeria: *id104
+  odwwl2025archivenigeria: *id105
   statedepartment2023archivenigeria:
     title: U.S. State Department IRF Report 2023 — Nigeria
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/nigeria/
@@ -25132,8 +25025,8 @@ sources:
     title: USCIRF Country Page — Nigeria
     url: https://www.uscirf.gov/countries/nigeria
     date: '2025'
-  statedepartment2023northkorea: *id107
-  odwwl2025archivenorthkorea: *id108
+  statedepartment2023northkorea: *id106
+  odwwl2025archivenorthkorea: *id107
   statedepartment2023archivenorthkorea:
     title: U.S. State Department IRF Report 2023 — North Korea
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/north-korea/
@@ -25142,8 +25035,8 @@ sources:
     title: USCIRF Country Page — North Korea
     url: https://www.uscirf.gov/countries/north-korea
     date: '2025'
-  statedepartment2023pakistan: *id109
-  odwwl2025archivepakistan: *id110
+  statedepartment2023pakistan: *id108
+  odwwl2025archivepakistan: *id109
   statedepartment2023archivepakistan:
     title: U.S. State Department IRF Report 2023 — Pakistan
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/pakistan/
@@ -25152,8 +25045,8 @@ sources:
     title: USCIRF Country Page — Pakistan
     url: https://www.uscirf.gov/countries/pakistan
     date: '2025'
-  statedepartment2023saudiarabia: *id111
-  odwwl2025archivesaudiarabia: *id112
+  statedepartment2023saudiarabia: *id110
+  odwwl2025archivesaudiarabia: *id111
   statedepartment2023archivesaudiarabia:
     title: U.S. State Department IRF Report 2023 — Saudi Arabia
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/saudi-arabia/
@@ -25162,14 +25055,14 @@ sources:
     title: USCIRF Country Page — Saudi Arabia
     url: https://www.uscirf.gov/countries/saudi-arabia
     date: '2025'
-  statedepartment2023somalia: *id113
-  odwwl2025archivesomalia: *id114
+  statedepartment2023somalia: *id112
+  odwwl2025archivesomalia: *id113
   statedepartment2023archivesomalia:
     title: U.S. State Department IRF Report 2023 — Somalia
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/somalia/
     date: '2023'
-  statedepartment2023syria: *id115
-  odwwl2025archivesyria: *id116
+  statedepartment2023syria: *id114
+  odwwl2025archivesyria: *id115
   statedepartment2023archivesyria:
     title: U.S. State Department IRF Report 2023 — Syria
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/syria/
@@ -25178,8 +25071,8 @@ sources:
     title: USCIRF Country Page — Syria
     url: https://www.uscirf.gov/countries/syria
     date: '2025'
-  statedepartment2023vietnam: *id117
-  odwwl2025archivevietnam: *id118
+  statedepartment2023vietnam: *id116
+  odwwl2025archivevietnam: *id117
   statedepartment2023archivevietnam:
     title: U.S. State Department IRF Report 2023 — Vietnam
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/vietnam/
@@ -25188,25 +25081,25 @@ sources:
     title: USCIRF Country Page — Vietnam
     url: https://www.uscirf.gov/countries/vietnam
     date: '2025'
-  statedepartment2023yemen: *id119
-  odwwl2025archiveyemen: *id120
+  statedepartment2023yemen: *id118
+  odwwl2025archiveyemen: *id119
   statedepartment2023archiveyemen:
     title: U.S. State Department IRF Report 2023 — Yemen
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/yemen/
     date: '2023'
-  statedepartment2023brazil: *id121
+  statedepartment2023brazil: *id120
   statedepartment2023archivebrazil:
     title: U.S. State Department IRF Report 2023 — Brazil
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/brazil/
     date: '2023'
-  statedepartment2023uganda: *id122
-  odwwl2025archiveuganda: *id123
+  statedepartment2023uganda: *id121
+  odwwl2025archiveuganda: *id122
   statedepartment2023archiveuganda:
     title: U.S. State Department IRF Report 2023 — Uganda
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/uganda/
     date: '2023'
-  statedepartment2023algeria: *id124
-  odwwl2025archivealgeria: *id125
+  statedepartment2023algeria: *id123
+  odwwl2025archivealgeria: *id124
   statedepartment2023archivealgeria:
     title: U.S. State Department IRF Report 2023 — Algeria
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/algeria/
@@ -25215,8 +25108,8 @@ sources:
     title: USCIRF Country Page — Algeria
     url: https://www.uscirf.gov/countries/algeria
     date: '2025'
-  statedepartment2023bangladesh: *id126
-  odwwl2025archivebangladesh: *id127
+  statedepartment2023bangladesh: *id125
+  odwwl2025archivebangladesh: *id126
   statedepartment2023archivebangladesh:
     title: U.S. State Department IRF Report 2023 — Bangladesh
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/bangladesh/
@@ -25225,8 +25118,8 @@ sources:
     title: USCIRF Annual Report - Central African Republic
     url: https://www.uscirf.gov/countries/central-african-republic
     date: '2026'
-  statedepartment2023centralafricanrepublic: *id128
-  odwwl2025archivecentralafricanrepublic: *id129
+  statedepartment2023centralafricanrepublic: *id127
+  odwwl2025archivecentralafricanrepublic: *id128
   statedepartment2023archivecentralafricanrepublic:
     title: U.S. State Department IRF Report 2023 — Central African Republic
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/central-african-republic/
@@ -25235,8 +25128,8 @@ sources:
     title: USCIRF Country Page — Central African Republic
     url: https://www.uscirf.gov/countries/central-african-republic
     date: '2025'
-  statedepartment2023egypt: *id130
-  odwwl2025archiveegypt: *id131
+  statedepartment2023egypt: *id129
+  odwwl2025archiveegypt: *id130
   statedepartment2023archiveegypt:
     title: U.S. State Department IRF Report 2023 — Egypt
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/egypt/
@@ -25245,13 +25138,13 @@ sources:
     title: USCIRF Country Page — Egypt
     url: https://www.uscirf.gov/countries/egypt
     date: '2025'
-  statedepartment2023haiti: *id132
+  statedepartment2023haiti: *id131
   statedepartment2023archivehaiti:
     title: U.S. State Department IRF Report 2023 — Haiti
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/haiti/
     date: '2023'
-  statedepartment2023libya: *id133
-  odwwl2025archivelibya: *id134
+  statedepartment2023libya: *id132
+  odwwl2025archivelibya: *id133
   statedepartment2023archivelibya:
     title: U.S. State Department IRF Report 2023 — Libya
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/libya/
@@ -25260,8 +25153,8 @@ sources:
     title: USCIRF Country Page — Libya
     url: https://www.uscirf.gov/countries/libya
     date: '2025'
-  statedepartment2023malaysia: *id135
-  odwwl2025archivemalaysia: *id136
+  statedepartment2023malaysia: *id134
+  odwwl2025archivemalaysia: *id135
   statedepartment2023archivemalaysia:
     title: U.S. State Department IRF Report 2023 — Malaysia
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/malaysia/
@@ -25270,8 +25163,8 @@ sources:
     title: USCIRF Country Page — Malaysia
     url: https://www.uscirf.gov/countries/malaysia
     date: '2025'
-  statedepartment2023myanmar: *id137
-  odwwl2025archivemyanmar: *id138
+  statedepartment2023myanmar: *id136
+  odwwl2025archivemyanmar: *id137
   statedepartment2023archivemyanmar:
     title: U.S. State Department IRF Report 2023 — Myanmar
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/burma/
@@ -25280,8 +25173,8 @@ sources:
     title: USCIRF Country Page — Myanmar
     url: https://www.uscirf.gov/countries/burma
     date: '2025'
-  statedepartment2023sudan: *id139
-  odwwl2025archivesudan: *id140
+  statedepartment2023sudan: *id138
+  odwwl2025archivesudan: *id139
   statedepartment2023archivesudan:
     title: U.S. State Department IRF Report 2023 — Sudan
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/sudan/
@@ -25290,8 +25183,8 @@ sources:
     title: USCIRF Country Page — Sudan
     url: https://www.uscirf.gov/countries/sudan
     date: '2025'
-  statedepartment2023turkey: *id141
-  odwwl2025archiveturkey: *id142
+  statedepartment2023turkey: *id140
+  odwwl2025archiveturkey: *id141
   statedepartment2023archiveturkey:
     title: U.S. State Department IRF Report 2023 — Turkey
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/turkey/
@@ -25300,49 +25193,49 @@ sources:
     title: USCIRF Country Page — Turkey
     url: https://www.uscirf.gov/countries/turkey
     date: '2025'
-  statedepartment2023venezuela: *id143
-  odwwl2025archivevenezuela: *id144
+  statedepartment2023venezuela: *id142
+  odwwl2025archivevenezuela: *id143
   statedepartment2023archivevenezuela:
     title: U.S. State Department IRF Report 2023 — Venezuela
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/venezuela/
     date: '2023'
-  statedepartment2023zimbabwe: *id145
+  statedepartment2023zimbabwe: *id144
   statedepartment2023archivezimbabwe:
     title: U.S. State Department IRF Report 2023 — Zimbabwe
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/zimbabwe/
     date: '2023'
-  statedepartment2023mali: *id146
-  odwwl2025archivemali: *id147
+  statedepartment2023mali: *id145
+  odwwl2025archivemali: *id146
   statedepartment2023archivemali:
     title: U.S. State Department IRF Report 2023 — Mali
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/mali/
     date: '2023'
-  statedepartment2023burkinafaso: *id148
-  odwwl2025archiveburkinafaso: *id149
+  statedepartment2023burkinafaso: *id147
+  odwwl2025archiveburkinafaso: *id148
   statedepartment2023archiveburkinafaso:
     title: U.S. State Department IRF Report 2023 — Burkina Faso
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/burkina-faso/
     date: '2023'
-  statedepartment2023maldives: *id150
-  odwwl2025archivemaldives: *id151
+  statedepartment2023maldives: *id149
+  odwwl2025archivemaldives: *id150
   statedepartment2023archivemaldives:
     title: U.S. State Department IRF Report 2023 — Maldives
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/maldives/
     date: '2023'
-  statedepartment2023mauritania: *id152
-  odwwl2025archivemauritania: *id153
+  statedepartment2023mauritania: *id151
+  odwwl2025archivemauritania: *id152
   statedepartment2023archivemauritania:
     title: U.S. State Department IRF Report 2023 — Mauritania
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/mauritania/
     date: '2023'
-  statedepartment2023morocco: *id154
-  odwwl2025archivemorocco: *id155
+  statedepartment2023morocco: *id153
+  odwwl2025archivemorocco: *id154
   statedepartment2023archivemorocco:
     title: U.S. State Department IRF Report 2023 — Morocco
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/morocco/
     date: '2023'
-  statedepartment2023uzbekistan: *id156
-  odwwl2025archiveuzbekistan: *id157
+  statedepartment2023uzbekistan: *id155
+  odwwl2025archiveuzbekistan: *id156
   statedepartment2023archiveuzbekistan:
     title: U.S. State Department IRF Report 2023 — Uzbekistan
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/uzbekistan/
@@ -25351,14 +25244,14 @@ sources:
     title: USCIRF Country Page — Uzbekistan
     url: https://www.uscirf.gov/countries/uzbekistan
     date: '2025'
-  statedepartment2023niger: *id158
-  odwwl2025archiveniger: *id159
+  statedepartment2023niger: *id157
+  odwwl2025archiveniger: *id158
   statedepartment2023archiveniger:
     title: U.S. State Department IRF Report 2023 — Niger
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/niger/
     date: '2023'
-  statedepartment2023turkmenistan: *id160
-  odwwl2025archiveturkmenistan: *id161
+  statedepartment2023turkmenistan: *id159
+  odwwl2025archiveturkmenistan: *id160
   statedepartment2023archiveturkmenistan:
     title: U.S. State Department IRF Report 2023 — Turkmenistan
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/turkmenistan/
@@ -25367,44 +25260,44 @@ sources:
     title: USCIRF Country Page — Turkmenistan
     url: https://www.uscirf.gov/countries/turkmenistan
     date: '2025'
-  statedepartment2023oman: *id162
-  odwwl2025archiveoman: *id163
+  statedepartment2023oman: *id161
+  odwwl2025archiveoman: *id162
   statedepartment2023archiveoman:
     title: U.S. State Department IRF Report 2023 — Oman
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/oman/
     date: '2023'
-  statedepartment2023ethiopia: *id164
-  odwwl2025archiveethiopia: *id165
+  statedepartment2023ethiopia: *id163
+  odwwl2025archiveethiopia: *id164
   statedepartment2023archiveethiopia:
     title: U.S. State Department IRF Report 2023 — Ethiopia
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/ethiopia/
     date: '2023'
-  statedepartment2023tunisia: *id166
-  odwwl2025archivetunisia: *id167
+  statedepartment2023tunisia: *id165
+  odwwl2025archivetunisia: *id166
   statedepartment2023archivetunisia:
     title: U.S. State Department IRF Report 2023 — Tunisia
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/tunisia/
     date: '2023'
-  statedepartment2023democraticrepublicofcongo: *id168
-  odwwl2025archivedemocraticrepublicofcongo: *id169
+  statedepartment2023democraticrepublicofcongo: *id167
+  odwwl2025archivedemocraticrepublicofcongo: *id168
   statedepartment2023archivedemocraticrepublicofcongo:
     title: U.S. State Department IRF Report 2023 — Democratic Republic of Congo
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/democratic-republic-of-the-congo/
     date: '2023'
-  statedepartment2023bhutan: *id170
-  odwwl2025archivebhutan: *id171
+  statedepartment2023bhutan: *id169
+  odwwl2025archivebhutan: *id170
   statedepartment2023archivebhutan:
     title: U.S. State Department IRF Report 2023 — Bhutan
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/bhutan/
     date: '2023'
-  statedepartment2023mozambique: *id172
-  odwwl2025archivemozambique: *id173
+  statedepartment2023mozambique: *id171
+  odwwl2025archivemozambique: *id172
   statedepartment2023archivemozambique:
     title: U.S. State Department IRF Report 2023 — Mozambique
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/mozambique/
     date: '2023'
-  statedepartment2023kazakhstan: *id174
-  odwwl2025archivekazakhstan: *id175
+  statedepartment2023kazakhstan: *id173
+  odwwl2025archivekazakhstan: *id174
   statedepartment2023archivekazakhstan:
     title: U.S. State Department IRF Report 2023 — Kazakhstan
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/kazakhstan/
@@ -25413,8 +25306,8 @@ sources:
     title: USCIRF Country Page — Kazakhstan
     url: https://www.uscirf.gov/countries/kazakhstan
     date: '2025'
-  statedepartment2023tajikistan: *id176
-  odwwl2025archivetajikistan: *id177
+  statedepartment2023tajikistan: *id175
+  odwwl2025archivetajikistan: *id176
   statedepartment2023archivetajikistan:
     title: U.S. State Department IRF Report 2023 — Tajikistan
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/tajikistan/
@@ -25423,9 +25316,9 @@ sources:
     title: USCIRF Country Page — Tajikistan
     url: https://www.uscirf.gov/countries/tajikistan
     date: '2025'
-  uscirf2026qatar: *id178
-  statedepartment2023qatar: *id179
-  odwwl2025archiveqatar: *id180
+  uscirf2026qatar: *id177
+  statedepartment2023qatar: *id178
+  odwwl2025archiveqatar: *id179
   statedepartment2023archiveqatar:
     title: U.S. State Department IRF Report 2023 — Qatar
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/qatar/
@@ -25434,26 +25327,26 @@ sources:
     title: USCIRF Country Page — Qatar
     url: https://www.uscirf.gov/countries/qatar
     date: '2025'
-  statedepartment2023comoros: *id181
-  odwwl2025archivecomoros: *id182
+  statedepartment2023comoros: *id180
+  odwwl2025archivecomoros: *id181
   statedepartment2023archivecomoros:
     title: U.S. State Department IRF Report 2023 — Comoros
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/comoros/
     date: '2023'
-  statedepartment2023cameroon: *id183
-  odwwl2025archivecameroon: *id184
+  statedepartment2023cameroon: *id182
+  odwwl2025archivecameroon: *id183
   statedepartment2023archivecameroon:
     title: U.S. State Department IRF Report 2023 — Cameroon
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/cameroon/
     date: '2023'
-  statedepartment2023brunei: *id185
-  odwwl2025archivebrunei: *id186
+  statedepartment2023brunei: *id184
+  odwwl2025archivebrunei: *id185
   statedepartment2023archivebrunei:
     title: U.S. State Department IRF Report 2023 — Brunei
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/brunei/
     date: '2023'
-  statedepartment2023kyrgyzstan: *id187
-  odwwl2025archivekyrgyzstan: *id188
+  statedepartment2023kyrgyzstan: *id186
+  odwwl2025archivekyrgyzstan: *id187
   statedepartment2023archivekyrgyzstan:
     title: U.S. State Department IRF Report 2023 — Kyrgyzstan
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/kyrgyzstan/
@@ -25462,14 +25355,14 @@ sources:
     title: USCIRF Country Page — Kyrgyzstan
     url: https://www.uscirf.gov/countries/kyrgyzstan
     date: '2025'
-  statedepartment2023jordan: *id189
-  odwwl2025archivejordan: *id190
+  statedepartment2023jordan: *id188
+  odwwl2025archivejordan: *id189
   statedepartment2023archivejordan:
     title: U.S. State Department IRF Report 2023 — Jordan
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/jordan/
     date: '2023'
-  statedepartment2023russia: *id191
-  odwwl2025archiverussia: *id192
+  statedepartment2023russia: *id190
+  odwwl2025archiverussia: *id191
   statedepartment2023archiverussia:
     title: U.S. State Department IRF Report 2023 — Russia
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/russia/
@@ -25478,8 +25371,8 @@ sources:
     title: USCIRF Country Page — Russia
     url: https://www.uscirf.gov/countries/russia
     date: '2025'
-  statedepartment2023azerbaijan: *id193
-  odwwl2025archiveazerbaijan: *id194
+  statedepartment2023azerbaijan: *id192
+  odwwl2025archiveazerbaijan: *id193
   statedepartment2023archiveazerbaijan:
     title: U.S. State Department IRF Report 2023 — Azerbaijan
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/azerbaijan/
@@ -25488,8 +25381,8 @@ sources:
     title: USCIRF Country Page — Azerbaijan
     url: https://www.uscirf.gov/countries/azerbaijan
     date: '2025'
-  statedepartment2023srilanka: *id195
-  odwwl2025archivesrilanka: *id196
+  statedepartment2023srilanka: *id194
+  odwwl2025archivesrilanka: *id195
   statedepartment2023archivesrilanka:
     title: U.S. State Department IRF Report 2023 — Sri Lanka
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/sri-lanka/
@@ -25498,21 +25391,21 @@ sources:
     title: USCIRF Country Page — Sri Lanka
     url: https://www.uscirf.gov/countries/sri-lanka
     date: '2025'
-  statedepartment2023philippines: *id197
-  odwwl2025archivephilippines: *id198
+  statedepartment2023philippines: *id196
+  odwwl2025archivephilippines: *id197
   statedepartment2023archivephilippines:
     title: U.S. State Department IRF Report 2023 — Philippines
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/philippines/
     date: '2023'
-  statedepartment2023guinea: *id199
-  odwwl2025archiveguinea: *id200
+  statedepartment2023guinea: *id198
+  odwwl2025archiveguinea: *id199
   statedepartment2023archiveguinea:
     title: U.S. State Department IRF Report 2023 — Guinea
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/guinea/
     date: '2023'
-  uscirf2026bahrain: *id201
-  statedepartment2023bahrain: *id202
-  odwwl2025archivebahrain: *id203
+  uscirf2026bahrain: *id200
+  statedepartment2023bahrain: *id201
+  odwwl2025archivebahrain: *id202
   statedepartment2023archivebahrain:
     title: U.S. State Department IRF Report 2023 — Bahrain
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/bahrain/
@@ -25521,7 +25414,7 @@ sources:
     title: USCIRF Country Page — Bahrain
     url: https://www.uscirf.gov/countries/bahrain
     date: '2025'
-  odwwl2025archivekenya: *id204
+  odwwl2025archivekenya: *id203
   statedepartment2023archivekenya:
     title: U.S. State Department IRF Report 2023 — Kenya
     url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/kenya/
@@ -25552,83 +25445,83 @@ sources:
     date: '2023'
 fetched:
   natural_earth_geojson: data/fetched/natural_earth_110m.geojson
-  generated_at: 2026-12-09 20:38 UTC
+  generated_at: 2026-12-10 22:28 UTC
   source_statuses:
   - name: aciprensa
     status: ok
-    fetched_at: '2026-12-09T20:38:06.378935+00:00'
+    fetched_at: '2026-12-10T22:27:41.275144+00:00'
     message: null
   - name: acn
     status: ok
-    fetched_at: '2026-12-09T20:37:40.247704+00:00'
+    fetched_at: '2026-12-10T22:27:11.696859+00:00'
     message: null
   - name: adf
     status: ok
-    fetched_at: '2026-12-09T20:38:08.094743+00:00'
+    fetched_at: '2026-12-10T22:27:43.124116+00:00'
     message: null
   - name: amnesty
     status: ok
-    fetched_at: '2026-12-09T20:37:56.788042+00:00'
+    fetched_at: '2026-12-10T22:27:32.358748+00:00'
     message: null
   - name: barnabas
     status: ok
-    fetched_at: '2026-12-09T20:37:59.605967+00:00'
+    fetched_at: '2026-12-10T22:27:34.870252+00:00'
     message: null
   - name: bitterwinter
     status: ok
-    fetched_at: '2026-12-09T20:37:46.666892+00:00'
+    fetched_at: '2026-12-10T22:27:17.730681+00:00'
     message: null
   - name: chinaaid
-    status: ok
-    fetched_at: '2026-12-09T20:37:50.257844+00:00'
-    message: null
+    status: failed
+    fetched_at: '2026-12-10T22:27:22.905392+00:00'
+    message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: cna
     status: ok
-    fetched_at: '2026-12-09T20:38:04.143805+00:00'
+    fetched_at: '2026-12-10T22:27:37.943091+00:00'
     message: null
   - name: csi
     status: ok
-    fetched_at: '2026-12-09T20:38:03.824554+00:00'
+    fetched_at: '2026-12-10T22:27:37.525972+00:00'
     message: null
   - name: csw
     status: ok
-    fetched_at: '2026-12-09T20:37:42.903513+00:00'
+    fetched_at: '2026-12-10T22:27:13.319772+00:00'
     message: null
   - name: fides
     status: ok
-    fetched_at: '2026-12-09T20:38:06.092945+00:00'
+    fetched_at: '2026-12-10T22:27:40.272129+00:00'
     message: null
   - name: forum18
     status: ok
-    fetched_at: '2026-12-09T20:37:44.495079+00:00'
+    fetched_at: '2026-12-10T22:27:15.216333+00:00'
     message: null
   - name: freedomhouse
     status: ok
-    fetched_at: '2026-12-09T20:30:20.963857+00:00'
+    fetched_at: '2026-12-10T22:19:31.789813+00:00'
     message: null
   - name: gcr
     status: ok
-    fetched_at: '2026-12-09T20:37:38.904089+00:00'
+    fetched_at: '2026-12-10T22:27:10.542856+00:00'
     message: null
   - name: gdelt
     status: partial
-    fetched_at: '2026-12-09T20:35:27.334157+00:00'
-    message: 3 of 4 queries failed
+    fetched_at: '2026-12-10T22:24:28.619666+00:00'
+    message: 2 of 4 queries failed
   - name: hrw
     status: ok
-    fetched_at: '2026-12-09T20:37:56.522140+00:00'
+    fetched_at: '2026-12-10T22:27:28.862938+00:00'
     message: null
   - name: hrwf
     status: ok
-    fetched_at: '2026-12-09T20:38:07.376380+00:00'
+    fetched_at: '2026-12-10T22:27:42.295730+00:00'
     message: null
   - name: icc
     status: ok
-    fetched_at: '2026-12-09T20:37:43.647597+00:00'
+    fetched_at: '2026-12-10T22:27:14.104556+00:00'
     message: null
   - name: infochretienne
     status: ok
-    fetched_at: '2026-12-09T20:37:52.525656+00:00'
+    fetched_at: '2026-12-10T22:27:24.844022+00:00'
     message: null
   - name: ippforb
     status: failed
@@ -25636,44 +25529,44 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: jubilee
     status: ok
-    fetched_at: '2026-12-09T20:38:09.583578+00:00'
+    fetched_at: '2026-12-10T22:27:44.618509+00:00'
     message: null
   - name: mec
     status: ok
-    fetched_at: '2026-12-09T20:37:45.977815+00:00'
+    fetched_at: '2026-12-10T22:27:17.060097+00:00'
     message: null
   - name: morningstarnews
     status: ok
-    fetched_at: '2026-12-09T20:37:29.591349+00:00'
+    fetched_at: '2026-12-10T22:27:01.280774+00:00'
     message: null
   - name: natural_earth_110m
     url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/refs/heads/master/geojson/ne_110m_admin_0_countries.geojson
     status: ok
-    fetched_at: '2026-12-09T20:38:09.946431+00:00'
+    fetched_at: '2026-12-10T22:27:45.864497+00:00'
     message: null
   - name: ohchr
     status: ok
-    fetched_at: '2026-12-09T20:37:25.791173+00:00'
+    fetched_at: '2026-12-10T22:27:01.101534+00:00'
     message: null
   - name: opendoors
     status: ok
-    fetched_at: '2026-12-09T20:30:19.739528+00:00'
+    fetched_at: '2026-12-10T22:19:30.713547+00:00'
     message: null
   - name: osce
     status: ok
-    fetched_at: '2026-12-09T20:37:56.319344+00:00'
+    fetched_at: '2026-12-10T22:27:28.681841+00:00'
     message: null
   - name: owid
     status: ok
-    fetched_at: '2026-12-09T20:30:23.508020+00:00'
+    fetched_at: '2026-12-10T22:19:36.997075+00:00'
     message: null
   - name: releaseintl
     status: ok
-    fetched_at: '2026-12-09T20:37:48.580701+00:00'
+    fetched_at: '2026-12-10T22:27:18.975744+00:00'
     message: null
   - name: statedepartment
     status: ok
-    fetched_at: '2026-12-09T20:33:00.200779+00:00'
+    fetched_at: '2026-12-10T22:22:01.792507+00:00'
     message: null
   - name: unsrforb
     status: failed
@@ -25681,23 +25574,23 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: uscirf
     status: ok
-    fetched_at: '2026-12-09T20:31:01.967450+00:00'
+    fetched_at: '2026-12-10T22:20:14.828258+00:00'
     message: null
   - name: vid
     status: partial
-    fetched_at: '2026-12-09T20:37:37.295794+00:00'
+    fetched_at: '2026-12-10T22:27:09.117991+00:00'
     message: parse_limited
   - name: vom
     status: ok
-    fetched_at: '2026-12-09T20:37:49.384861+00:00'
+    fetched_at: '2026-12-10T22:27:19.939395+00:00'
     message: null
   - name: wea
     status: ok
-    fetched_at: '2026-12-09T20:38:08.775709+00:00'
+    fetched_at: '2026-12-10T22:27:44.301592+00:00'
     message: null
   - name: wikipedia
     status: ok
-    fetched_at: '2026-12-09T20:38:34.337430+00:00'
+    fetched_at: '2026-12-10T22:28:10.184181+00:00'
     message: ok=70 partial=0 failed=0
   data_sources:
     freedom_house: data/fetched/freedom_house.json
