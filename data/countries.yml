@@ -214,7 +214,7 @@ countries:
     - ohchr2024
     - vdem2025forb
     sources:
-    - &id028
+    - &id027
       title: BBC News - Taliban tortured and massacred Hazara men 2021
       url: https://www.bbc.com/news/world-asia-58277463
       date: '2021'
@@ -222,7 +222,7 @@ countries:
       title: Open Doors World Watch List 2024
       url: https://www.opendoors.org/en-US/persecution/countries/
       date: '2024'
-    - &id027
+    - &id026
       title: USCIRF 2023 Annual Report - Afghanistan
       url: https://www.uscirf.gov/countries/afghanistan
       date: '2023'
@@ -599,6 +599,7 @@ countries:
     - gcr2026
     - acn2025
     - icc2026
+    - bitterwinter
     - releaseintl
     - hrw
     - ohchr2024
@@ -1111,17 +1112,18 @@ countries:
     - gcr2026
     - acn2025
     - icc2026
+    - bitterwinter
     - releaseintl
     - hrw
     - ohchr2024
     - vdem2025forb
     sources:
-    - &id030
+    - &id029
       title: Pew Research - Measuring Religion in China
       url: https://www.pewresearch.org/religion/2023/08/30/measuring-religion-in-china/
       date: '2023'
     - *id001
-    - &id029
+    - &id028
       title: USCIRF 2023 Annual Report - China
       url: https://www.uscirf.gov/countries/china
       date: '2023'
@@ -1141,6 +1143,10 @@ countries:
     - &id009
       title: International Christian Concern - Global Persecution Reports
       url: https://www.persecution.org/
+      date: '2026'
+    - &id017
+      title: Bitter Winter - Religious Liberty and Human Rights
+      url: https://bitterwinter.org/
       date: '2026'
     - &id010
       title: Release International - Serving the Persecuted Church
@@ -1177,6 +1183,16 @@ countries:
         advocates, sentencing a Christian pastor in eastern China to six and a half
         years in prison. Pastor Huang Yizi, who leads a church in Wenzhou city, Zheji
       source: International Christian Concern
+    bitterwinter_articles: 1
+    bitterwinter_samples:
+    - title: 'China’s Christmas Gift to House Church Pastors: Jail'
+      url: https://bitterwinter.org/chinas-christmas-gift-to-house-church-pastors-jail
+      date: '2026-12-11'
+      description: 'Pastor Huang Yizi is sentenced to six and a half years. The pre-Christmas
+        crackdown on house churches also reaches Chengdu’s Early Rain again. The post
+        China’s Christmas Gift to House Church Pastors: Jail first appeared on Bitter
+        Winter .'
+      source: Bitter Winter
     releaseintl_articles: 1
     releaseintl_samples:
     - title: Chinese pastor released!
@@ -1244,6 +1260,14 @@ countries:
       law, including agreements on the protection of international trade and investment
       and on mutual enforcement of judicial decisions.</p>
     recent_incidents:
+    - title: 'China’s Christmas Gift to House Church Pastors: Jail'
+      url: https://bitterwinter.org/chinas-christmas-gift-to-house-church-pastors-jail
+      date: '2026-12-11'
+      description: 'Pastor Huang Yizi is sentenced to six and a half years. The pre-Christmas
+        crackdown on house churches also reaches Chengdu’s Early Rain again. The post
+        China’s Christmas Gift to House Church Pastors: Jail first appeared on Bitter
+        Winter .'
+      source: Bitter Winter
     - title: 'China: New Xinjiang Rules Entrench Ideological Control'
       url: https://www.hrw.org/news/2026/12/10/china-new-xinjiang-rules-entrench-ideological-control
       date: '2026-12-10'
@@ -1332,7 +1356,6 @@ countries:
     - odwwl2026
     - owid2024
     - acn2025
-    - fides
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -1566,12 +1589,11 @@ countries:
     - odwwl2026
     - owid2024
     - acn2025
-    - fides
     - ohchr2024
     - vdem2025forb
     sources:
     - *id001
-    - &id031
+    - &id030
       title: USCIRF 2023 Annual Report - Colombia
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
@@ -1587,10 +1609,6 @@ countries:
     - *id003
     - *id004
     - *id006
-    - &id014
-      title: Agenzia Fides - Pontifical Mission Societies News
-      url: https://www.fides.org/en
-      date: '2026'
     - *id007
     - *id008
     freedom_house_status: Free
@@ -1601,17 +1619,6 @@ countries:
     christian_population: 43666834
     christian_percentage: 86.25
     acn_classification: under_observation
-    fides_articles: 1
-    fides_samples:
-    - title: 'Priests in times of disaster: Who cares for those who care for others?'
-      url: https://www.fides.org/en/news/78515-Priests_in_times_of_disaster_Who_cares_for_those_who_care_for_others
-      date: '2026-12-04'
-      description: by Laura Gómez Ruiz Bogotá – Who cares for priests when they themselves
-        are affected by the suffering of their communities? This question gave rise
-        to “Caring for those who care”, a gathering that brought together 38 priests
-        from Colombia and Venezuela who have been supporting communities affected
-        b
-      source: Agenzia Fides
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/colombia/
     state_dept_executive_summary: The constitution provides for freedom of religion
       and the right to profess one’s religious beliefs. It prohibits discrimination
@@ -1685,16 +1692,6 @@ countries:
       the law and how it works. Lastly, there is a need to review legal incapacitation
       rulings issued prior to the law on legal capacity (Act No. 1996) to adapt them
       to the new support assessment system.</p>'
-    recent_incidents:
-    - title: 'Priests in times of disaster: Who cares for those who care for others?'
-      url: https://www.fides.org/en/news/78515-Priests_in_times_of_disaster_Who_cares_for_those_who_care_for_others
-      date: '2026-12-04'
-      description: by Laura Gómez Ruiz Bogotá – Who cares for priests when they themselves
-        are affected by the suffering of their communities? This question gave rise
-        to “Caring for those who care”, a gathering that brought together 38 priests
-        from Colombia and Venezuela who have been supporting communities affected
-        b
-      source: Agenzia Fides
     archive_modern_excerpt: Efforts to achieve peace in the country have been undermined
       by the persistent conflict between criminal groups and government forces. The
       promises made by President Gustavo Petro's administration (in office since August
@@ -1880,7 +1877,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id032
+    - &id031
       title: USCIRF 2023 Annual Report - Cuba
       url: https://www.uscirf.gov/countries/cuba
       date: '2023'
@@ -2221,7 +2218,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id033
+    - &id032
       title: USCIRF 2023 Annual Report - Eritrea
       url: https://www.uscirf.gov/countries/eritrea
       date: '2023'
@@ -2710,7 +2707,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id034
+    - &id033
       title: USCIRF 2023 Annual Report - India
       url: https://www.uscirf.gov/countries/india
       date: '2023'
@@ -2727,7 +2724,7 @@ countries:
     - *id004
     - *id005
     - *id006
-    - &id015
+    - &id014
       title: Morning Star News - Christian Persecution Reports
       url: https://morningstarnews.org/
       date: '2026'
@@ -2736,8 +2733,11 @@ countries:
     - *id011
     - *id012
     - *id013
-    - *id014
-    - &id017
+    - &id015
+      title: Agenzia Fides - Pontifical Mission Societies News
+      url: https://www.fides.org/en
+      date: '2026'
+    - &id016
       title: ADF International
       url: https://adfinternational.org/
       date: '2026'
@@ -3626,7 +3626,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id035
+    - &id034
       title: USCIRF 2023 Annual Report - Indonesia
       url: https://www.uscirf.gov/countries/indonesia
       date: '2023'
@@ -3641,7 +3641,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id015
+    - *id014
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -3650,7 +3650,7 @@ countries:
     christian_population: 28202346
     christian_percentage: 10.26
     acn_classification: under_observation
-    morningstarnews_articles: 2
+    morningstarnews_articles: 1
     morningstarnews_samples:
     - title: Christians Barred from Home Worship in Indonesia
       url: https://morningstarnews.org/2026/11/christians-barred-from-home-worship-in-indonesia
@@ -3660,14 +3660,6 @@ countries:
         at a congregation member’s home earlier this month, sources said. A small
         group of Muslims residents barred about 20 members of the Indonesian Christian
         Chur
-      source: Morning Star News
-    - title: Islamic Supremacy Cited in Opposition to Church in Indonesia
-      url: https://morningstarnews.org/2026/11/islamic-supremacy-cited-in-opposition-to-church-in-indonesia
-      date: '2026-11-20'
-      description: SURABAYA, Indonesia (Morning Star News) – Despite a church in Indonesia
-        fulfilling all legal requirements to construct a worship building, hundreds
-        of Muslims on Nov. 6 protested, citing a need for Islamic supremacy, sources
-        said. In West Java Province, construction plans of the Simalungun Protestan
       source: Morning Star News
     uscirf_designation: SWL
     uscirf_key_findings:
@@ -3715,14 +3707,6 @@ countries:
         at a congregation member’s home earlier this month, sources said. A small
         group of Muslims residents barred about 20 members of the Indonesian Christian
         Chur
-      source: Morning Star News
-    - title: Islamic Supremacy Cited in Opposition to Church in Indonesia
-      url: https://morningstarnews.org/2026/11/islamic-supremacy-cited-in-opposition-to-church-in-indonesia
-      date: '2026-11-20'
-      description: SURABAYA, Indonesia (Morning Star News) – Despite a church in Indonesia
-        fulfilling all legal requirements to construct a worship building, hundreds
-        of Muslims on Nov. 6 protested, citing a need for Islamic supremacy, sources
-        said. In West Java Province, construction plans of the Simalungun Protestan
       source: Morning Star News
     archive_modern_excerpt: The constitution provides a guarantee of freedom of religion
       and the right to worship according to one’s own beliefs, but it states that
@@ -3965,7 +3949,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id036
+    - &id035
       title: USCIRF 2023 Annual Report - Iran
       url: https://www.uscirf.gov/countries/iran
       date: '2023'
@@ -4279,6 +4263,7 @@ countries:
     - gcr2026
     - acn2025
     - fides
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -4367,11 +4352,12 @@ countries:
     - gcr2026
     - acn2025
     - fides
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
     - *id001
-    - &id037
+    - &id036
       title: USCIRF 2023 Annual Report - Iraq
       url: https://www.uscirf.gov/countries/iraq
       date: '2023'
@@ -4388,7 +4374,11 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id014
+    - *id015
+    - &id070
+      title: GDELT Global Database of Events, Language, and Tone
+      url: https://www.gdeltproject.org/
+      date: '2025'
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -4416,6 +4406,17 @@ countries:
         of Mosul and Akra announced the news on its official Facebook page. On 27
         No
       source: Agenzia Fides
+    gdelt_articles: 1
+    gdelt_samples:
+    - title: Christian Filmmaker Who Fled Persecution In Iraq Warns Of Rising Islamification
+        In U . S .
+      url: https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
+      date: '2026-11-29'
+      description: ''
+      source: GDELT
+    gdelt_recent_articles: 1
+    gdelt_sample_urls:
+    - https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
     uscirf_designation: SWL
     uscirf_key_findings:
     - Iraq’s religious communities face ongoing challenges 11 years after the Islamic
@@ -4502,6 +4503,12 @@ countries:
         of Mosul and Akra announced the news on its official Facebook page. On 27
         No
       source: Agenzia Fides
+    - title: Christian Filmmaker Who Fled Persecution In Iraq Warns Of Rising Islamification
+        In U . S .
+      url: https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
+      date: '2026-11-29'
+      description: ''
+      source: GDELT
     archive_modern_excerpt: The main focus of pressure on Iraqi Christians following
       the territorial losses by the Islamic State group (IS) has been the Shia militias
       backed by Iran. However, IS continued its attacks against civilians, infrastructure
@@ -4685,7 +4692,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id038
+    - &id037
       title: USCIRF 2023 Annual Report - Laos
       url: https://www.uscirf.gov/countries/laos
       date: '2023'
@@ -5181,7 +5188,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id039
+    - &id038
       title: USCIRF 2023 Annual Report - Mexico
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
@@ -5429,7 +5436,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id040
+    - &id039
       title: USCIRF 2023 Annual Report - Nicaragua
       url: https://www.uscirf.gov/countries/nicaragua
       date: '2023'
@@ -5445,7 +5452,7 @@ countries:
     - *id003
     - *id004
     - *id006
-    - &id016
+    - &id079
       title: ACI Prensa - Noticias católicas
       url: https://www.aciprensa.com/
       date: '2026'
@@ -5583,12 +5590,12 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
+    - morningstarnews2026
     - icc2026
     - infochretienne
     - barnabas
     - csi
     - cna
-    - aciprensa
     - adf
     - jubilee
     - ohchr2024
@@ -5736,19 +5743,19 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
+    - morningstarnews2026
     - icc2026
     - infochretienne
     - barnabas
     - csi
     - cna
-    - aciprensa
     - adf
     - jubilee
     - ohchr2024
     - vdem2025forb
     sources:
     - *id001
-    - &id041
+    - &id040
       title: USCIRF 2023 Annual Report - Nigeria
       url: https://www.uscirf.gov/countries/nigeria
       date: '2023'
@@ -5765,6 +5772,7 @@ countries:
     - *id004
     - *id005
     - *id006
+    - *id014
     - *id009
     - *id012
     - &id022
@@ -5780,7 +5788,6 @@ countries:
       url: https://www.catholicnewsagency.com/
       date: '2026'
     - *id016
-    - *id017
     - &id018
       title: Jubilee Campaign
       url: https://jubileecampaign.org/
@@ -5802,6 +5809,17 @@ countries:
       "name": "What are the main causes of modern Christian persecution?", "acceptedAnswer":
       { "@type": "Answer", "tex'
     acn_classification: persecution
+    morningstarnews_articles: 1
+    morningstarnews_samples:
+    - title: Fulani Terrorists Massacre Christians in Central Nigeria
+      url: https://morningstarnews.org/2026/12/fulani-terrorists-massacre-christians-in-central-nigeria
+      date: '2026-12-11'
+      description: ABUJA, Nigeria (Christian Daily International Morning Star News)
+        – Unprovoked attacks by Fulani militia in an area near Jos, Nigeria from Dec.
+        2 to Dec. 5 killed 106 Christians and displaced 10,000 others, according to
+        the Berom Youth Moulders-Association. Among those slain was the Rev. Stephen
+        Nuhu
+      source: Morning Star News
     icc_articles: 3
     icc_samples:
     - title: 98 Christians Buried After Attacks in Nigeria
@@ -5831,6 +5849,11 @@ countries:
       source: International Christian Concern
     infochretienne_articles: 4
     infochretienne_samples:
+    - title: 'Nouveau bilan au Nigeria : plus de 130 morts, dont deux pasteurs'
+      url: https://www.infochretienne.com/articles/nouveau-bilan-au-nigeria-plus-de-130-morts-dont-deux-pasteurs
+      date: '2026-12-11'
+      description: ''
+      source: Info Chrétienne
     - title: '"Maisons et églises rasées" : au Nigeria, le bilan grimpe à 80 morts'
       url: https://www.infochretienne.com/articles/maisons-et-eglises-rasees-au-nigeria-le-bilan-grimpe-a-80-morts
       date: '2026-12-07'
@@ -5840,11 +5863,6 @@ countries:
         chrétiens'
       url: https://www.infochretienne.com/articles/nigeria-un-village-en-deuil-apres-une-attaque-nocturne-visant-des-chretiens
       date: '2026-12-04'
-      description: ''
-      source: Info Chrétienne
-    - title: 'Nigeria : un rapport alerte sur la hausse des meurtres et des enlèvements'
-      url: https://www.infochretienne.com/articles/nigeria-un-rapport-alerte-sur-la-hausse-des-meurtres-et-des-enlevements
-      date: '2026-11-20'
       description: ''
       source: Info Chrétienne
     barnabas_articles: 4
@@ -5895,16 +5913,6 @@ countries:
         and aid agencies said the humanitarian impact of the attacks is “considerably
         greater” than initially reported.
       source: Catholic News Agency
-    aciprensa_articles: 1
-    aciprensa_samples:
-    - title: Comisión católica apela por ayuda urgente tras ataques que dejan 134
-        muertos en Nigeria
-      url: https://www.ewtnnews.com/es/mundo/africa/comision-catolica-ayuda-nigeria
-      date: '2026-12-09'
-      description: Un nuevo informe emitido por la Iglesia Católica y otras agencias
-        de emergencia y ayuda señaló que el impacto humanitario de los ataques es
-        "considerablemente mayor" de lo reportado inicialmente.
-      source: ACI Prensa
     adf_articles: 20
     adf_samples:
     - title: Press Release November 13, 2026 U.S. State Department calls on Nigeria
@@ -5976,14 +5984,20 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1353
     recent_incidents:
-    - title: Comisión católica apela por ayuda urgente tras ataques que dejan 134
-        muertos en Nigeria
-      url: https://www.ewtnnews.com/es/mundo/africa/comision-catolica-ayuda-nigeria
-      date: '2026-12-09'
-      description: Un nuevo informe emitido por la Iglesia Católica y otras agencias
-        de emergencia y ayuda señaló que el impacto humanitario de los ataques es
-        "considerablemente mayor" de lo reportado inicialmente.
-      source: ACI Prensa
+    - title: Fulani Terrorists Massacre Christians in Central Nigeria
+      url: https://morningstarnews.org/2026/12/fulani-terrorists-massacre-christians-in-central-nigeria
+      date: '2026-12-11'
+      description: ABUJA, Nigeria (Christian Daily International Morning Star News)
+        – Unprovoked attacks by Fulani militia in an area near Jos, Nigeria from Dec.
+        2 to Dec. 5 killed 106 Christians and displaced 10,000 others, according to
+        the Berom Youth Moulders-Association. Among those slain was the Rev. Stephen
+        Nuhu
+      source: Morning Star News
+    - title: 'Nouveau bilan au Nigeria : plus de 130 morts, dont deux pasteurs'
+      url: https://www.infochretienne.com/articles/nouveau-bilan-au-nigeria-plus-de-130-morts-dont-deux-pasteurs
+      date: '2026-12-11'
+      description: ''
+      source: Info Chrétienne
     - title: U.S. State Department condemns slaughter of over 130 Nigerian Christians
       url: https://www.ewtnnews.com/world/us/state-department-condemns-advent-slaughter-of-over-130-nigerian-christians
       date: '2026-12-08'
@@ -6038,11 +6052,6 @@ countries:
     - title: 'Nigeria : un rapport alerte sur la hausse des meurtres et des enlèvements'
       url: https://www.infochretienne.com/articles/nigeria-un-rapport-alerte-sur-la-hausse-des-meurtres-et-des-enlevements
       date: '2026-11-20'
-      description: ''
-      source: Info Chrétienne
-    - title: Au Nigeria, une jeune chrétienne décède après six mois de captivité
-      url: https://www.infochretienne.com/articles/au-nigeria-une-jeune-chretienne-decede-apres-six-mois-de-captivite
-      date: '2026-11-18'
       description: ''
       source: Info Chrétienne
     - title: The Nigerian Government’s Culture of Denial and Insecurity Addressed
@@ -6423,7 +6432,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id042
+    - &id041
       title: USCIRF 2023 Annual Report - North Korea
       url: https://www.uscirf.gov/countries/north-korea
       date: '2023'
@@ -6761,7 +6770,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id043
+    - &id042
       title: USCIRF 2023 Annual Report - Pakistan
       url: https://www.uscirf.gov/countries/pakistan
       date: '2023'
@@ -6778,12 +6787,9 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id015
-    - &id026
-      title: Bitter Winter - Religious Liberty and Human Rights
-      url: https://bitterwinter.org/
-      date: '2026'
+    - *id014
     - *id017
+    - *id016
     - *id018
     - *id007
     - *id008
@@ -6804,6 +6810,15 @@ countries:
     acn_classification: persecution
     morningstarnews_articles: 2
     morningstarnews_samples:
+    - title: Effort Begins to Quash Report on Blasphemy Entrapment Cases
+      url: https://morningstarnews.org/2026/12/effort-begins-to-quash-report-on-blasphemy-entrapment-cases
+      date: '2026-12-11'
+      description: LAHORE, Pakistan (Christian Daily International Morning Star News)
+        – A legal effort began on Wednesday (Dec. 9) in Pakistan to quash a report
+        detailing how hundreds of people were entrapped in fabricated blasphemy cases
+        for blackmail and extortion. The Lahore High Court in Pakistan held its first
+        he
+      source: Morning Star News
     - title: Marriage Age Legislation Approved in Province in Pakistan
       url: https://morningstarnews.org/2026/12/marriage-age-legislation-approved-in-province-in-pakistan
       date: '2026-12-10'
@@ -6811,14 +6826,6 @@ countries:
         – Khyber Pakhtunkhwa, Pakistan’s only province where girls can legally marry
         at 16, is set to raise its minimum marriage age to 18 under a draft ordinance
         in an effort to protect against forced early marriages. The legislation would '
-      source: Morning Star News
-    - title: Harsher Blasphemy Law Resolution Passed in Punjab, Pakistan
-      url: https://morningstarnews.org/2026/11/harsher-blasphemy-law-resolution-passed-in-punjab-pakistan
-      date: '2026-11-25'
-      description: 'LAHORE, Pakistan (Christian Daily International Morning Star News)
-        – Rights advocates criticized a resolution passed in the Punjab Provincial
-        Assembly on Tuesday (Nov. 24) calling for harsher punishment for blasphemy
-        against the wives, family members and companions of Islam’s prophet. Strengthening '
       source: Morning Star News
     bitterwinter_articles: 2
     bitterwinter_samples:
@@ -6973,6 +6980,15 @@ countries:
       \ and in practice and that no arbitrary detention, enforced disappearance or\
       \ extrajudicial killing is carried out under the guise of countering terrorism."
     recent_incidents:
+    - title: Effort Begins to Quash Report on Blasphemy Entrapment Cases
+      url: https://morningstarnews.org/2026/12/effort-begins-to-quash-report-on-blasphemy-entrapment-cases
+      date: '2026-12-11'
+      description: LAHORE, Pakistan (Christian Daily International Morning Star News)
+        – A legal effort began on Wednesday (Dec. 9) in Pakistan to quash a report
+        detailing how hundreds of people were entrapped in fabricated blasphemy cases
+        for blackmail and extortion. The Lahore High Court in Pakistan held its first
+        he
+      source: Morning Star News
     - title: Marriage Age Legislation Approved in Province in Pakistan
       url: https://morningstarnews.org/2026/12/marriage-age-legislation-approved-in-province-in-pakistan
       date: '2026-12-10'
@@ -6999,14 +7015,6 @@ countries:
         district. The post Pakistan: Abductions and Forced Conversions of Minority
         Girls Move to Punjab first appeared on Bitter Winter .'
       source: Bitter Winter
-    - title: Harsher Blasphemy Law Resolution Passed in Punjab, Pakistan
-      url: https://morningstarnews.org/2026/11/harsher-blasphemy-law-resolution-passed-in-punjab-pakistan
-      date: '2026-11-25'
-      description: 'LAHORE, Pakistan (Christian Daily International Morning Star News)
-        – Rights advocates criticized a resolution passed in the Punjab Provincial
-        Assembly on Tuesday (Nov. 24) calling for harsher punishment for blasphemy
-        against the wives, family members and companions of Islam’s prophet. Strengthening '
-      source: Morning Star News
     - title: Calls for US Congress to End Impunity Surrounding Forced Religious Conversions
         and Child Marriage in Pakistan
       url: https://jubileecampaign.org/calls-for-us-congress-to-end-impunity-surrounding-forced-religious-conversions-and-child-marriage-in-pakistan
@@ -7336,7 +7344,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id044
+    - &id043
       title: USCIRF 2023 Annual Report - Saudi Arabia
       url: https://www.uscirf.gov/countries/saudi-arabia
       date: '2023'
@@ -7731,7 +7739,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id045
+    - &id044
       title: USCIRF 2023 Annual Report - Somalia
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
@@ -7748,7 +7756,7 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id015
+    - *id014
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -8041,7 +8049,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id046
+    - &id045
       title: USCIRF 2023 Annual Report - Syria
       url: https://www.uscirf.gov/countries/syria
       date: '2023'
@@ -8059,7 +8067,7 @@ countries:
     - *id005
     - *id006
     - *id012
-    - *id017
+    - *id016
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -8349,7 +8357,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id047
+    - &id046
       title: USCIRF 2023 Annual Report - Vietnam
       url: https://www.uscirf.gov/countries/vietnam
       date: '2023'
@@ -8364,7 +8372,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id014
+    - *id015
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -8630,7 +8638,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id048
+    - &id047
       title: USCIRF 2023 Annual Report - Yemen
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
@@ -8766,6 +8774,7 @@ countries:
     - hrw
     - csi
     - cna
+    - fides
     - adf
     - wea
     - jubilee
@@ -9691,17 +9700,18 @@ countries:
     - hrw
     - csi
     - cna
+    - fides
     - adf
     - wea
     - jubilee
     - ohchr2024
     - vdem2025forb
     sources:
-    - &id051
+    - &id050
       title: Pew Research - Religion in America
       url: https://www.pewresearch.org/collections/religious-landscape-study/
       date: '2023'
-    - &id049
+    - &id048
       title: USCIRF 2023 Annual Report - United States
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
@@ -9712,7 +9722,8 @@ countries:
     - *id013
     - *id019
     - *id020
-    - *id017
+    - *id015
+    - *id016
     - &id024
       title: World Evangelical Alliance - Religious Liberty
       url: https://worldea.org/
@@ -9786,6 +9797,17 @@ countries:
         to persecuted Christians through advocacy and policy recommendations as he
         begins the new role.
       source: Catholic News Agency
+    fides_articles: 1
+    fides_samples:
+    - title: How France helped shape the Catholic Church in the United States
+      url: https://www.fides.org/en/news/78533-How_France_helped_shape_the_Catholic_Church_in_the_United_States
+      date: '2026-12-11'
+      description: 'by Marie-Lucile Kubacki Rome – There are evenings when history
+        seems within reach. On Wednesday, 9 December, at Villa Bonaparte, home to
+        the French Embassy to the Holy See, two speakers traced the story of a discreet
+        but genuine bond between the Church in France and the Church in the United
+        States. '
+      source: Agenzia Fides
     adf_articles: 11
     adf_samples:
     - title: Press Release November 19, 2026 U.S. lawmakers urge President of Egypt
@@ -9832,6 +9854,15 @@ countries:
       source: Jubilee Campaign
     ohchr_recommendation_count: 2030
     recent_incidents:
+    - title: How France helped shape the Catholic Church in the United States
+      url: https://www.fides.org/en/news/78533-How_France_helped_shape_the_Catholic_Church_in_the_United_States
+      date: '2026-12-11'
+      description: 'by Marie-Lucile Kubacki Rome – There are evenings when history
+        seems within reach. On Wednesday, 9 December, at Villa Bonaparte, home to
+        the French Embassy to the Holy See, two speakers traced the story of a discreet
+        but genuine bond between the Church in France and the Church in the United
+        States. '
+      source: Agenzia Fides
     - title: Open Doors US presents four-year global petition to United Nations
       url: https://worldea.org/open-doors-arise-africa-petition-un
       date: '2026-12-10'
@@ -9960,6 +9991,7 @@ countries:
       date: ''
       description: ''
       source: ADF International
+    historical_incidents:
     - title: 'Press Release April 5, 2024 “There has never been a more critical time
         to protect religious freedom”: U.S. Senators urged to condemn religious freedom
         violations Read More'
@@ -10445,7 +10477,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id017
+    - *id016
     - *id007
     - *id008
     freedom_house_status: Free
@@ -10705,7 +10737,7 @@ countries:
     - ohchr2024
     - vdem2025forb
     sources:
-    - &id050
+    - &id049
       title: USCIRF 2023 Annual Report - Uganda
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
@@ -10720,8 +10752,8 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id015
     - *id014
+    - *id015
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -11019,7 +11051,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id052
+    - &id051
       title: USCIRF 2023 Annual Report - Algeria
       url: https://www.uscirf.gov/countries/algeria
       date: '2023'
@@ -11346,7 +11378,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id053
+    - &id052
       title: USCIRF 2023 Annual Report - Bangladesh
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
@@ -11673,7 +11705,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id054
+    - &id053
       title: USCIRF 2023 Annual Report - Central African Republic
       url: https://www.uscirf.gov/countries/central-african-republic
       date: '2023'
@@ -11938,7 +11970,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id055
+    - &id054
       title: USCIRF 2023 Annual Report - Egypt
       url: https://www.uscirf.gov/countries/egypt
       date: '2023'
@@ -11954,7 +11986,7 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id017
+    - *id016
     - *id018
     - *id007
     - *id008
@@ -12210,7 +12242,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id056
+    - &id055
       title: USCIRF 2023 Annual Report - Haiti
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
@@ -12450,7 +12482,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id057
+    - &id056
       title: USCIRF 2023 Annual Report - Libya
       url: https://www.uscirf.gov/countries/libya
       date: '2023'
@@ -12762,7 +12794,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id058
+    - &id057
       title: USCIRF 2023 Annual Report - Malaysia
       url: https://www.uscirf.gov/countries/malaysia
       date: '2023'
@@ -13148,7 +13180,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id059
+    - &id058
       title: USCIRF 2023 Annual Report - Myanmar
       url: https://www.uscirf.gov/countries/burma
       date: '2023'
@@ -13167,7 +13199,7 @@ countries:
     - *id006
     - *id011
     - *id022
-    - *id014
+    - *id015
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -13672,7 +13704,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id060
+    - &id059
       title: USCIRF 2023 Annual Report - Sudan
       url: https://www.uscirf.gov/countries/sudan
       date: '2023'
@@ -13689,7 +13721,7 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id015
+    - *id014
     - *id009
     - *id007
     - *id008
@@ -13728,7 +13760,7 @@ countries:
         who fled Sudan in 2016 due to persecution and conflict in the country, was
         at an o
       source: Morning Star News
-    icc_articles: 2
+    icc_articles: 1
     icc_samples:
     - title: Drone Attack Claims More Than 30 Lives in West Kordofan
       url: https://persecution.org/2026/12/09/drone-attack-claims-more-than-30-lives-in-west-kordofan
@@ -13738,15 +13770,6 @@ countries:
         The Sudan People’s Liberation Movement-North (SPLM-N), led by Abdelaziz Adam
         Al-Hilu, has strongly condemned the attack, describing it as a war crime and
         a gr
-      source: International Christian Concern
-    - title: Violence Strikes Worshippers in South Sudan’s Gorom Refugee Camp
-      url: https://persecution.org/2026/11/24/violence-strikes-worshippers-in-south-sudans-gorom-refugee-camp
-      date: '2026-11-24'
-      description: Around 8:30 a.m. on Sunday, Nov. 15, the courtyard of the Darfur
-        Christian Council church in Gorom Refugee Camp near Juba, South Sudan, became
-        a scene of sudden violence. As worshippers gathered for prayer, a group led
-        by Baqir Muhammad Saleh launched a brutal attack. Stones were thrown, sticks
-        were
       source: International Christian Concern
     uscirf_designation: none
     uscirf_key_findings:
@@ -13801,15 +13824,6 @@ countries:
         The Sudan People’s Liberation Movement-North (SPLM-N), led by Abdelaziz Adam
         Al-Hilu, has strongly condemned the attack, describing it as a war crime and
         a gr
-      source: International Christian Concern
-    - title: Violence Strikes Worshippers in South Sudan’s Gorom Refugee Camp
-      url: https://persecution.org/2026/11/24/violence-strikes-worshippers-in-south-sudans-gorom-refugee-camp
-      date: '2026-11-24'
-      description: Around 8:30 a.m. on Sunday, Nov. 15, the courtyard of the Darfur
-        Christian Council church in Gorom Refugee Camp near Juba, South Sudan, became
-        a scene of sudden violence. As worshippers gathered for prayer, a group led
-        by Baqir Muhammad Saleh launched a brutal attack. Stones were thrown, sticks
-        were
       source: International Christian Concern
     archive_modern_excerpt: It was believed that the downfall of the al-Bashir regime
       in April 2019 would lead to an improvement of the situation of Christians. Initially,
@@ -14051,7 +14065,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id061
+    - &id060
       title: USCIRF 2023 Annual Report - Turkey
       url: https://www.uscirf.gov/countries/turkey
       date: '2023'
@@ -14069,7 +14083,7 @@ countries:
     - *id006
     - *id009
     - *id019
-    - *id017
+    - *id016
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -14268,8 +14282,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - fides
-    - aciprensa
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -14483,13 +14495,11 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - fides
-    - aciprensa
     - ohchr2024
     - vdem2025forb
     sources:
     - *id001
-    - &id062
+    - &id061
       title: USCIRF 2023 Annual Report - Venezuela
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
@@ -14504,8 +14514,6 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id014
-    - *id016
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -14514,27 +14522,6 @@ countries:
     christian_population: 25063617
     christian_percentage: 88.12
     acn_classification: discrimination
-    fides_articles: 1
-    fides_samples:
-    - title: 'Priests in times of disaster: Who cares for those who care for others?'
-      url: https://www.fides.org/en/news/78515-Priests_in_times_of_disaster_Who_cares_for_those_who_care_for_others
-      date: '2026-12-04'
-      description: by Laura Gómez Ruiz Bogotá – Who cares for priests when they themselves
-        are affected by the suffering of their communities? This question gave rise
-        to “Caring for those who care”, a gathering that brought together 38 priests
-        from Colombia and Venezuela who have been supporting communities affected
-        b
-      source: Agenzia Fides
-    aciprensa_articles: 1
-    aciprensa_samples:
-    - title: 'Venezuela: Obispo pide Misas de reparación tras vandalismo y profanación
-        de la Basílica de Coromoto'
-      url: https://www.ewtnnews.com/es/mundo/america/misas-reparacion-profanacion-basilica-coromoto
-      date: '2026-12-09'
-      description: Los muros de las iglesias fueron pintados con consignas en contra
-        del obispo local, luego de que denunciara las violaciones a los derechos fundamentales
-        y exigiera elecciones libres y transparentes.
-      source: ACI Prensa
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/venezuela/
     state_dept_executive_summary: The constitution provides for freedom of religion
       on the condition its practice does not violate public morality, decency, or
@@ -14562,24 +14549,6 @@ countries:
       Radio Fe y Alegria.
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1465
-    recent_incidents:
-    - title: 'Venezuela: Obispo pide Misas de reparación tras vandalismo y profanación
-        de la Basílica de Coromoto'
-      url: https://www.ewtnnews.com/es/mundo/america/misas-reparacion-profanacion-basilica-coromoto
-      date: '2026-12-09'
-      description: Los muros de las iglesias fueron pintados con consignas en contra
-        del obispo local, luego de que denunciara las violaciones a los derechos fundamentales
-        y exigiera elecciones libres y transparentes.
-      source: ACI Prensa
-    - title: 'Priests in times of disaster: Who cares for those who care for others?'
-      url: https://www.fides.org/en/news/78515-Priests_in_times_of_disaster_Who_cares_for_those_who_care_for_others
-      date: '2026-12-04'
-      description: by Laura Gómez Ruiz Bogotá – Who cares for priests when they themselves
-        are affected by the suffering of their communities? This question gave rise
-        to “Caring for those who care”, a gathering that brought together 38 priests
-        from Colombia and Venezuela who have been supporting communities affected
-        b
-      source: Agenzia Fides
     archive_modern_excerpt: The constitution provides for freedom of religion on the
       condition its practice does not violate public morality, decency, or public
       order. A 1964 concordat governs relations between Venezuela and the Holy See
@@ -14721,7 +14690,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id063
+    - &id062
       title: USCIRF 2023 Annual Report - Zimbabwe
       url: https://www.uscirf.gov/annual-reports
       date: '2023'
@@ -16208,7 +16177,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id078
+    - &id077
       title: USCIRF 2025 Annual Report - Uzbekistan
       url: https://www.uscirf.gov/countries/uzbekistan
       date: '2025'
@@ -16736,7 +16705,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id077
+    - &id076
       title: USCIRF 2025 Annual Report - Turkmenistan
       url: https://www.uscirf.gov/countries/turkmenistan
       date: '2025'
@@ -17261,7 +17230,7 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id015
+    - *id014
     - *id022
     - *id007
     - *id008
@@ -17912,7 +17881,7 @@ countries:
     - *id004
     - *id006
     - *id022
-    - *id017
+    - *id016
     - *id007
     - *id008
     opendoors_ranking: 29
@@ -18428,7 +18397,7 @@ countries:
     - *id005
     - *id006
     - *id012
-    - *id014
+    - *id015
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -18910,7 +18879,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id075
+    - &id074
       title: USCIRF 2025 Annual Report - Kazakhstan
       url: https://www.uscirf.gov/countries/kazakhstan
       date: '2025'
@@ -19209,7 +19178,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id079
+    - &id078
       title: USCIRF 2025 Annual Report - Tajikistan
       url: https://www.uscirf.gov/countries/tajikistan
       date: '2025'
@@ -20307,7 +20276,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id076
+    - &id075
       title: USCIRF 2025 Annual Report - Kyrgyzstan
       url: https://www.uscirf.gov/countries/kyrgyzstan
       date: '2025'
@@ -20538,7 +20507,6 @@ countries:
     - acn2025
     - barnabas
     - wea
-    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -20604,7 +20572,6 @@ countries:
     - acn2025
     - barnabas
     - wea
-    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
@@ -20623,10 +20590,6 @@ countries:
     - *id006
     - *id022
     - *id024
-    - &id071
-      title: GDELT Global Database of Events, Language, and Tone
-      url: https://www.gdeltproject.org/
-      date: '2025'
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -20665,23 +20628,6 @@ countries:
         the attack by masked men that targeted a church funeral in the village of
         Hmoud in the
       source: WEA
-    gdelt_articles: 2
-    gdelt_samples:
-    - title: Jordan highest court confirms death sentences over church massacre |
-        JNS
-      url: https://www.clevelandjewishnews.com/jns/jordan-s-highest-court-confirms-death-sentences-over-church-massacre/article_31823b3a-bc22-54e5-947e-33982cde0879.html
-      date: '2026-11-29'
-      description: ''
-      source: GDELT
-    - title: Death sentences upheld for Jordan church attack shooters
-      url: https://www.jpost.com/middle-east/article-916493
-      date: '2026-11-29'
-      description: ''
-      source: GDELT
-    gdelt_recent_articles: 2
-    gdelt_sample_urls:
-    - https://www.clevelandjewishnews.com/jns/jordan-s-highest-court-confirms-death-sentences-over-church-massacre/article_31823b3a-bc22-54e5-947e-33982cde0879.html
-    - https://www.jpost.com/middle-east/article-916493
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/jordan/
     state_dept_executive_summary: The constitution declares Islam the religion of
       the state but safeguards “the free exercise of all forms of worship and religious
@@ -20712,17 +20658,6 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1525
     recent_incidents:
-    - title: Jordan highest court confirms death sentences over church massacre |
-        JNS
-      url: https://www.clevelandjewishnews.com/jns/jordan-s-highest-court-confirms-death-sentences-over-church-massacre/article_31823b3a-bc22-54e5-947e-33982cde0879.html
-      date: '2026-11-29'
-      description: ''
-      source: GDELT
-    - title: Death sentences upheld for Jordan church attack shooters
-      url: https://www.jpost.com/middle-east/article-916493
-      date: '2026-11-29'
-      description: ''
-      source: GDELT
     - title: WEA delegation lays wreath for Christians killed in Jordan church attack
       url: https://worldea.org/wea-delegation-karak-jordan-church-attack
       date: '2026-11-02'
@@ -22099,7 +22034,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id072
+    - &id071
       title: USCIRF 2025 Annual Report - Russia
       url: https://www.uscirf.gov/countries/russia
       date: '2025'
@@ -22115,7 +22050,7 @@ countries:
     - *id004
     - *id006
     - *id025
-    - *id026
+    - *id017
     - *id023
     - *id007
     - *id008
@@ -22156,8 +22091,17 @@ countries:
         “Khmers Rouges du Kremlin”: The Killing Fields as a Product, not an Accident,
         of Communism first appeared on Bitter Winter .'
       source: Bitter Winter
-    hrwf_articles: 2
+    hrwf_articles: 3
     hrwf_samples:
+    - title: 'UKRAINE: Developing a religious security framework in the context of
+        Russia’s war'
+      url: https://hrwf.eu/ukraine-developing-a-religious-security-framework-in-the-context-of-russias-war
+      date: '2026-12-11'
+      description: 'UKRAINE: Developing a religious security framework in the context
+        of Russia’s war Strengthening the system of response to emerging threats HRWF
+        (11.12.2026) The current situation in the field of religious security in Ukraine
+        is shaped by interrelated external and internal threats which, in the conte'
+      source: Human Rights Without Frontiers
     - title: 'CRIMEA: 8 years in prison for a Jehovah’s Witness being denied the right
         to worship'
       url: https://hrwf.eu/crimea-8-years-in-prison-for-a-jehovahs-witness-denied-the-right-to-worship
@@ -22217,6 +22161,15 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 2141
     recent_incidents:
+    - title: 'UKRAINE: Developing a religious security framework in the context of
+        Russia’s war'
+      url: https://hrwf.eu/ukraine-developing-a-religious-security-framework-in-the-context-of-russias-war
+      date: '2026-12-11'
+      description: 'UKRAINE: Developing a religious security framework in the context
+        of Russia’s war Strengthening the system of response to emerging threats HRWF
+        (11.12.2026) The current situation in the field of religious security in Ukraine
+        is shaped by interrelated external and internal threats which, in the conte'
+      source: Human Rights Without Frontiers
     - title: 'CRIMEA: 8 years in prison for a Jehovah’s Witness being denied the right
         to worship'
       url: https://hrwf.eu/crimea-8-years-in-prison-for-a-jehovahs-witness-denied-the-right-to-worship
@@ -22408,7 +22361,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id073
+    - &id072
       title: USCIRF 2025 Annual Report - Azerbaijan
       url: https://www.uscirf.gov/countries/azerbaijan
       date: '2025'
@@ -22578,7 +22531,7 @@ countries:
     - vdem2025forb
     sources:
     - *id001
-    - &id074
+    - &id073
       title: USCIRF 2025 Annual Report - Sri Lanka
       url: https://www.uscirf.gov/countries/sri-lanka
       date: '2025'
@@ -23462,6 +23415,7 @@ countries:
     - acn2025
     - icc2026
     - infochretienne
+    - cna
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -23567,10 +23521,11 @@ countries:
     - acn2025
     - icc2026
     - infochretienne
+    - cna
     - ohchr2024
     - vdem2025forb
     sources:
-    - &id064
+    - &id063
       title: U.S. State Department IRF Report 2023 - Kenya
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/kenya/
       date: '2023'
@@ -23584,6 +23539,7 @@ countries:
     - *id006
     - *id009
     - *id012
+    - *id020
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -23610,6 +23566,16 @@ countries:
       date: '2026-11-24'
       description: ''
       source: Info Chrétienne
+    cna_articles: 1
+    cna_samples:
+    - title: Irish priest who taught generations of missionaries in Kenya dies at
+        90
+      url: https://www.ewtnnews.com/world/irish-priest-who-taught-generations-of-missionaries-in-kenya-dies-at-90
+      date: '2026-12-11'
+      description: Irish priest devoted to missions in Kenya dies; bishops in Philippines
+        prohibit use of phones at Mass; Marian statue vandalized in Belgium again;
+        and more in this week’s round up of world news.
+      source: Catholic News Agency
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/kenya/
     state_dept_executive_summary: The constitution stipulates there shall be no state
       religion and prohibits religious discrimination. The constitution provides for
@@ -23639,6 +23605,14 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 2264
     recent_incidents:
+    - title: Irish priest who taught generations of missionaries in Kenya dies at
+        90
+      url: https://www.ewtnnews.com/world/irish-priest-who-taught-generations-of-missionaries-in-kenya-dies-at-90
+      date: '2026-12-11'
+      description: Irish priest devoted to missions in Kenya dies; bishops in Philippines
+        prohibit use of phones at Mass; Marian statue vandalized in Belgium again;
+        and more in this week’s round up of world news.
+      source: Catholic News Agency
     - title: Al-Shabab Militants Storm Juhudi Village in Kenya’s Lamu County
       url: https://persecution.org/2026/12/08/al-shabab-militants-storm-juhudi-village-in-kenyas-lamu-county
       date: '2026-12-08'
@@ -23826,7 +23800,7 @@ countries:
     - acn2025
     - ohchr2024
     sources:
-    - &id065
+    - &id064
       title: U.S. State Department IRF Report 2023 - Tanzania
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/tanzania/
       date: '2023'
@@ -23948,7 +23922,7 @@ countries:
     - acn2025
     - ohchr2024
     sources:
-    - &id066
+    - &id065
       title: U.S. State Department IRF Report 2023 - Kuwait
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/kuwait/
       date: '2023'
@@ -24095,7 +24069,7 @@ countries:
     - acn2025
     - ohchr2024
     sources:
-    - &id067
+    - &id066
       title: U.S. State Department IRF Report 2023 - United Arab Emirates
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/united-arab-emirates/
       date: '2023'
@@ -24216,7 +24190,7 @@ countries:
     - acn2025
     - ohchr2024
     sources:
-    - &id068
+    - &id067
       title: U.S. State Department IRF Report 2023 - Lebanon
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/lebanon/
       date: '2023'
@@ -24295,6 +24269,7 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
+    - fides
     - ohchr2024
   pew_slug: ''
   metadata:
@@ -24365,9 +24340,10 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
+    - fides
     - ohchr2024
     sources:
-    - &id069
+    - &id068
       title: U.S. State Department IRF Report 2023 - Nepal
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/nepal/
       date: '2023'
@@ -24375,6 +24351,7 @@ countries:
     - *id002
     - *id004
     - *id006
+    - *id015
     - *id007
     freedom_house_status: Partly Free
     freedom_house_pr: 3
@@ -24384,6 +24361,18 @@ countries:
     christian_population: 509335
     christian_percentage: 1.76
     acn_classification: discrimination
+    fides_articles: 1
+    fides_samples:
+    - title: 'AASIA/NEPAL - New Diocese of Kathmandu, Father Perumana: “Our God is
+        a God of surprises”'
+      url: https://www.fides.org/en/news/78536-AASIA_NEPAL_New_Diocese_of_Kathmandu_Father_Perumana_Our_God_is_a_God_of_surprises
+      date: '2026-12-11'
+      description: 'by Paolo Affatato Kathmandu – “I am grateful to God for everything
+        he has done in my life. My appointment came as a surprise: our God is a God
+        of surprises.” With these words, shared with Fides News Agency, Father Pius
+        Joseph Perumana welcomed the decision of Pope Leo XIV to appoint him as the
+        first'
+      source: Agenzia Fides
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/nepal/
     state_dept_executive_summary: The constitution establishes the country as a “secular
       state” but defines secular as the “protection of religion and culture handed
@@ -24529,6 +24518,17 @@ countries:
       adopted in Province 2, which goes beyond the 2011 Caste-based Discrimination
       and Untouchability (Offence and Punishment) Act precisely with that objective
       in mind.</p>'
+    recent_incidents:
+    - title: 'AASIA/NEPAL - New Diocese of Kathmandu, Father Perumana: “Our God is
+        a God of surprises”'
+      url: https://www.fides.org/en/news/78536-AASIA_NEPAL_New_Diocese_of_Kathmandu_Father_Perumana_Our_God_is_a_God_of_surprises
+      date: '2026-12-11'
+      description: 'by Paolo Affatato Kathmandu – “I am grateful to God for everything
+        he has done in my life. My appointment came as a surprise: our God is a God
+        of surprises.” With these words, shared with Fides News Agency, Father Pius
+        Joseph Perumana welcomed the decision of Pope Leo XIV to appoint him as the
+        first'
+      source: Agenzia Fides
     archive_modern_excerpt: The constitution establishes the country as a “secular
       state” but defines secular as the “protection of religion and culture handed
       down from the time immemorial.” It provides for the right of citizens to profess
@@ -24564,7 +24564,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - icc2026
     - ohchr2024
   pew_slug: ''
   metadata:
@@ -24714,17 +24713,15 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - icc2026
     - ohchr2024
     sources:
-    - &id070
+    - &id069
       title: U.S. State Department IRF Report 2023 - South Sudan
       url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/south-sudan/
       date: '2023'
     - *id002
     - *id004
     - *id006
-    - *id009
     - *id007
     freedom_house_status: Not Free
     freedom_house_pr: 7
@@ -24732,17 +24729,6 @@ countries:
     christian_population: 6472748
     christian_percentage: 60.5
     acn_classification: under_observation
-    icc_articles: 1
-    icc_samples:
-    - title: Violence Strikes Worshippers in South Sudan’s Gorom Refugee Camp
-      url: https://persecution.org/2026/11/24/violence-strikes-worshippers-in-south-sudans-gorom-refugee-camp
-      date: '2026-11-24'
-      description: Around 8:30 a.m. on Sunday, Nov. 15, the courtyard of the Darfur
-        Christian Council church in Gorom Refugee Camp near Juba, South Sudan, became
-        a scene of sudden violence. As worshippers gathered for prayer, a group led
-        by Baqir Muhammad Saleh launched a brutal attack. Stones were thrown, sticks
-        were
-      source: International Christian Concern
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/south-sudan/
     state_dept_executive_summary: The transitional constitution, effective through
       February 2025, provides for separation of religion and state, prohibits religious
@@ -24771,16 +24757,6 @@ countries:
       resulting in more than 50 deaths.
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 675
-    recent_incidents:
-    - title: Violence Strikes Worshippers in South Sudan’s Gorom Refugee Camp
-      url: https://persecution.org/2026/11/24/violence-strikes-worshippers-in-south-sudans-gorom-refugee-camp
-      date: '2026-11-24'
-      description: Around 8:30 a.m. on Sunday, Nov. 15, the courtyard of the Darfur
-        Christian Council church in Gorom Refugee Camp near Juba, South Sudan, became
-        a scene of sudden violence. As worshippers gathered for prayer, a group led
-        by Baqir Muhammad Saleh launched a brutal attack. Stones were thrown, sticks
-        were
-      source: International Christian Concern
     archive_modern_excerpt: The transitional constitution, effective through February
       2025, provides for separation of religion and state, prohibits religious discrimination,
       and provides religious groups freedom to worship and assemble, organize themselves,
@@ -24801,71 +24777,71 @@ sources:
       Faith 2022-24 / Report on Christian persecution
     url: https://acninternational.org/new-acn-report-persecution-of-christians-has-worsened-around-the-globe/
     date: '2024'
-  uscirf2023afghanistan: *id027
-  bbc2021: *id028
-  uscirf2023china: *id029
-  pew2023china: *id030
-  uscirf2023colombia: *id031
-  uscirf2023cuba: *id032
-  uscirf2023eritrea: *id033
-  uscirf2023india: *id034
-  uscirf2023indonesia: *id035
-  uscirf2023iran: *id036
-  uscirf2023iraq: *id037
-  uscirf2023laos: *id038
-  uscirf2023mexico: *id039
-  uscirf2023nicaragua: *id040
-  uscirf2023nigeria: *id041
-  uscirf2023northkorea: *id042
-  uscirf2023pakistan: *id043
-  uscirf2023saudiarabia: *id044
-  uscirf2023somalia: *id045
-  uscirf2023syria: *id046
-  uscirf2023vietnam: *id047
-  uscirf2023yemen: *id048
-  uscirf2023unitedstates: *id049
-  uscirf2023uganda: *id050
-  pew2023america: *id051
-  uscirf2023algeria: *id052
-  uscirf2023bangladesh: *id053
-  uscirf2023car: *id054
-  uscirf2023egypt: *id055
-  uscirf2023haiti: *id056
-  uscirf2023libya: *id057
-  uscirf2023malaysia: *id058
-  uscirf2023myanmar: *id059
-  uscirf2023sudan: *id060
-  uscirf2023turkey: *id061
-  uscirf2023venezuela: *id062
-  uscirf2023zimbabwe: *id063
+  uscirf2023afghanistan: *id026
+  bbc2021: *id027
+  uscirf2023china: *id028
+  pew2023china: *id029
+  uscirf2023colombia: *id030
+  uscirf2023cuba: *id031
+  uscirf2023eritrea: *id032
+  uscirf2023india: *id033
+  uscirf2023indonesia: *id034
+  uscirf2023iran: *id035
+  uscirf2023iraq: *id036
+  uscirf2023laos: *id037
+  uscirf2023mexico: *id038
+  uscirf2023nicaragua: *id039
+  uscirf2023nigeria: *id040
+  uscirf2023northkorea: *id041
+  uscirf2023pakistan: *id042
+  uscirf2023saudiarabia: *id043
+  uscirf2023somalia: *id044
+  uscirf2023syria: *id045
+  uscirf2023vietnam: *id046
+  uscirf2023yemen: *id047
+  uscirf2023unitedstates: *id048
+  uscirf2023uganda: *id049
+  pew2023america: *id050
+  uscirf2023algeria: *id051
+  uscirf2023bangladesh: *id052
+  uscirf2023car: *id053
+  uscirf2023egypt: *id054
+  uscirf2023haiti: *id055
+  uscirf2023libya: *id056
+  uscirf2023malaysia: *id057
+  uscirf2023myanmar: *id058
+  uscirf2023sudan: *id059
+  uscirf2023turkey: *id060
+  uscirf2023venezuela: *id061
+  uscirf2023zimbabwe: *id062
   freedomhouse2024: *id002
   statedepartment2023:
     title: U.S. State Department International Religious Freedom Report 2023
     url: https://www.state.gov/international-religious-freedom-reports/
     date: '2023'
-  statedepartment2023kenya: *id064
-  statedepartment2023tanzania: *id065
-  statedepartment2023kuwait: *id066
-  statedepartment2023unitedarabemirates: *id067
-  statedepartment2023lebanon: *id068
-  statedepartment2023nepal: *id069
-  statedepartment2023southsudan: *id070
+  statedepartment2023kenya: *id063
+  statedepartment2023tanzania: *id064
+  statedepartment2023kuwait: *id065
+  statedepartment2023unitedarabemirates: *id066
+  statedepartment2023lebanon: *id067
+  statedepartment2023nepal: *id068
+  statedepartment2023southsudan: *id069
   ohchr2024: *id007
-  gdelt2025: *id071
+  gdelt2025: *id070
   owid2024: *id004
   odwwl2026: *id003
-  uscirf2025russia: *id072
-  uscirf2025azerbaijan: *id073
-  uscirf2025srilanka: *id074
-  uscirf2025kazakhstan: *id075
-  uscirf2025kyrgyzstan: *id076
-  uscirf2025turkmenistan: *id077
-  uscirf2025uzbekistan: *id078
-  uscirf2025tajikistan: *id079
-  morningstarnews2026: *id015
+  uscirf2025russia: *id071
+  uscirf2025azerbaijan: *id072
+  uscirf2025srilanka: *id073
+  uscirf2025kazakhstan: *id074
+  uscirf2025kyrgyzstan: *id075
+  uscirf2025turkmenistan: *id076
+  uscirf2025uzbekistan: *id077
+  uscirf2025tajikistan: *id078
+  morningstarnews2026: *id014
   infochretienne: *id012
-  fides: *id014
-  aciprensa: *id016
+  fides: *id015
+  aciprensa: *id079
   vid2026:
     title: Violent Incidents Database (IIRF/GCR)
     url: https://iirf.global/vid/
@@ -24879,7 +24855,7 @@ sources:
   icc2026: *id009
   forum18: *id025
   mec: *id021
-  bitterwinter: *id026
+  bitterwinter: *id017
   releaseintl: *id010
   vom2026: *id011
   chinaaid:
@@ -24899,7 +24875,7 @@ sources:
   csi: *id019
   cna: *id020
   hrwf: *id023
-  adf: *id017
+  adf: *id016
   wea: *id024
   jubilee: *id018
   statedepartment2023afghanistan: *id080
@@ -25445,83 +25421,83 @@ sources:
     date: '2023'
 fetched:
   natural_earth_geojson: data/fetched/natural_earth_110m.geojson
-  generated_at: 2026-12-10 22:28 UTC
+  generated_at: 2026-12-11 23:19 UTC
   source_statuses:
   - name: aciprensa
     status: ok
-    fetched_at: '2026-12-10T22:27:41.275144+00:00'
+    fetched_at: '2026-12-11T23:19:09.100300+00:00'
     message: null
   - name: acn
     status: ok
-    fetched_at: '2026-12-10T22:27:11.696859+00:00'
+    fetched_at: '2026-12-11T23:18:40.426114+00:00'
     message: null
   - name: adf
     status: ok
-    fetched_at: '2026-12-10T22:27:43.124116+00:00'
+    fetched_at: '2026-12-11T23:19:11.161277+00:00'
     message: null
   - name: amnesty
     status: ok
-    fetched_at: '2026-12-10T22:27:32.358748+00:00'
+    fetched_at: '2026-12-11T23:18:58.743151+00:00'
     message: null
   - name: barnabas
     status: ok
-    fetched_at: '2026-12-10T22:27:34.870252+00:00'
+    fetched_at: '2026-12-11T23:19:01.147041+00:00'
     message: null
   - name: bitterwinter
     status: ok
-    fetched_at: '2026-12-10T22:27:17.730681+00:00'
+    fetched_at: '2026-12-11T23:18:46.201815+00:00'
     message: null
   - name: chinaaid
     status: failed
-    fetched_at: '2026-12-10T22:27:22.905392+00:00'
+    fetched_at: '2026-12-11T23:18:51.440067+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: cna
     status: ok
-    fetched_at: '2026-12-10T22:27:37.943091+00:00'
+    fetched_at: '2026-12-11T23:19:07.206400+00:00'
     message: null
   - name: csi
     status: ok
-    fetched_at: '2026-12-10T22:27:37.525972+00:00'
+    fetched_at: '2026-12-11T23:19:06.788714+00:00'
     message: null
   - name: csw
     status: ok
-    fetched_at: '2026-12-10T22:27:13.319772+00:00'
+    fetched_at: '2026-12-11T23:18:42.819727+00:00'
     message: null
   - name: fides
     status: ok
-    fetched_at: '2026-12-10T22:27:40.272129+00:00'
+    fetched_at: '2026-12-11T23:19:08.626649+00:00'
     message: null
   - name: forum18
     status: ok
-    fetched_at: '2026-12-10T22:27:15.216333+00:00'
+    fetched_at: '2026-12-11T23:18:44.511913+00:00'
     message: null
   - name: freedomhouse
     status: ok
-    fetched_at: '2026-12-10T22:19:31.789813+00:00'
+    fetched_at: '2026-12-11T23:11:42.782626+00:00'
     message: null
   - name: gcr
     status: ok
-    fetched_at: '2026-12-10T22:27:10.542856+00:00'
+    fetched_at: '2026-12-11T23:18:39.049796+00:00'
     message: null
   - name: gdelt
     status: partial
-    fetched_at: '2026-12-10T22:24:28.619666+00:00'
-    message: 2 of 4 queries failed
+    fetched_at: '2026-12-11T23:16:24.314855+00:00'
+    message: 3 of 4 queries failed
   - name: hrw
     status: ok
-    fetched_at: '2026-12-10T22:27:28.862938+00:00'
+    fetched_at: '2026-12-11T23:18:57.970039+00:00'
     message: null
   - name: hrwf
     status: ok
-    fetched_at: '2026-12-10T22:27:42.295730+00:00'
+    fetched_at: '2026-12-11T23:19:10.293201+00:00'
     message: null
   - name: icc
     status: ok
-    fetched_at: '2026-12-10T22:27:14.104556+00:00'
+    fetched_at: '2026-12-11T23:18:43.708757+00:00'
     message: null
   - name: infochretienne
     status: ok
-    fetched_at: '2026-12-10T22:27:24.844022+00:00'
+    fetched_at: '2026-12-11T23:18:53.277598+00:00'
     message: null
   - name: ippforb
     status: failed
@@ -25529,44 +25505,44 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: jubilee
     status: ok
-    fetched_at: '2026-12-10T22:27:44.618509+00:00'
+    fetched_at: '2026-12-11T23:19:13.104748+00:00'
     message: null
   - name: mec
     status: ok
-    fetched_at: '2026-12-10T22:27:17.060097+00:00'
+    fetched_at: '2026-12-11T23:18:45.356703+00:00'
     message: null
   - name: morningstarnews
     status: ok
-    fetched_at: '2026-12-10T22:27:01.280774+00:00'
+    fetched_at: '2026-12-11T23:18:29.801405+00:00'
     message: null
   - name: natural_earth_110m
     url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/refs/heads/master/geojson/ne_110m_admin_0_countries.geojson
     status: ok
-    fetched_at: '2026-12-10T22:27:45.864497+00:00'
+    fetched_at: '2026-12-11T23:19:13.502086+00:00'
     message: null
   - name: ohchr
     status: ok
-    fetched_at: '2026-12-10T22:27:01.101534+00:00'
+    fetched_at: '2026-12-11T23:18:28.506573+00:00'
     message: null
   - name: opendoors
     status: ok
-    fetched_at: '2026-12-10T22:19:30.713547+00:00'
+    fetched_at: '2026-12-11T23:11:41.631804+00:00'
     message: null
   - name: osce
     status: ok
-    fetched_at: '2026-12-10T22:27:28.681841+00:00'
+    fetched_at: '2026-12-11T23:18:57.652345+00:00'
     message: null
   - name: owid
     status: ok
-    fetched_at: '2026-12-10T22:19:36.997075+00:00'
+    fetched_at: '2026-12-11T23:11:45.686937+00:00'
     message: null
   - name: releaseintl
     status: ok
-    fetched_at: '2026-12-10T22:27:18.975744+00:00'
+    fetched_at: '2026-12-11T23:18:47.365355+00:00'
     message: null
   - name: statedepartment
     status: ok
-    fetched_at: '2026-12-10T22:22:01.792507+00:00'
+    fetched_at: '2026-12-11T23:14:14.237443+00:00'
     message: null
   - name: unsrforb
     status: failed
@@ -25574,23 +25550,23 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: uscirf
     status: ok
-    fetched_at: '2026-12-10T22:20:14.828258+00:00'
+    fetched_at: '2026-12-11T23:12:23.935752+00:00'
     message: null
   - name: vid
     status: partial
-    fetched_at: '2026-12-10T22:27:09.117991+00:00'
+    fetched_at: '2026-12-11T23:18:37.414665+00:00'
     message: parse_limited
   - name: vom
     status: ok
-    fetched_at: '2026-12-10T22:27:19.939395+00:00'
+    fetched_at: '2026-12-11T23:18:48.372840+00:00'
     message: null
   - name: wea
     status: ok
-    fetched_at: '2026-12-10T22:27:44.301592+00:00'
+    fetched_at: '2026-12-11T23:19:12.240814+00:00'
     message: null
   - name: wikipedia
     status: ok
-    fetched_at: '2026-12-10T22:28:10.184181+00:00'
+    fetched_at: '2026-12-11T23:19:37.847866+00:00'
     message: ok=70 partial=0 failed=0
   data_sources:
     freedom_house: data/fetched/freedom_house.json
