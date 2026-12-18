@@ -2168,7 +2168,6 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - amnesty
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -2251,7 +2250,6 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - amnesty
     - ohchr2024
     - vdem2025forb
     sources:
@@ -2273,10 +2271,6 @@ countries:
     - *id004
     - *id005
     - *id006
-    - &id026
-      title: Amnesty International
-      url: https://www.amnesty.org/
-      date: '2026'
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -2294,17 +2288,6 @@ countries:
       "@type": "Question", "name": "What are the main causes of modern Christian persecution?",
       "acceptedAnswer": { "@type"'
     acn_classification: persecution
-    amnesty_articles: 1
-    amnesty_samples:
-    - title: 'Equatorial Guinea: Christian refugee risks return to Eritrea: Filimon
-        Ghirmay'
-      url: https://www.amnesty.org/en/documents/afr24/1777/2026/en
-      date: '2026-12-15'
-      description: Filimon Ghirmay, a refugee from Eritrea, removed by the US to Equatorial
-        Guinea in November 2025, is at imminent risk of refoulement back to Eritrea.
-        If forcibly returned to Eritrea, he would be at real risk of persecution due
-        to his Christian faith and political beliefs. Since his unlawful transfer
-      source: Amnesty International
     uscirf_designation: CPC
     uscirf_key_findings:
     - The government in Eritrea systematically persecutes individuals for their faith
@@ -2373,16 +2356,6 @@ countries:
       opposition;</p><p class="merged-reco" data-par-number="92">(i) An increase in
       ethnic and political tensions in Eritrea and for Eritreans in the diaspora as
       a result of the rifts opened by the war in Tigray. </p>'
-    recent_incidents:
-    - title: 'Equatorial Guinea: Christian refugee risks return to Eritrea: Filimon
-        Ghirmay'
-      url: https://www.amnesty.org/en/documents/afr24/1777/2026/en
-      date: '2026-12-15'
-      description: Filimon Ghirmay, a refugee from Eritrea, removed by the US to Equatorial
-        Guinea in November 2025, is at imminent risk of refoulement back to Eritrea.
-        If forcibly returned to Eritrea, he would be at real risk of persecution due
-        to his Christian faith and political beliefs. Since his unlawful transfer
-      source: Amnesty International
     archive_modern_excerpt: Eritrea has many complex actors-as well as victims-of
       discrimination, hostility and other forms of persecution. Young Christians are
       being forced to join the armed forces indefinitely as per the law of the country
@@ -2453,7 +2426,6 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - morningstarnews2026
     - icc2026
     - releaseintl
     - vom2026
@@ -2756,7 +2728,6 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - morningstarnews2026
     - icc2026
     - releaseintl
     - vom2026
@@ -2783,10 +2754,6 @@ countries:
     - *id004
     - *id005
     - *id006
-    - &id013
-      title: Morning Star News - Christian Persecution Reports
-      url: https://morningstarnews.org/
-      date: '2026'
     - *id009
     - *id010
     - *id011
@@ -2813,17 +2780,6 @@ countries:
       this violence. Boko Haram, the Islamic State West Africa Province (ISWAP), Fulani
       ethnic militias, and a newer group
     acn_classification: persecution
-    morningstarnews_articles: 1
-    morningstarnews_samples:
-    - title: Christians Beaten in India Threatened with Expulsion
-      url: https://morningstarnews.org/2026/11/christians-beaten-in-india-threatened-with-expulsion
-      date: '2026-11-30'
-      description: NEW DELHI (Morning Star News) – Hindu extremists who beat Christians
-        worshipping in a home in October have threatened to expel them from their
-        village if police take action against them, sources said. Hindu extremists
-        led a mob to attack two families worshiping inside their home on Oct. 26 in
-        West A
-      source: Morning Star News
     icc_articles: 3
     icc_samples:
     - title: Karnataka Moves to Scrap Anti-Conversion Law
@@ -3011,15 +2967,6 @@ countries:
         convert economically disadvantaged Hindus to Christianity. The arrests have
         renewed '
       source: International Christian Concern
-    - title: Christians Beaten in India Threatened with Expulsion
-      url: https://morningstarnews.org/2026/11/christians-beaten-in-india-threatened-with-expulsion
-      date: '2026-11-30'
-      description: NEW DELHI (Morning Star News) – Hindu extremists who beat Christians
-        worshipping in a home in October have threatened to expel them from their
-        village if police take action against them, sources said. Hindu extremists
-        led a mob to attack two families worshiping inside their home on Oct. 26 in
-        West A
-      source: Morning Star News
     - title: Threat of ‘draconian’ regulations in India
       url: https://releaseinternational.org/podcast-india
       date: '2026-06-04'
@@ -3111,6 +3058,7 @@ countries:
     - owid2024
     - acn2025
     - morningstarnews2026
+    - hrw
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -3635,6 +3583,7 @@ countries:
     - owid2024
     - acn2025
     - morningstarnews2026
+    - hrw
     - ohchr2024
     - vdem2025forb
     sources:
@@ -3654,7 +3603,14 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id013
+    - &id013
+      title: Morning Star News - Christian Persecution Reports
+      url: https://morningstarnews.org/
+      date: '2026'
+    - &id022
+      title: Human Rights Watch
+      url: https://www.hrw.org/
+      date: '2026'
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -3673,6 +3629,17 @@ countries:
         of harm to the pastor arising from Muslim residents’ opposition, according
         to local media. The decision to suspend worship services of the Gereja '
       source: Morning Star News
+    hrw_articles: 1
+    hrw_samples:
+    - title: Violence in Indonesia’s Papua Provinces Sparks Unrest
+      url: https://www.hrw.org/news/2026/12/17/violence-in-indonesias-papua-provinces-sparks-unrest
+      date: '2026-12-17'
+      description: Click to expand Image Papuans protest against rights violations
+        in Indonesia's Papua province outside the UN office in Jakarta, December 10,
+        2026. © 2026 Willy Kurniawan/Reuters Dozens were injured on December 14 when
+        Papuan protesters clashed with the police outside the United Nations office
+        in Jak
+      source: Human Rights Watch
     uscirf_designation: SWL
     uscirf_key_findings:
     - Indonesia’s religious freedom conditions are poor. Despite constitutional FoRB
@@ -3711,6 +3678,15 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1614
     recent_incidents:
+    - title: Violence in Indonesia’s Papua Provinces Sparks Unrest
+      url: https://www.hrw.org/news/2026/12/17/violence-in-indonesias-papua-provinces-sparks-unrest
+      date: '2026-12-17'
+      description: Click to expand Image Papuans protest against rights violations
+        in Indonesia's Papua province outside the UN office in Jakarta, December 10,
+        2026. © 2026 Willy Kurniawan/Reuters Dozens were injured on December 14 when
+        Papuan protesters clashed with the police outside the United Nations office
+        in Jak
+      source: Human Rights Watch
     - title: Church’s Worship Services Suspended in Indonesia Due to Threat
       url: https://morningstarnews.org/2026/12/churchs-worship-services-suspended-in-indonesia-due-to-threat
       date: '2026-12-15'
@@ -4239,7 +4215,6 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -4327,7 +4302,6 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
@@ -4349,10 +4323,6 @@ countries:
     - *id004
     - *id005
     - *id006
-    - &id071
-      title: GDELT Global Database of Events, Language, and Tone
-      url: https://www.gdeltproject.org/
-      date: '2025'
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -4369,17 +4339,6 @@ countries:
       their daily lives. Send Bibles and support to your persecuted brothers and sisters
       today. learn more Copy Link <a href="https://twitter.com/share?text=Christian+Persecution+by+the+Numbers%3A+2026+
     acn_classification: discrimination
-    gdelt_articles: 1
-    gdelt_samples:
-    - title: Christian Filmmaker Who Fled Persecution In Iraq Warns Of Rising Islamification
-        In U . S .
-      url: https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
-      date: '2026-11-29'
-      description: ''
-      source: GDELT
-    gdelt_recent_articles: 1
-    gdelt_sample_urls:
-    - https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
     uscirf_designation: SWL
     uscirf_key_findings:
     - Iraq’s religious communities face ongoing challenges 11 years after the Islamic
@@ -4456,13 +4415,6 @@ countries:
       28 (2010) on the core obligations of States Parties under article&nbsp;2 of
       the Convention, in which it is affirmed that religious law may not infringe
       women’s rights.</p>
-    recent_incidents:
-    - title: Christian Filmmaker Who Fled Persecution In Iraq Warns Of Rising Islamification
-        In U . S .
-      url: https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
-      date: '2026-11-29'
-      description: ''
-      source: GDELT
     archive_modern_excerpt: The main focus of pressure on Iraqi Christians following
       the territorial losses by the Islamic State group (IS) has been the Shia militias
       backed by Iran. However, IS continued its attacks against civilians, infrastructure
@@ -5728,7 +5680,7 @@ countries:
     - *id013
     - *id009
     - *id014
-    - &id023
+    - &id024
       title: Barnabas Aid - Persecuted Church News
       url: https://www.barnabasaid.org/
       date: '2026'
@@ -5853,8 +5805,14 @@ countries:
       date: ''
       description: ''
       source: Christian Solidarity International
-    cna_articles: 2
+    cna_articles: 3
     cna_samples:
+    - title: Nigerian priest urges Christians to turn to the rosary amid persecution
+      url: https://www.ewtnnews.com/world/africa/nigerian-priest-urges-christians-to-turn-to-the-rosary-amid-persecution
+      date: '2026-12-18'
+      description: Father John-Mary Ntol Atep said the rosary helps Christians remain
+        focused on Jesus Christ as attacks in parts of Nigeria leave families grieving.
+      source: Catholic News Agency
     - title: Nigeria arrests 7 suspects in massacres of Christian communities; hundreds
         still at large
       url: https://www.ewtnnews.com/world/africa/nigeria-arrests-7-suspects-in-massacres-of-christian-communities-hundreds-still-at-large
@@ -5873,7 +5831,7 @@ countries:
       source: Catholic News Agency
     aciprensa_articles: 2
     aciprensa_samples:
-    - title: Nigeria detiene a 7 sospechosos de masacres de comunidades cristianas,
+    - title: Nigeria detiene a siete sospechosos de masacres en comunidades cristianas,
         cientos siguen en libertad
       url: https://www.ewtnnews.com/es/mundo/africa/detienes-siete-sospechosos-masacres-de-cristianos-nigeria
       date: '2026-12-17'
@@ -5960,7 +5918,13 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1353
     recent_incidents:
-    - title: Nigeria detiene a 7 sospechosos de masacres de comunidades cristianas,
+    - title: Nigerian priest urges Christians to turn to the rosary amid persecution
+      url: https://www.ewtnnews.com/world/africa/nigerian-priest-urges-christians-to-turn-to-the-rosary-amid-persecution
+      date: '2026-12-18'
+      description: Father John-Mary Ntol Atep said the rosary helps Christians remain
+        focused on Jesus Christ as attacks in parts of Nigeria leave families grieving.
+      source: Catholic News Agency
+    - title: Nigeria detiene a siete sospechosos de masacres en comunidades cristianas,
         cientos siguen en libertad
       url: https://www.ewtnnews.com/es/mundo/africa/detienes-siete-sospechosos-masacres-de-cristianos-nigeria
       date: '2026-12-17'
@@ -6095,13 +6059,13 @@ countries:
       date: ''
       description: ''
       source: Barnabas Aid
+    historical_incidents:
     - title: A mass grave in Nigeria holds Christians killed in an attack; the organizers
         remain unpunished
       url: https://csi-usa.org/a-mass-grave-in-nigeria-holds-christians-killed-in-an-attack-the-organizers-remain-unpunished-2
       date: ''
       description: ''
       source: Christian Solidarity International
-    historical_incidents:
     - title: Press Release November 13, 2026 U.S. State Department calls on Nigeria
         to release young musician sentenced to death, imprisoned for blasphemy over
         song lyrics Read More
@@ -6604,6 +6568,7 @@ countries:
     - acn2025
     - morningstarnews2026
     - bitterwinter
+    - infochretienne
     - fides
     - adf
     - jubilee
@@ -6770,6 +6735,7 @@ countries:
     - acn2025
     - morningstarnews2026
     - bitterwinter
+    - infochretienne
     - fides
     - adf
     - jubilee
@@ -6796,7 +6762,8 @@ countries:
     - *id006
     - *id013
     - *id017
-    - &id022
+    - *id014
+    - &id023
       title: Agenzia Fides - Pontifical Mission Societies News
       url: https://www.fides.org/en
       date: '2026'
@@ -6819,8 +6786,16 @@ countries:
       "What are the main causes of modern Christian persecution?", "acceptedAnswer":
       { "@type": "Answer", "text": "Islam'
     acn_classification: persecution
-    morningstarnews_articles: 2
+    morningstarnews_articles: 3
     morningstarnews_samples:
+    - title: Christian Entrapped in Blasphemy Case Acquitted in Pakistan
+      url: https://morningstarnews.org/2026/12/christian-entrapped-in-blasphemy-case-acquitted-in-pakistan
+      date: '2026-12-17'
+      description: 'LAHORE, Pakistan (Christian Daily International Morning Star News)
+        – A court in Pakistan on Thursday (Dec. 17) acquitted a Christian who spent
+        four years in prison facing a possible death sentence after he was falsely
+        accused of sharing blasphemous images on social media, his lawyer said. Islamabad '
+      source: Morning Star News
     - title: Effort Begins to Quash Report on Blasphemy Entrapment Cases
       url: https://morningstarnews.org/2026/12/effort-begins-to-quash-report-on-blasphemy-entrapment-cases
       date: '2026-12-11'
@@ -6849,6 +6824,13 @@ countries:
         to translate constitutional guarantees into lived reality for Pakistani Christians.
         The post Pakistan: How Many More Christian Lives Must Be Lost Before the Gover'
       source: Bitter Winter
+    infochretienne_articles: 1
+    infochretienne_samples:
+    - title: 'Pakistan : un chrétien innocenté après quatre ans de prison pour blasphème'
+      url: https://www.infochretienne.com/articles/pakistan-un-chretien-innocente-apres-quatre-ans-de-prison-pour-blaspheme
+      date: '2026-12-18'
+      description: ''
+      source: Info Chrétienne
     fides_articles: 1
     fides_samples:
     - title: 'ASIA/PAKISTAN - Advent: Christians come together and support the education
@@ -6993,6 +6975,19 @@ countries:
       \ and in practice and that no arbitrary detention, enforced disappearance or\
       \ extrajudicial killing is carried out under the guise of countering terrorism."
     recent_incidents:
+    - title: 'Pakistan : un chrétien innocenté après quatre ans de prison pour blasphème'
+      url: https://www.infochretienne.com/articles/pakistan-un-chretien-innocente-apres-quatre-ans-de-prison-pour-blaspheme
+      date: '2026-12-18'
+      description: ''
+      source: Info Chrétienne
+    - title: Christian Entrapped in Blasphemy Case Acquitted in Pakistan
+      url: https://morningstarnews.org/2026/12/christian-entrapped-in-blasphemy-case-acquitted-in-pakistan
+      date: '2026-12-17'
+      description: 'LAHORE, Pakistan (Christian Daily International Morning Star News)
+        – A court in Pakistan on Thursday (Dec. 17) acquitted a Christian who spent
+        four years in prison facing a possible death sentence after he was falsely
+        accused of sharing blasphemous images on social media, his lawyer said. Islamabad '
+      source: Morning Star News
     - title: 'ASIA/PAKISTAN - Advent: Christians come together and support the education
         of young people'
       url: https://www.fides.org/en/news/78546-ASIA_PAKISTAN_Advent_Christians_come_together_and_support_the_education_of_young_people
@@ -9699,7 +9694,7 @@ countries:
     - *id020
     - *id012
     - *id016
-    - &id024
+    - &id025
       title: World Evangelical Alliance - Religious Liberty
       url: https://worldea.org/
       date: '2026'
@@ -11416,6 +11411,7 @@ countries:
     - odwwl2026
     - owid2024
     - acn2025
+    - hrw
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -11568,6 +11564,7 @@ countries:
     - odwwl2026
     - owid2024
     - acn2025
+    - hrw
     - ohchr2024
     - vdem2025forb
     sources:
@@ -11588,6 +11585,7 @@ countries:
     - *id003
     - *id004
     - *id006
+    - *id022
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -11598,6 +11596,16 @@ countries:
     christian_population: 4557904
     christian_percentage: 90.68
     acn_classification: unclassified
+    hrw_articles: 1
+    hrw_samples:
+    - title: Landmark Convictions in Central African Republic
+      url: https://www.hrw.org/news/2026/12/16/landmark-convictions-in-central-african-republic
+      date: '2026-12-16'
+      description: Click to expand Image An Anti-Balaka Christian fighter stands on
+        the front of a looted Muslim store in Guen, some 250 kilometers north of Bangui,
+        Central African Republic in April 2014. © 2014 Jerome Delay/AP Photo A December
+        15 judgement from the Central African Republic’s Special Criminal Court (S
+      source: Human Rights Watch
     uscirf_designation: none
     uscirf_key_findings:
     - Religious freedom conditions in the Central African Republic (CAR) have not
@@ -11646,6 +11654,15 @@ countries:
       and the voluntary, safe and sustainable return of refugees, and support the
       effective operation of the joint commissions established between the Central
       African Republic and neighbouring countries.</p>
+    recent_incidents:
+    - title: Landmark Convictions in Central African Republic
+      url: https://www.hrw.org/news/2026/12/16/landmark-convictions-in-central-african-republic
+      date: '2026-12-16'
+      description: Click to expand Image An Anti-Balaka Christian fighter stands on
+        the front of a looted Muslim store in Guen, some 250 kilometers north of Bangui,
+        Central African Republic in April 2014. © 2014 Jerome Delay/AP Photo A December
+        15 judgement from the Central African Republic’s Special Criminal Court (S
+      source: Human Rights Watch
     archive_modern_excerpt: The Central African Republic (CAR) has been engulfed in
       civil conflict since 2013, characterized by religious and ethnic violence. Much
       of the country is controlled by domestic and foreign armed groups responsible
@@ -11712,6 +11729,7 @@ countries:
     - freedomhouse2024
     - odwwl2026
     - owid2024
+    - gcr2026
     - acn2025
     - adf
     - jubilee
@@ -11830,6 +11848,7 @@ countries:
     - freedomhouse2024
     - odwwl2026
     - owid2024
+    - gcr2026
     - acn2025
     - adf
     - jubilee
@@ -11852,6 +11871,7 @@ countries:
     - *id002
     - *id003
     - *id004
+    - *id005
     - *id006
     - *id016
     - *id018
@@ -11864,6 +11884,8 @@ countries:
     opendoors_score: 68
     christian_population: 5270537
     christian_percentage: 4.82
+    gcr_notes: Archives - Global Christian Relief" /> <input type="checkbox" name="form_fields[sms_consent]"
+      id="form-field-sms_
     acn_classification: discrimination
     adf_articles: 6
     adf_samples:
@@ -12122,7 +12144,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id022
+    - *id023
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -13111,7 +13133,7 @@ countries:
     - *id005
     - *id006
     - *id011
-    - *id023
+    - *id024
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -15524,7 +15546,7 @@ countries:
       country in the Maghreb region of West Africa. It is bordered by the Atlantic
       Ocean to the west, Western Sahara to the north and northwest, Algeria to the
       northeast, Mali to the east and southeast, and Senegal to the southwest. By
-      land area Mauritania is the 11th-largest country in Africa and the 28th-largest
+      land area, Mauritania is the 11th-largest country in Africa and the 28th-largest
       in the world; 90% of its territory is in the Sahara desert. Most of its population
       of 5.4 million live in the temperate south of the country; roughly a third of
       the population is concentrated in the capital and largest city, Nouakchott,
@@ -16924,9 +16946,8 @@ countries:
     opendoors_score: 70
     christian_population: 365012
     christian_percentage: 8.07
-    gcr_notes: 'praying-over-the-bible.jpg" /> {"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/globalchristianrelief.org\/stories\/christian-persecution-statistics\/#article","isPartOf":{"@id":"https:\/\/globalchristianrelief.org\/stories\/christian-persecution-statistics\/"},"author":{"name":"Global
-      Christian Relief","@id":"https:\/\/globalchristianrelief.org\/#\/schema\/person\/d72fc33d5b8961c2ed9b72cb197413c9"},"headline":"Christian
-      Persecution by the Numbers: 2026 Global Tre'
+    gcr_notes: praying-over-the-bible.jpg" fetchpriority="high"> <meta name="twitter:site"
+      content="@GC_
     acn_classification: discrimination
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/oman/
     state_dept_executive_summary: The Basic Law declares Islam to be the state religion
@@ -17816,7 +17837,7 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id023
+    - *id024
     - *id016
     - *id007
     - *id008
@@ -18792,11 +18813,11 @@ countries:
     - *id003
     - *id004
     - *id006
-    - &id025
+    - &id026
       title: Forum 18 - Freedom of Religion or Belief News
       url: https://www.forum18.org/
       date: '2026'
-    - *id022
+    - *id023
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -20407,6 +20428,7 @@ countries:
     - owid2024
     - acn2025
     - wea
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -20471,6 +20493,7 @@ countries:
     - owid2024
     - acn2025
     - wea
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
@@ -20487,7 +20510,11 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id024
+    - *id025
+    - &id071
+      title: GDELT Global Database of Events, Language, and Tone
+      url: https://www.gdeltproject.org/
+      date: '2025'
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -20519,6 +20546,23 @@ countries:
         the attack by masked men that targeted a church funeral in the village of
         Hmoud in the
       source: WEA
+    gdelt_articles: 2
+    gdelt_samples:
+    - title: Jordan highest court confirms death sentences over church massacre |
+        JNS
+      url: https://www.clevelandjewishnews.com/jns/jordan-s-highest-court-confirms-death-sentences-over-church-massacre/article_31823b3a-bc22-54e5-947e-33982cde0879.html
+      date: '2026-11-29'
+      description: ''
+      source: GDELT
+    - title: Death sentences upheld for Jordan church attack shooters
+      url: https://www.jpost.com/middle-east/article-916493
+      date: '2026-11-29'
+      description: ''
+      source: GDELT
+    gdelt_recent_articles: 2
+    gdelt_sample_urls:
+    - https://www.clevelandjewishnews.com/jns/jordan-s-highest-court-confirms-death-sentences-over-church-massacre/article_31823b3a-bc22-54e5-947e-33982cde0879.html
+    - https://www.jpost.com/middle-east/article-916493
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/jordan/
     state_dept_executive_summary: The constitution declares Islam the religion of
       the state but safeguards “the free exercise of all forms of worship and religious
@@ -20549,6 +20593,17 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1525
     recent_incidents:
+    - title: Jordan highest court confirms death sentences over church massacre |
+        JNS
+      url: https://www.clevelandjewishnews.com/jns/jordan-s-highest-court-confirms-death-sentences-over-church-massacre/article_31823b3a-bc22-54e5-947e-33982cde0879.html
+      date: '2026-11-29'
+      description: ''
+      source: GDELT
+    - title: Death sentences upheld for Jordan church attack shooters
+      url: https://www.jpost.com/middle-east/article-916493
+      date: '2026-11-29'
+      description: ''
+      source: GDELT
     - title: WEA delegation lays wreath for Christians killed in Jordan church attack
       url: https://worldea.org/wea-delegation-karak-jordan-church-attack
       date: '2026-11-02'
@@ -21935,7 +21990,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id025
+    - *id026
     - *id017
     - *id019
     - *id007
@@ -21946,8 +22001,17 @@ countries:
     christian_population: 102351281
     christian_percentage: 69.93
     acn_classification: discrimination
-    forum18_articles: 1
+    forum18_articles: 2
     forum18_samples:
+    - title: 'RUSSIA: How Christians Against War became a "foreign agent"'
+      url: https://www.forum18.org/archive.php?article_id=3088
+      date: ''
+      description: In March, Russia's Justice Ministry labelled as a "foreign agent"
+        the Christians Against War project, which reports on believers persecuted
+        by both state and church in Russia, Belarus, and Kazakhstan for opposing Russia's
+        war. Natallia Vasilevich, one of its founders, lodged a lawsuit to overturn
+        th
+      source: Forum 18
     - title: 'RUSSIA: Second known in absentia jailing for religious opposition to
         war on Ukraine'
       url: https://www.forum18.org/archive.php?article_id=3082
@@ -22063,6 +22127,15 @@ countries:
         (11.12.2026) The current situation in the field of religious security in Ukraine
         is shaped by interrelated external and internal threats which, in the conte'
       source: Human Rights Without Frontiers
+    - title: 'RUSSIA: How Christians Against War became a "foreign agent"'
+      url: https://www.forum18.org/archive.php?article_id=3088
+      date: ''
+      description: In March, Russia's Justice Ministry labelled as a "foreign agent"
+        the Christians Against War project, which reports on believers persecuted
+        by both state and church in Russia, Belarus, and Kazakhstan for opposing Russia's
+        war. Natallia Vasilevich, one of its founders, lodged a lawsuit to overturn
+        th
+      source: Forum 18
     - title: 'RUSSIA: Second known in absentia jailing for religious opposition to
         war on Ukraine'
       url: https://www.forum18.org/archive.php?article_id=3082
@@ -22421,7 +22494,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id022
+    - *id023
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -22804,7 +22877,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id022
+    - *id023
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -22935,7 +23008,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - amnesty
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -23100,7 +23172,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - amnesty
     - ohchr2024
     - vdem2025forb
     sources:
@@ -23116,7 +23187,6 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id026
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -23125,17 +23195,6 @@ countries:
     christian_population: 1565508
     christian_percentage: 11.71
     acn_classification: under_observation
-    amnesty_articles: 1
-    amnesty_samples:
-    - title: 'Equatorial Guinea: Christian refugee risks return to Eritrea: Filimon
-        Ghirmay'
-      url: https://www.amnesty.org/en/documents/afr24/1777/2026/en
-      date: '2026-12-15'
-      description: Filimon Ghirmay, a refugee from Eritrea, removed by the US to Equatorial
-        Guinea in November 2025, is at imminent risk of refoulement back to Eritrea.
-        If forcibly returned to Eritrea, he would be at real risk of persecution due
-        to his Christian faith and political beliefs. Since his unlawful transfer
-      source: Amnesty International
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/guinea/
     state_dept_executive_summary: The National Committee for Reconciliation and Development
       (CNRD), which came into power following a military coup d’etat in 2021, promulgated
@@ -23164,16 +23223,6 @@ countries:
       Arabic, a stance that was opposed by senior religious leaders.
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1305
-    recent_incidents:
-    - title: 'Equatorial Guinea: Christian refugee risks return to Eritrea: Filimon
-        Ghirmay'
-      url: https://www.amnesty.org/en/documents/afr24/1777/2026/en
-      date: '2026-12-15'
-      description: Filimon Ghirmay, a refugee from Eritrea, removed by the US to Equatorial
-        Guinea in November 2025, is at imminent risk of refoulement back to Eritrea.
-        If forcibly returned to Eritrea, he would be at real risk of persecution due
-        to his Christian faith and political beliefs. Since his unlawful transfer
-      source: Amnesty International
     archive_modern_excerpt: The National Committee for Reconciliation and Development
       (CNRD), which came into power following a military coup d’etat in 2021, promulgated
       a Transition Charter, which serves in lieu of a constitution.
@@ -23361,7 +23410,6 @@ countries:
     - owid2024
     - acn2025
     - icc2026
-    - infochretienne
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -23465,7 +23513,6 @@ countries:
     - owid2024
     - acn2025
     - icc2026
-    - infochretienne
     - ohchr2024
     - vdem2025forb
     sources:
@@ -23482,7 +23529,6 @@ countries:
     - *id004
     - *id006
     - *id009
-    - *id014
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -23502,13 +23548,6 @@ countries:
         The attack left the residents with destroyed homes and little certainty about
         when
       source: International Christian Concern
-    infochretienne_articles: 1
-    infochretienne_samples:
-    - title: Cinq travailleurs chrétiens tués en raison de leur foi au Kenya
-      url: https://www.infochretienne.com/articles/cinq-travailleurs-chretiens-tues-en-raison-de-leur-foi-au-kenya
-      date: '2026-11-24'
-      description: ''
-      source: Info Chrétienne
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/kenya/
     state_dept_executive_summary: The constitution stipulates there shall be no state
       religion and prohibits religious discrimination. The constitution provides for
@@ -23547,11 +23586,6 @@ countries:
         The attack left the residents with destroyed homes and little certainty about
         when
       source: International Christian Concern
-    - title: Cinq travailleurs chrétiens tués en raison de leur foi au Kenya
-      url: https://www.infochretienne.com/articles/cinq-travailleurs-chretiens-tues-en-raison-de-leur-foi-au-kenya
-      date: '2026-11-24'
-      description: ''
-      source: Info Chrétienne
     archive_modern_excerpt: The constitution stipulates there shall be no state religion
       and prohibits religious discrimination. The constitution provides for freedom
       of religion and belief individually or in communities, including the freedom
@@ -24194,7 +24228,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - fides
     - ohchr2024
   pew_slug: ''
   metadata:
@@ -24265,7 +24298,6 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - fides
     - ohchr2024
     sources:
     - &id069
@@ -24276,7 +24308,6 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id022
     - *id007
     freedom_house_status: Partly Free
     freedom_house_pr: 3
@@ -24286,18 +24317,6 @@ countries:
     christian_population: 509335
     christian_percentage: 1.76
     acn_classification: discrimination
-    fides_articles: 1
-    fides_samples:
-    - title: 'ASIA/NEPAL - New Diocese of Kathmandu, Father Perumana: “Our God is
-        a God of surprises”'
-      url: https://www.fides.org/en/news/78536-ASIA_NEPAL_New_Diocese_of_Kathmandu_Father_Perumana_Our_God_is_a_God_of_surprises
-      date: '2026-12-11'
-      description: 'by Paolo Affatato Kathmandu – “I am grateful to God for everything
-        he has done in my life. My appointment came as a surprise: our God is a God
-        of surprises.” With these words, shared with Fides News Agency, Father Pius
-        Joseph Perumana welcomed the decision of Pope Leo XIV to appoint him as the
-        first'
-      source: Agenzia Fides
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/nepal/
     state_dept_executive_summary: The constitution establishes the country as a “secular
       state” but defines secular as the “protection of religion and culture handed
@@ -24443,17 +24462,6 @@ countries:
       adopted in Province 2, which goes beyond the 2011 Caste-based Discrimination
       and Untouchability (Offence and Punishment) Act precisely with that objective
       in mind.</p>'
-    recent_incidents:
-    - title: 'ASIA/NEPAL - New Diocese of Kathmandu, Father Perumana: “Our God is
-        a God of surprises”'
-      url: https://www.fides.org/en/news/78536-ASIA_NEPAL_New_Diocese_of_Kathmandu_Father_Perumana_Our_God_is_a_God_of_surprises
-      date: '2026-12-11'
-      description: 'by Paolo Affatato Kathmandu – “I am grateful to God for everything
-        he has done in my life. My appointment came as a surprise: our God is a God
-        of surprises.” With these words, shared with Fides News Agency, Father Pius
-        Joseph Perumana welcomed the decision of Pope Leo XIV to appoint him as the
-        first'
-      source: Agenzia Fides
     archive_modern_excerpt: The constitution establishes the country as a “secular
       state” but defines secular as the “protection of religion and culture handed
       down from the time immemorial.” It provides for the right of citizens to profess
@@ -24765,7 +24773,7 @@ sources:
   uscirf2025tajikistan: *id079
   morningstarnews2026: *id013
   infochretienne: *id014
-  fides: *id022
+  fides: *id023
   aciprensa: *id015
   vid2026:
     title: Violent Incidents Database (IIRF/GCR)
@@ -24778,7 +24786,7 @@ sources:
     url: https://www.csw.org.uk/
     date: '2026'
   icc2026: *id009
-  forum18: *id025
+  forum18: *id026
   mec: *id021
   bitterwinter: *id017
   releaseintl: *id010
@@ -24791,17 +24799,17 @@ sources:
     title: OSCE / ODIHR - Freedom of Religion or Belief
     url: https://www.osce.org/odihr/freedom-of-religion-or-belief
     date: '2026'
-  hrw:
-    title: Human Rights Watch
-    url: https://www.hrw.org/
+  hrw: *id022
+  amnesty:
+    title: Amnesty International
+    url: https://www.amnesty.org/
     date: '2026'
-  amnesty: *id026
-  barnabas: *id023
+  barnabas: *id024
   csi: *id020
   cna: *id012
   hrwf: *id019
   adf: *id016
-  wea: *id024
+  wea: *id025
   jubilee: *id018
   statedepartment2023afghanistan: *id080
   odwwl2025archiveafghanistan: *id081
@@ -25346,83 +25354,83 @@ sources:
     date: '2023'
 fetched:
   natural_earth_geojson: data/fetched/natural_earth_110m.geojson
-  generated_at: 2026-12-17 12:53 UTC
+  generated_at: 2026-12-18 12:32 UTC
   source_statuses:
   - name: aciprensa
     status: ok
-    fetched_at: '2026-12-17T12:53:14.788115+00:00'
+    fetched_at: '2026-12-18T12:32:28.066057+00:00'
     message: null
   - name: acn
     status: ok
-    fetched_at: '2026-12-17T12:52:41.795405+00:00'
+    fetched_at: '2026-12-18T12:31:59.217927+00:00'
     message: null
   - name: adf
     status: ok
-    fetched_at: '2026-12-17T12:53:16.321685+00:00'
+    fetched_at: '2026-12-18T12:32:29.937337+00:00'
     message: null
   - name: amnesty
     status: ok
-    fetched_at: '2026-12-17T12:53:05.358438+00:00'
+    fetched_at: '2026-12-18T12:32:18.515875+00:00'
     message: null
   - name: barnabas
     status: ok
-    fetched_at: '2026-12-17T12:53:08.366924+00:00'
+    fetched_at: '2026-12-18T12:32:21.493115+00:00'
     message: null
   - name: bitterwinter
     status: ok
-    fetched_at: '2026-12-17T12:52:48.797009+00:00'
+    fetched_at: '2026-12-18T12:32:05.292288+00:00'
     message: null
   - name: chinaaid
     status: failed
-    fetched_at: '2026-12-17T12:52:54.212732+00:00'
+    fetched_at: '2026-12-18T12:32:11.941328+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: cna
     status: ok
-    fetched_at: '2026-12-17T12:53:12.915120+00:00'
+    fetched_at: '2026-12-18T12:32:26.447899+00:00'
     message: null
   - name: csi
     status: ok
-    fetched_at: '2026-12-17T12:53:12.513375+00:00'
+    fetched_at: '2026-12-18T12:32:26.119371+00:00'
     message: null
   - name: csw
     status: ok
-    fetched_at: '2026-12-17T12:52:44.878309+00:00'
+    fetched_at: '2026-12-18T12:32:01.824343+00:00'
     message: null
   - name: fides
     status: ok
-    fetched_at: '2026-12-17T12:53:14.246100+00:00'
+    fetched_at: '2026-12-18T12:32:27.764989+00:00'
     message: null
   - name: forum18
     status: ok
-    fetched_at: '2026-12-17T12:52:46.825006+00:00'
+    fetched_at: '2026-12-18T12:32:03.738956+00:00'
     message: null
   - name: freedomhouse
     status: ok
-    fetched_at: '2026-12-17T12:46:16.732351+00:00'
+    fetched_at: '2026-12-18T12:25:21.970027+00:00'
     message: null
   - name: gcr
     status: ok
-    fetched_at: '2026-12-17T12:52:40.570420+00:00'
+    fetched_at: '2026-12-18T12:31:57.881751+00:00'
     message: null
   - name: gdelt
     status: partial
-    fetched_at: '2026-12-17T12:50:34.689774+00:00'
-    message: 2 of 4 queries failed
+    fetched_at: '2026-12-18T12:29:55.163714+00:00'
+    message: 3 of 4 queries failed
   - name: hrw
     status: ok
-    fetched_at: '2026-12-17T12:53:01.386714+00:00'
+    fetched_at: '2026-12-18T12:32:17.819875+00:00'
     message: null
   - name: hrwf
     status: ok
-    fetched_at: '2026-12-17T12:53:15.613434+00:00'
+    fetched_at: '2026-12-18T12:32:29.094475+00:00'
     message: null
   - name: icc
     status: ok
-    fetched_at: '2026-12-17T12:52:45.745597+00:00'
+    fetched_at: '2026-12-18T12:32:02.623252+00:00'
     message: null
   - name: infochretienne
     status: ok
-    fetched_at: '2026-12-17T12:52:56.008141+00:00'
+    fetched_at: '2026-12-18T12:32:13.781143+00:00'
     message: null
   - name: ippforb
     status: failed
@@ -25430,44 +25438,44 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: jubilee
     status: ok
-    fetched_at: '2026-12-17T12:53:18.241050+00:00'
+    fetched_at: '2026-12-18T12:32:32.033495+00:00'
     message: null
   - name: mec
     status: ok
-    fetched_at: '2026-12-17T12:52:47.923456+00:00'
+    fetched_at: '2026-12-18T12:32:04.911548+00:00'
     message: null
   - name: morningstarnews
     status: ok
-    fetched_at: '2026-12-17T12:52:31.493405+00:00'
+    fetched_at: '2026-12-18T12:31:48.707308+00:00'
     message: null
   - name: natural_earth_110m
     url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/refs/heads/master/geojson/ne_110m_admin_0_countries.geojson
     status: ok
-    fetched_at: '2026-12-17T12:53:18.592595+00:00'
+    fetched_at: '2026-12-18T12:32:32.350940+00:00'
     message: null
   - name: ohchr
     status: ok
-    fetched_at: '2026-12-17T12:52:31.151448+00:00'
+    fetched_at: '2026-12-18T12:31:47.466524+00:00'
     message: null
   - name: opendoors
     status: ok
-    fetched_at: '2026-12-17T12:46:15.741284+00:00'
+    fetched_at: '2026-12-18T12:25:20.751921+00:00'
     message: null
   - name: osce
     status: ok
-    fetched_at: '2026-12-17T12:53:00.985992+00:00'
+    fetched_at: '2026-12-18T12:32:17.456544+00:00'
     message: null
   - name: owid
     status: ok
-    fetched_at: '2026-12-17T12:46:19.046234+00:00'
+    fetched_at: '2026-12-18T12:25:24.561950+00:00'
     message: null
   - name: releaseintl
     status: ok
-    fetched_at: '2026-12-17T12:52:50.042464+00:00'
+    fetched_at: '2026-12-18T12:32:07.807271+00:00'
     message: null
   - name: statedepartment
     status: ok
-    fetched_at: '2026-12-17T12:48:43.366495+00:00'
+    fetched_at: '2026-12-18T12:27:47.337967+00:00'
     message: null
   - name: unsrforb
     status: failed
@@ -25475,23 +25483,23 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: uscirf
     status: ok
-    fetched_at: '2026-12-17T12:46:55.435168+00:00'
+    fetched_at: '2026-12-18T12:26:01.339721+00:00'
     message: null
   - name: vid
     status: partial
-    fetched_at: '2026-12-17T12:52:37.977254+00:00'
+    fetched_at: '2026-12-18T12:31:55.634209+00:00'
     message: parse_limited
   - name: vom
     status: ok
-    fetched_at: '2026-12-17T12:52:51.058642+00:00'
+    fetched_at: '2026-12-18T12:32:08.590775+00:00'
     message: null
   - name: wea
     status: ok
-    fetched_at: '2026-12-17T12:53:17.234869+00:00'
+    fetched_at: '2026-12-18T12:32:30.990066+00:00'
     message: null
   - name: wikipedia
     status: ok
-    fetched_at: '2026-12-17T12:53:43.571819+00:00'
+    fetched_at: '2026-12-18T12:32:56.719966+00:00'
     message: ok=70 partial=0 failed=0
   data_sources:
     freedom_house: data/fetched/freedom_house.json
