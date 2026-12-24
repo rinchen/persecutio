@@ -1128,7 +1128,7 @@ countries:
       title: International Christian Concern - Global Persecution Reports
       url: https://www.persecution.org/
       date: '2026'
-    - &id077
+    - &id076
       title: Bitter Winter - Religious Liberty and Human Rights
       url: https://bitterwinter.org/
       date: '2026'
@@ -2396,6 +2396,7 @@ countries:
     - icc2026
     - releaseintl
     - csi
+    - cna
     - hrwf
     - adf
     - ohchr2024
@@ -2698,6 +2699,7 @@ countries:
     - icc2026
     - releaseintl
     - csi
+    - cna
     - hrwf
     - adf
     - ohchr2024
@@ -2726,6 +2728,10 @@ countries:
     - &id015
       title: Christian Solidarity International
       url: https://www.csi-int.org/
+      date: '2026'
+    - &id077
+      title: Catholic News Agency
+      url: https://www.catholicnewsagency.com/
       date: '2026'
     - *id011
     - &id016
@@ -2811,6 +2817,16 @@ countries:
       date: ''
       description: ''
       source: Christian Solidarity International
+    cna_articles: 1
+    cna_samples:
+    - title: Indian archbishop denies urging Christians to join political party after
+        interview row
+      url: https://www.ewtnnews.com/world/asia-pacific/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row
+      date: '2026-12-23'
+      description: Archbishop Mar Thomas Tharayil of Changanassery said a sentence
+        in his Dec. 20 interview was misread. He said he regretted the controversy
+        and had never sided with any political party.
+      source: Catholic News Agency
     hrwf_articles: 1
     hrwf_samples:
     - title: 'INDIA: Five Jehovah’s Witnesses arrested for sharing their faith publicly'
@@ -2896,6 +2912,14 @@ countries:
       \ employment, healthcare and housing, with a view to creating an empirical basis\
       \ for assessing the equal enjoyment of the rights enshrined in the Convention."
     recent_incidents:
+    - title: Indian archbishop denies urging Christians to join political party after
+        interview row
+      url: https://www.ewtnnews.com/world/asia-pacific/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row
+      date: '2026-12-23'
+      description: Archbishop Mar Thomas Tharayil of Changanassery said a sentence
+        in his Dec. 20 interview was misread. He said he regretted the controversy
+        and had never sided with any political party.
+      source: Catholic News Agency
     - title: Christians Attacked Following Christmas Carol Program in Madhya Pradesh
       url: https://persecution.org/2026/12/21/christians-attacked-following-christmas-carol-program-in-madhya-pradesh
       date: '2026-12-21'
@@ -3746,7 +3770,6 @@ countries:
     - acn2025
     - mec
     - releaseintl
-    - vom2026
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -3928,7 +3951,6 @@ countries:
     - acn2025
     - mec
     - releaseintl
-    - vom2026
     - ohchr2024
     - vdem2025forb
     sources:
@@ -3955,7 +3977,6 @@ countries:
       url: https://www.meconcern.org/
       date: '2026'
     - *id010
-    - *id012
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -4012,18 +4033,6 @@ countries:
         The post Release International partner speaks on Iran appeared first on Release
         International .
       source: Release International
-    vom_articles: 1
-    vom_samples:
-    - title: 'IRAN: Samira Argued Against All Religions; Then She Received a Sign
-        From Jesus'
-      url: https://www.persecution.com/stories/iran-samira-argued-against-all-religions-then-she-received-a-sign-from-jesus
-      date: '2026-12-05'
-      description: 'Samira grew up in a Muslim family. Her father''s dream for his
-        first-born child was that she would become a Quranic scholar. Instead, Samira
-        became an atheist, and even an "atheist evangelist" urging family and friends
-        to reject all religions. Then Samira got a job as an English teacher in China.
-        It '
-      source: Voice of the Martyrs
     uscirf_designation: CPC
     uscirf_key_findings:
     - Religious freedom conditions in Iran are particularly severe. The government
@@ -4061,16 +4070,6 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1581
     recent_incidents:
-    - title: 'IRAN: Samira Argued Against All Religions; Then She Received a Sign
-        From Jesus'
-      url: https://www.persecution.com/stories/iran-samira-argued-against-all-religions-then-she-received-a-sign-from-jesus
-      date: '2026-12-05'
-      description: 'Samira grew up in a Muslim family. Her father''s dream for his
-        first-born child was that she would become a Quranic scholar. Instead, Samira
-        became an atheist, and even an "atheist evangelist" urging family and friends
-        to reject all religions. Then Samira got a job as an English teacher in China.
-        It '
-      source: Voice of the Martyrs
     - title: 'Iran: Jailed pastor’s wife summoned to serve prison sentence'
       url: https://www.meconcern.org/2026/10/16/iran-jailed-pastors-wife-summoned-to-serve-prison-sentence/?utm_source=rss&utm_medium=rss&utm_campaign=iran-jailed-pastors-wife-summoned-to-serve-prison-sentence
       date: '2026-10-16'
@@ -5520,7 +5519,6 @@ countries:
     - infochretienne
     - barnabas
     - csi
-    - aciprensa
     - adf
     - jubilee
     - ohchr2024
@@ -5673,7 +5671,6 @@ countries:
     - infochretienne
     - barnabas
     - csi
-    - aciprensa
     - adf
     - jubilee
     - ohchr2024
@@ -5705,10 +5702,6 @@ countries:
       url: https://www.barnabasaid.org/
       date: '2026'
     - *id015
-    - &id076
-      title: ACI Prensa - Noticias católicas
-      url: https://www.aciprensa.com/
-      date: '2026'
     - *id016
     - &id018
       title: Jubilee Campaign
@@ -5752,8 +5745,18 @@ countries:
         the Berom Youth Moulders-Association. Among those slain was the Rev. Stephen
         Nuhu
       source: Morning Star News
-    icc_articles: 2
+    icc_articles: 3
     icc_samples:
+    - title: Operation Enduring Peace Assures Plateau Residents of Christmas Security
+        After December Killings
+      url: https://persecution.org/2026/12/23/operation-enduring-peace-assures-plateau-residents-of-christmas-security-after-december-killings
+      date: '2026-12-23'
+      description: Nigerian military authorities have assured residents of Plateau
+        state that security will be strengthened during Christmas and New Year celebrations,
+        following a series of attacks on predominantly Christian communities that
+        left more than 100 Christians dead earlier in December. The assurance came
+        fr
+      source: International Christian Concern
     - title: Nigerian Security Agencies Arrest 7 Suspects in Plateau Attacks
       url: https://persecution.org/2026/12/14/nigerian-security-agencies-arrest-7-suspects-in-plateau-attacks
       date: '2026-12-14'
@@ -5791,7 +5794,7 @@ countries:
       date: '2026-12-11'
       description: ''
       source: Info Chrétienne
-    barnabas_articles: 4
+    barnabas_articles: 3
     barnabas_samples:
     - title: Fourteen Christians Killed in New Attack on Adamawa State, Nigeria
       url: https://www.barnabasaid.org/us/news/fourteen-christians-killed-in-new-attack-on-adamawa-state-nigeria
@@ -5816,16 +5819,6 @@ countries:
       date: ''
       description: ''
       source: Christian Solidarity International
-    aciprensa_articles: 1
-    aciprensa_samples:
-    - title: Sacerdote nigeriano exhorta a los cristianos a recurrir al rosario en
-        medio de la persecución
-      url: https://www.ewtnnews.com/es/mundo/africa/sacerdote-nigeriano-santo-rosario-en-medio-de-la-persecucion
-      date: '2026-12-19'
-      description: El P. John-Mary Ntol Atep afirmó que el rosario ayuda a los cristianos
-        a mantenerse enfocados en Jesucristo, mientras los ataques en partes de Nigeria
-        dejan familias en duelo.
-      source: ACI Prensa
     adf_articles: 20
     adf_samples:
     - title: Press Release November 13, 2026 U.S. State Department calls on Nigeria
@@ -5897,14 +5890,16 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1353
     recent_incidents:
-    - title: Sacerdote nigeriano exhorta a los cristianos a recurrir al rosario en
-        medio de la persecución
-      url: https://www.ewtnnews.com/es/mundo/africa/sacerdote-nigeriano-santo-rosario-en-medio-de-la-persecucion
-      date: '2026-12-19'
-      description: El P. John-Mary Ntol Atep afirmó que el rosario ayuda a los cristianos
-        a mantenerse enfocados en Jesucristo, mientras los ataques en partes de Nigeria
-        dejan familias en duelo.
-      source: ACI Prensa
+    - title: Operation Enduring Peace Assures Plateau Residents of Christmas Security
+        After December Killings
+      url: https://persecution.org/2026/12/23/operation-enduring-peace-assures-plateau-residents-of-christmas-security-after-december-killings
+      date: '2026-12-23'
+      description: Nigerian military authorities have assured residents of Plateau
+        state that security will be strengthened during Christmas and New Year celebrations,
+        following a series of attacks on predominantly Christian communities that
+        left more than 100 Christians dead earlier in December. The assurance came
+        fr
+      source: International Christian Concern
     - title: '"Empêcher un massacre de Noël" : une organisation alerte sur le danger
         au Nigeria'
       url: https://www.infochretienne.com/articles/empecher-un-massacre-de-noel-une-organisation-alerte-sur-le-danger-au-nigeria
@@ -5995,11 +5990,6 @@ countries:
       date: ''
       description: ''
       source: Barnabas Aid
-    - title: At Least 14 Christians Killed by Islamists in Plateau State, Nigeria
-      url: https://www.barnabasaid.org/us/news/at-least-14-christians-killed-by-islamists-in-plateau-state-nigeria
-      date: ''
-      description: ''
-      source: Barnabas Aid
     - title: A mass grave in Nigeria holds Christians killed in an attack; the organizers
         remain unpunished
       url: https://csi-usa.org/a-mass-grave-in-nigeria-holds-christians-killed-in-an-attack-the-organizers-remain-unpunished-2
@@ -6033,7 +6023,6 @@ countries:
       date: ''
       description: ''
       source: ADF International
-    historical_incidents:
     - title: Press Release August 13, 2026 UN Experts Release Letter to Nigerian Government
         Warning of Heightened Risk of Violence for Christian Women and Girls Read
         More
@@ -6041,6 +6030,7 @@ countries:
       date: ''
       description: ''
       source: ADF International
+    historical_incidents:
     - title: Press Release August 11, 2026 Nigerian Court Rules Religious Police Cannot
         Arrest Christian Woman for Converting from Islam Read More
       url: https://adfinternational.org/news/nigerian-court-rules-religious-police-cannot-arrest-christian-woman-for-converting-from-islam
@@ -6214,7 +6204,6 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - infochretienne
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -6337,7 +6326,6 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - infochretienne
     - ohchr2024
     - vdem2025forb
     sources:
@@ -6359,7 +6347,6 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id014
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -6377,14 +6364,6 @@ countries:
       one in five in Africa." } }, { "@type": "Question", "name": "What are the main
       causes of modern Christian persecutio'
     acn_classification: persecution
-    infochretienne_articles: 1
-    infochretienne_samples:
-    - title: '"Laissée dans une mare de sang" : un rapport alerte sur la persécution
-        en Corée du Nord'
-      url: https://www.infochretienne.com/articles/laissee-dans-une-mare-de-sang-un-rapport-alerte-sur-la-persecution-en-coree-du-nord
-      date: '2026-11-27'
-      description: ''
-      source: Info Chrétienne
     uscirf_designation: CPC
     uscirf_key_findings:
     - North Korea’s ruling ideology, Kimilsungism-Kimjongilism, treats religion as
@@ -6422,13 +6401,6 @@ countries:
       to Christianity, one to Cheondoism, and one to other beliefs.
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1286
-    recent_incidents:
-    - title: '"Laissée dans une mare de sang" : un rapport alerte sur la persécution
-        en Corée du Nord'
-      url: https://www.infochretienne.com/articles/laissee-dans-une-mare-de-sang-un-rapport-alerte-sur-la-persecution-en-coree-du-nord
-      date: '2026-11-27'
-      description: ''
-      source: Info Chrétienne
     archive_modern_excerpt: 'No matter whether North Korean Christians are heirs of
       the Christian communities from the time before the Korean War or whether they
       found Christian faith in other ways (e.g., during the great famine in the 1990s
@@ -6798,14 +6770,14 @@ countries:
       source: ADF International
     jubilee_articles: 1
     jubilee_samples:
-    - title: Calls for US Congress to End Impunity Surrounding Forced Religious Conversions
-        and Child Marriage in Pakistan
-      url: https://jubileecampaign.org/calls-for-us-congress-to-end-impunity-surrounding-forced-religious-conversions-and-child-marriage-in-pakistan
-      date: '2026-10-16'
-      description: WASHINGTON, D.C., 13 October 2026 Impunity for state-facilitated
-        forced religious conversions and child marriages involving Christian and other
-        minority girls, extrajudicial killings, and the arbitrary detention of individuals
-        accused of blasphemy are the key issues Jubilee Campaign, ExMuslims of No
+    - title: 'Captive by Conscience: How We are Advocating for Those Imprisoned for
+        their Faith'
+      url: https://jubileecampaign.org/captive-by-conscience-how-we-are-advocating-for-those-imprisoned-for-their-faith
+      date: '2026-12-23'
+      description: As a member organization of the International Religious Freedom
+        Roundtable Working Group on Prisoners of Conscience, Jubilee Campaign continues
+        to advocate for the release of faith minorities who languish for years—sometimes
+        even decades—in prison or in captivity simply for their beliefs. In Pakista
       source: Jubilee Campaign
     uscirf_designation: CPC
     uscirf_key_findings:
@@ -6928,15 +6900,6 @@ countries:
         at 16, is set to raise its minimum marriage age to 18 under a draft ordinance
         in an effort to protect against forced early marriages. The legislation would '
       source: Morning Star News
-    - title: Calls for US Congress to End Impunity Surrounding Forced Religious Conversions
-        and Child Marriage in Pakistan
-      url: https://jubileecampaign.org/calls-for-us-congress-to-end-impunity-surrounding-forced-religious-conversions-and-child-marriage-in-pakistan
-      date: '2026-10-16'
-      description: WASHINGTON, D.C., 13 October 2026 Impunity for state-facilitated
-        forced religious conversions and child marriages involving Christian and other
-        minority girls, extrajudicial killings, and the arbitrary detention of individuals
-        accused of blasphemy are the key issues Jubilee Campaign, ExMuslims of No
-      source: Jubilee Campaign
     - title: Pakistani Christian Acquitted of “Blasphemy” Accusation After Four Years
         in Prison
       url: https://www.barnabasaid.org/us/news/pakistani-christian-acquitted-of-blasphemy-accusation-after-four-years-i
@@ -7552,6 +7515,7 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
+    - morningstarnews2026
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -7655,6 +7619,7 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
+    - morningstarnews2026
     - ohchr2024
     - vdem2025forb
     sources:
@@ -7676,6 +7641,7 @@ countries:
     - *id004
     - *id005
     - *id006
+    - *id013
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -7693,6 +7659,17 @@ countries:
       one in five in Africa." } }, { "@type": "Question", "name": "What are the main
       causes of modern Christian persecution?", "acc'
     acn_classification: persecution
+    morningstarnews_articles: 1
+    morningstarnews_samples:
+    - title: Christian in Somalia Hospitalized after Muslim Relatives Assault Him
+      url: https://morningstarnews.org/2026/12/christian-in-somalia-hospitalized-after-muslim-relatives-assault-him
+      date: '2026-12-23'
+      description: NAIROBI, Kenya (Morning Star News) – A 19-year-old Christian in
+        Somalia was hospitalized after his father summoned his cousins on Dec. 14
+        to assault him for leaving Islam, the new convert said. Mohammed Ahmed of
+        Hawina, in Lower Juba Region, suffered a knife wound to his arm in the attack.
+        Ahmed put
+      source: Morning Star News
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/somalia/
     state_dept_executive_summary: The provisional federal constitution (PFC) provides
       for the right of individuals to practice their religion, makes Islam the state
@@ -7778,6 +7755,16 @@ countries:
       on the lawful use of force. Obedience to superior orders (arts. 21 and 22) should
       be conditioned on lawful orders. Personal data and privacy protections should
       also be included.</p>'
+    recent_incidents:
+    - title: Christian in Somalia Hospitalized after Muslim Relatives Assault Him
+      url: https://morningstarnews.org/2026/12/christian-in-somalia-hospitalized-after-muslim-relatives-assault-him
+      date: '2026-12-23'
+      description: NAIROBI, Kenya (Morning Star News) – A 19-year-old Christian in
+        Somalia was hospitalized after his father summoned his cousins on Dec. 14
+        to assault him for leaving Islam, the new convert said. Mohammed Ahmed of
+        Hawina, in Lower Juba Region, suffered a knife wound to his arm in the attack.
+        Ahmed put
+      source: Morning Star News
     archive_modern_excerpt: Somalia is one of the most hostile nations for Christians
       and Christianity. Christians in the country find themselves in an exceedingly
       precarious situation, marked by multiple layers of threats. Despite suffering
@@ -8632,7 +8619,6 @@ countries:
     - csi
     - adf
     - wea
-    - jubilee
     - ohchr2024
     - vdem2025forb
   pew_slug: america
@@ -9556,7 +9542,6 @@ countries:
     - csi
     - adf
     - wea
-    - jubilee
     - ohchr2024
     - vdem2025forb
     sources:
@@ -9579,7 +9564,6 @@ countries:
       title: World Evangelical Alliance - Religious Liberty
       url: https://worldea.org/
       date: '2026'
-    - *id018
     - *id007
     - *id008
     freedom_house_status: Free
@@ -9595,8 +9579,16 @@ countries:
       score surged from 7 to 16.1 out of a possible 16.7, and its overall persecution
       score jumped 12 points to 90. The worst
     acn_classification: unclassified
-    icc_articles: 1
+    icc_articles: 2
     icc_samples:
+    - title: Christians Worldwide Expect Persecution as They Celebrate Christmas
+      url: https://persecution.org/2026/12/23/christians-worldwide-expect-persecution-as-they-celebrate-christmas
+      date: '2026-12-23'
+      description: 'By ICC Fellow Lisa Navarrette In the United States, Christmas
+        is difficult to miss. Homes glow with string lights, inflatable snowmen, wreaths,
+        and nativity scenes. Entire neighborhoods coordinate displays set to music.
+        Churches advertise Christmas Eve services on signs, websites, and social media. '
+      source: International Christian Concern
     - title: Senate Confirms Ambassador-at-Large for International Religious Freedom
       url: https://persecution.org/2026/12/21/senate-confirms-ambassador-at-large-for-international-religious-freedom
       date: '2026-12-21'
@@ -9654,19 +9646,16 @@ countries:
         marking the culmination of a four-year global campaign. The petition holds
         over 1.04
       source: WEA
-    jubilee_articles: 1
-    jubilee_samples:
-    - title: Calls for US Congress to End Impunity Surrounding Forced Religious Conversions
-        and Child Marriage in Pakistan
-      url: https://jubileecampaign.org/calls-for-us-congress-to-end-impunity-surrounding-forced-religious-conversions-and-child-marriage-in-pakistan
-      date: '2026-10-16'
-      description: WASHINGTON, D.C., 13 October 2026 Impunity for state-facilitated
-        forced religious conversions and child marriages involving Christian and other
-        minority girls, extrajudicial killings, and the arbitrary detention of individuals
-        accused of blasphemy are the key issues Jubilee Campaign, ExMuslims of No
-      source: Jubilee Campaign
     ohchr_recommendation_count: 2030
     recent_incidents:
+    - title: Christians Worldwide Expect Persecution as They Celebrate Christmas
+      url: https://persecution.org/2026/12/23/christians-worldwide-expect-persecution-as-they-celebrate-christmas
+      date: '2026-12-23'
+      description: 'By ICC Fellow Lisa Navarrette In the United States, Christmas
+        is difficult to miss. Homes glow with string lights, inflatable snowmen, wreaths,
+        and nativity scenes. Entire neighborhoods coordinate displays set to music.
+        Churches advertise Christmas Eve services on signs, websites, and social media. '
+      source: International Christian Concern
     - title: Senate Confirms Ambassador-at-Large for International Religious Freedom
       url: https://persecution.org/2026/12/21/senate-confirms-ambassador-at-large-for-international-religious-freedom
       date: '2026-12-21'
@@ -9685,15 +9674,6 @@ countries:
         marking the culmination of a four-year global campaign. The petition holds
         over 1.04
       source: WEA
-    - title: Calls for US Congress to End Impunity Surrounding Forced Religious Conversions
-        and Child Marriage in Pakistan
-      url: https://jubileecampaign.org/calls-for-us-congress-to-end-impunity-surrounding-forced-religious-conversions-and-child-marriage-in-pakistan
-      date: '2026-10-16'
-      description: WASHINGTON, D.C., 13 October 2026 Impunity for state-facilitated
-        forced religious conversions and child marriages involving Christian and other
-        minority girls, extrajudicial killings, and the arbitrary detention of individuals
-        accused of blasphemy are the key issues Jubilee Campaign, ExMuslims of No
-      source: Jubilee Campaign
     - title: 'CSI to US Congress: Turkey-Azerbaijan duo poses growing threat to Christians'
       url: https://csi-usa.org/csi-to-us-congress-turkey-azerbaijan-duo-poses-growing-threat-to-christians
       date: ''
@@ -13492,7 +13472,7 @@ countries:
       } }, { "@type": "Question", "name": "What are the main causes of modern Christian
       persecution?", "acceptedAnswer": '
     acn_classification: persecution
-    morningstarnews_articles: 3
+    morningstarnews_articles: 2
     morningstarnews_samples:
     - title: Christian Convert Families Flee Sudan after Mounting Threats
       url: https://morningstarnews.org/2026/12/christian-convert-families-flee-sudan-after-mounting-threats
@@ -13511,15 +13491,6 @@ countries:
         and an employee, who were sentenced to pay fines and vacate their headquarters,
         sources said. The Christians had been acquitted in 2018 and in 2020. After
         a
-      source: Morning Star News
-    - title: Relatives of Deceased Christian in Sudan Receive Death Threats
-      url: https://morningstarnews.org/2026/12/relatives-of-deceased-christian-in-sudan-receive-death-threats
-      date: '2026-12-09'
-      description: 'JUBA, South Sudan (Morning Star News) – Relatives of a recently
-        deceased Christian in Sudan are receiving death threats from Muslims upset
-        to learn of their conversion from Islam, sources said. Some of the relatives
-        of the deceased Hassan Bakhit Hassan, a 96-year-old church elder nicknamed
-        Al Jaali '
       source: Morning Star News
     icc_articles: 1
     icc_samples:
@@ -13596,15 +13567,6 @@ countries:
         and an employee, who were sentenced to pay fines and vacate their headquarters,
         sources said. The Christians had been acquitted in 2018 and in 2020. After
         a
-      source: Morning Star News
-    - title: Relatives of Deceased Christian in Sudan Receive Death Threats
-      url: https://morningstarnews.org/2026/12/relatives-of-deceased-christian-in-sudan-receive-death-threats
-      date: '2026-12-09'
-      description: 'JUBA, South Sudan (Morning Star News) – Relatives of a recently
-        deceased Christian in Sudan are receiving death threats from Muslims upset
-        to learn of their conversion from Islam, sources said. Some of the relatives
-        of the deceased Hassan Bakhit Hassan, a 96-year-old church elder nicknamed
-        Al Jaali '
       source: Morning Star News
     - title: Drone Attack Claims More Than 30 Lives in West Kordofan
       url: https://persecution.org/2026/12/09/drone-attack-claims-more-than-30-lives-in-west-kordofan
@@ -23235,7 +23197,7 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - icc2026
+    - vom2026
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -23338,7 +23300,7 @@ countries:
     - freedomhouse2024
     - owid2024
     - acn2025
-    - icc2026
+    - vom2026
     - ohchr2024
     - vdem2025forb
     sources:
@@ -23354,7 +23316,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id009
+    - *id012
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -23363,17 +23325,16 @@ countries:
     christian_population: 44734739
     christian_percentage: 85.67
     acn_classification: under_observation
-    icc_articles: 1
-    icc_samples:
-    - title: Al-Shabab Militants Storm Juhudi Village in Kenya’s Lamu County
-      url: https://persecution.org/2026/12/08/al-shabab-militants-storm-juhudi-village-in-kenyas-lamu-county
-      date: '2026-12-08'
-      description: More than 20 Christian families were forced to flee their homes
-        after al-Shabab gunmen raided Juhudi village in Lamu County, Kenya, on Nov.
-        30, burning houses, slaughtering livestock, and stealing more than 100 goats.
-        The attack left the residents with destroyed homes and little certainty about
-        when
-      source: International Christian Concern
+    vom_articles: 1
+    vom_samples:
+    - title: Unrest Threatens Area of Bible Outreach
+      url: https://www.persecution.com/stories/unrest-threatens-area-of-bible-outreach
+      date: '2026-12-24'
+      description: Ethnic tension and conflicts erupted in late October 2026 near
+        the border between Ethiopia and Kenya just one week after a Bible distribution.
+        The distribution occurred near the town of Moyale, which spans the border
+        of the two countries. The unrest on the Ethiopian side of the border has threatened
+      source: Voice of the Martyrs
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/kenya/
     state_dept_executive_summary: The constitution stipulates there shall be no state
       religion and prohibits religious discrimination. The constitution provides for
@@ -23403,15 +23364,14 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 2264
     recent_incidents:
-    - title: Al-Shabab Militants Storm Juhudi Village in Kenya’s Lamu County
-      url: https://persecution.org/2026/12/08/al-shabab-militants-storm-juhudi-village-in-kenyas-lamu-county
-      date: '2026-12-08'
-      description: More than 20 Christian families were forced to flee their homes
-        after al-Shabab gunmen raided Juhudi village in Lamu County, Kenya, on Nov.
-        30, burning houses, slaughtering livestock, and stealing more than 100 goats.
-        The attack left the residents with destroyed homes and little certainty about
-        when
-      source: International Christian Concern
+    - title: Unrest Threatens Area of Bible Outreach
+      url: https://www.persecution.com/stories/unrest-threatens-area-of-bible-outreach
+      date: '2026-12-24'
+      description: Ethnic tension and conflicts erupted in late October 2026 near
+        the border between Ethiopia and Kenya just one week after a Bible distribution.
+        The distribution occurred near the town of Moyale, which spans the border
+        of the two countries. The unrest on the Ethiopian side of the border has threatened
+      source: Voice of the Martyrs
     archive_modern_excerpt: The constitution stipulates there shall be no state religion
       and prohibits religious discrimination. The constitution provides for freedom
       of religion and belief individually or in communities, including the freedom
@@ -24625,7 +24585,10 @@ sources:
     title: Agenzia Fides - Pontifical Mission Societies News
     url: https://www.fides.org/en
     date: '2026'
-  aciprensa: *id076
+  aciprensa:
+    title: ACI Prensa - Noticias católicas
+    url: https://www.aciprensa.com/
+    date: '2026'
   vid2026:
     title: Violent Incidents Database (IIRF/GCR)
     url: https://iirf.global/vid/
@@ -24639,7 +24602,7 @@ sources:
   icc2026: *id009
   forum18: *id023
   mec: *id019
-  bitterwinter: *id077
+  bitterwinter: *id076
   releaseintl: *id010
   vom2026: *id012
   chinaaid:
@@ -24657,10 +24620,7 @@ sources:
     date: '2026'
   barnabas: *id017
   csi: *id015
-  cna:
-    title: Catholic News Agency
-    url: https://www.catholicnewsagency.com/
-    date: '2026'
+  cna: *id077
   hrwf: *id011
   adf: *id016
   wea: *id022
@@ -25208,83 +25168,83 @@ sources:
     date: '2023'
 fetched:
   natural_earth_geojson: data/fetched/natural_earth_110m.geojson
-  generated_at: 2026-12-23 13:38 UTC
+  generated_at: 2026-12-24 13:44 UTC
   source_statuses:
   - name: aciprensa
     status: ok
-    fetched_at: '2026-12-23T13:38:21.006120+00:00'
+    fetched_at: '2026-12-24T13:44:19.728928+00:00'
     message: null
   - name: acn
     status: ok
-    fetched_at: '2026-12-23T13:37:49.128110+00:00'
+    fetched_at: '2026-12-24T13:43:56.726688+00:00'
     message: null
   - name: adf
     status: ok
-    fetched_at: '2026-12-23T13:38:22.940886+00:00'
+    fetched_at: '2026-12-24T13:44:21.350604+00:00'
     message: null
   - name: amnesty
     status: ok
-    fetched_at: '2026-12-23T13:38:09.606388+00:00'
+    fetched_at: '2026-12-24T13:44:12.393599+00:00'
     message: null
   - name: barnabas
     status: ok
-    fetched_at: '2026-12-23T13:38:12.034695+00:00'
+    fetched_at: '2026-12-24T13:44:15.249890+00:00'
     message: null
   - name: bitterwinter
     status: ok
-    fetched_at: '2026-12-23T13:37:57.328747+00:00'
+    fetched_at: '2026-12-24T13:44:00.870194+00:00'
     message: null
   - name: chinaaid
     status: failed
-    fetched_at: '2026-12-23T13:38:03.651430+00:00'
+    fetched_at: '2026-12-24T13:44:06.212677+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: cna
     status: ok
-    fetched_at: '2026-12-23T13:38:19.068823+00:00'
+    fetched_at: '2026-12-24T13:44:18.403095+00:00'
     message: null
   - name: csi
     status: ok
-    fetched_at: '2026-12-23T13:38:18.556167+00:00'
+    fetched_at: '2026-12-24T13:44:18.025717+00:00'
     message: null
   - name: csw
     status: ok
-    fetched_at: '2026-12-23T13:37:53.804878+00:00'
+    fetched_at: '2026-12-24T13:43:58.224794+00:00'
     message: null
   - name: fides
     status: failed
-    fetched_at: '2026-12-23T13:38:20.379387+00:00'
+    fetched_at: '2026-12-24T13:44:19.347403+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 404: Not Found'
   - name: forum18
     status: ok
-    fetched_at: '2026-12-23T13:37:56.014879+00:00'
+    fetched_at: '2026-12-24T13:43:59.907068+00:00'
     message: null
   - name: freedomhouse
     status: ok
-    fetched_at: '2026-12-23T13:30:19.815349+00:00'
+    fetched_at: '2026-12-24T13:38:07.105161+00:00'
     message: null
   - name: gcr
     status: ok
-    fetched_at: '2026-12-23T13:37:47.695392+00:00'
+    fetched_at: '2026-12-24T13:43:55.458576+00:00'
     message: null
   - name: gdelt
-    status: partial
-    fetched_at: '2026-12-23T13:35:11.919305+00:00'
-    message: 1 of 4 queries failed
+    status: ok
+    fetched_at: '2026-12-24T13:41:51.298103+00:00'
+    message: null
   - name: hrw
     status: ok
-    fetched_at: '2026-12-23T13:38:09.133915+00:00'
+    fetched_at: '2026-12-24T13:44:11.914173+00:00'
     message: null
   - name: hrwf
     status: ok
-    fetched_at: '2026-12-23T13:38:22.010670+00:00'
+    fetched_at: '2026-12-24T13:44:20.571217+00:00'
     message: null
   - name: icc
     status: ok
-    fetched_at: '2026-12-23T13:37:54.834023+00:00'
+    fetched_at: '2026-12-24T13:43:59.015979+00:00'
     message: null
   - name: infochretienne
     status: ok
-    fetched_at: '2026-12-23T13:38:05.394619+00:00'
+    fetched_at: '2026-12-24T13:44:08.487247+00:00'
     message: null
   - name: ippforb
     status: failed
@@ -25292,44 +25252,44 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: jubilee
     status: ok
-    fetched_at: '2026-12-23T13:38:25.112679+00:00'
+    fetched_at: '2026-12-24T13:44:26.181759+00:00'
     message: null
   - name: mec
     status: ok
-    fetched_at: '2026-12-23T13:37:56.939277+00:00'
+    fetched_at: '2026-12-24T13:44:00.580043+00:00'
     message: null
   - name: morningstarnews
     status: ok
-    fetched_at: '2026-12-23T13:37:37.198108+00:00'
+    fetched_at: '2026-12-24T13:43:47.433505+00:00'
     message: null
   - name: natural_earth_110m
     url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/refs/heads/master/geojson/ne_110m_admin_0_countries.geojson
     status: ok
-    fetched_at: '2026-12-23T13:38:25.685250+00:00'
+    fetched_at: '2026-12-24T13:44:26.532007+00:00'
     message: null
   - name: ohchr
     status: ok
-    fetched_at: '2026-12-23T13:37:35.845864+00:00'
+    fetched_at: '2026-12-24T13:43:47.230416+00:00'
     message: null
   - name: opendoors
     status: ok
-    fetched_at: '2026-12-23T13:30:18.627459+00:00'
+    fetched_at: '2026-12-24T13:38:06.080021+00:00'
     message: null
   - name: osce
     status: failed
-    fetched_at: '2026-12-23T13:38:08.771778+00:00'
+    fetched_at: '2026-12-24T13:44:11.641164+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: owid
     status: ok
-    fetched_at: '2026-12-23T13:30:22.249313+00:00'
+    fetched_at: '2026-12-24T13:38:08.981591+00:00'
     message: null
   - name: releaseintl
     status: ok
-    fetched_at: '2026-12-23T13:37:59.490090+00:00'
+    fetched_at: '2026-12-24T13:44:02.330598+00:00'
     message: null
   - name: statedepartment
     status: ok
-    fetched_at: '2026-12-23T13:33:01.600569+00:00'
+    fetched_at: '2026-12-24T13:40:34.506072+00:00'
     message: null
   - name: unsrforb
     status: failed
@@ -25337,23 +25297,23 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: uscirf
     status: ok
-    fetched_at: '2026-12-23T13:31:00.714326+00:00'
+    fetched_at: '2026-12-24T13:38:46.547624+00:00'
     message: null
   - name: vid
     status: partial
-    fetched_at: '2026-12-23T13:37:45.942990+00:00'
+    fetched_at: '2026-12-24T13:43:53.941953+00:00'
     message: parse_limited
   - name: vom
     status: ok
-    fetched_at: '2026-12-23T13:38:00.442015+00:00'
+    fetched_at: '2026-12-24T13:44:03.252661+00:00'
     message: null
   - name: wea
     status: ok
-    fetched_at: '2026-12-23T13:38:24.525180+00:00'
+    fetched_at: '2026-12-24T13:44:22.302511+00:00'
     message: null
   - name: wikipedia
     status: ok
-    fetched_at: '2026-12-23T13:38:49.949642+00:00'
+    fetched_at: '2026-12-24T13:44:50.906677+00:00'
     message: ok=70 partial=0 failed=0
   data_sources:
     freedom_house: data/fetched/freedom_house.json
