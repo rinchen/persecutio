@@ -4214,7 +4214,6 @@ countries:
     - gcr2026
     - acn2025
     - icc2026
-    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -4303,7 +4302,6 @@ countries:
     - gcr2026
     - acn2025
     - icc2026
-    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
@@ -4326,10 +4324,6 @@ countries:
     - *id005
     - *id006
     - *id009
-    - &id020
-      title: GDELT Global Database of Events, Language, and Tone
-      url: https://www.gdeltproject.org/
-      date: '2025'
     - *id007
     - *id008
     freedom_house_status: Not Free
@@ -4356,17 +4350,6 @@ countries:
         motivated abuse and violence. Some Christian communities all but disappeared:
         Iraq’s third-largest city, Basra, went from having 7,000 Christian familie'
       source: International Christian Concern
-    gdelt_articles: 1
-    gdelt_samples:
-    - title: Christian Filmmaker Who Fled Persecution In Iraq Warns Of Rising Islamification
-        In U . S .
-      url: https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
-      date: '2026-11-29'
-      description: ''
-      source: GDELT
-    gdelt_recent_articles: 1
-    gdelt_sample_urls:
-    - https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
     uscirf_designation: SWL
     uscirf_key_findings:
     - Iraq’s religious communities face ongoing challenges 11 years after the Islamic
@@ -4452,12 +4435,6 @@ countries:
         motivated abuse and violence. Some Christian communities all but disappeared:
         Iraq’s third-largest city, Basra, went from having 7,000 Christian familie'
       source: International Christian Concern
-    - title: Christian Filmmaker Who Fled Persecution In Iraq Warns Of Rising Islamification
-        In U . S .
-      url: https://hotair.com/headlines/2026/11/28/christian-filmmaker-who-fled-persecution-in-iraq-warns-of-rising-islamification-in-us-n3821377
-      date: '2026-11-29'
-      description: ''
-      source: GDELT
     archive_modern_excerpt: The main focus of pressure on Iraqi Christians following
       the territorial losses by the Islamic State group (IS) has been the Shia militias
       backed by Iran. However, IS continued its attacks against civilians, infrastructure
@@ -6483,8 +6460,10 @@ countries:
     - infochretienne
     - barnabas
     - csi
+    - hrwf
     - adf
     - jubilee
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -6650,8 +6629,10 @@ countries:
     - infochretienne
     - barnabas
     - csi
+    - hrwf
     - adf
     - jubilee
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
@@ -6677,8 +6658,13 @@ countries:
     - *id014
     - *id017
     - *id015
+    - *id011
     - *id016
     - *id018
+    - &id020
+      title: GDELT Global Database of Events, Language, and Tone
+      url: https://www.gdeltproject.org/
+      date: '2025'
     - *id007
     - *id008
     freedom_house_status: Partly Free
@@ -6745,6 +6731,18 @@ countries:
       date: ''
       description: ''
       source: Christian Solidarity International
+    hrwf_articles: 1
+    hrwf_samples:
+    - title: 'PAKISTAN: Christians banned from META: EU Parliament Members write to
+        M. Zuckerberg'
+      url: https://hrwf.eu/pakistan-christians-banned-from-meta-eu-parliament-members-write-to-m-zuckerberg
+      date: '2026-12-25'
+      description: 'PAKISTAN: Christians banned from META: EU Parliament Members write
+        to M. Zuckerberg Brussels-based NGO Human Rights Without Frontiers calls upon
+        the EU to suspend the GSP+ for lack of substantial human rights progress HRWF
+        (25.12.2026) At the request of the Pakistani government, Meta is removing
+        Chr'
+      source: Human Rights Without Frontiers
     adf_articles: 9
     adf_samples:
     - title: 'Press Release December 18, 2026 WIN: Christian man facing death penalty
@@ -6779,6 +6777,17 @@ countries:
         to advocate for the release of faith minorities who languish for years—sometimes
         even decades—in prison or in captivity simply for their beliefs. In Pakista
       source: Jubilee Campaign
+    gdelt_articles: 1
+    gdelt_samples:
+    - title: Pakistan Supreme Court Upholds Christian Man Death Sentence in Blasphemy
+        Case – PJ Media
+      url: https://pjmedia.com/uzay-bulut/2026/11/28/pakistan-supreme-court-upholds-christian-mans-death-sentence-in-blasphemy-case-n4959795
+      date: '2026-11-28'
+      description: ''
+      source: GDELT
+    gdelt_recent_articles: 1
+    gdelt_sample_urls:
+    - https://pjmedia.com/uzay-bulut/2026/11/28/pakistan-supreme-court-upholds-christian-mans-death-sentence-in-blasphemy-case-n4959795
     uscirf_designation: CPC
     uscirf_key_findings:
     - The Pakistani government’s systematic enforcement of blasphemy laws severely
@@ -6870,6 +6879,16 @@ countries:
       \ and in practice and that no arbitrary detention, enforced disappearance or\
       \ extrajudicial killing is carried out under the guise of countering terrorism."
     recent_incidents:
+    - title: 'PAKISTAN: Christians banned from META: EU Parliament Members write to
+        M. Zuckerberg'
+      url: https://hrwf.eu/pakistan-christians-banned-from-meta-eu-parliament-members-write-to-m-zuckerberg
+      date: '2026-12-25'
+      description: 'PAKISTAN: Christians banned from META: EU Parliament Members write
+        to M. Zuckerberg Brussels-based NGO Human Rights Without Frontiers calls upon
+        the EU to suspend the GSP+ for lack of substantial human rights progress HRWF
+        (25.12.2026) At the request of the Pakistani government, Meta is removing
+        Chr'
+      source: Human Rights Without Frontiers
     - title: 'Pakistan : un chrétien innocenté après quatre ans de prison pour blasphème'
       url: https://www.infochretienne.com/articles/pakistan-un-chretien-innocente-apres-quatre-ans-de-prison-pour-blaspheme
       date: '2026-12-18'
@@ -6900,6 +6919,12 @@ countries:
         at 16, is set to raise its minimum marriage age to 18 under a draft ordinance
         in an effort to protect against forced early marriages. The legislation would '
       source: Morning Star News
+    - title: Pakistan Supreme Court Upholds Christian Man Death Sentence in Blasphemy
+        Case – PJ Media
+      url: https://pjmedia.com/uzay-bulut/2026/11/28/pakistan-supreme-court-upholds-christian-mans-death-sentence-in-blasphemy-case-n4959795
+      date: '2026-11-28'
+      description: ''
+      source: GDELT
     - title: Pakistani Christian Acquitted of “Blasphemy” Accusation After Four Years
         in Prison
       url: https://www.barnabasaid.org/us/news/pakistani-christian-acquitted-of-blasphemy-accusation-after-four-years-i
@@ -12773,6 +12798,7 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
+    - icc2026
     - vom2026
     - ohchr2024
     - vdem2025forb
@@ -12940,6 +12966,7 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
+    - icc2026
     - vom2026
     - ohchr2024
     - vdem2025forb
@@ -12962,6 +12989,7 @@ countries:
     - *id004
     - *id005
     - *id006
+    - *id009
     - *id012
     - *id007
     - *id008
@@ -12981,6 +13009,17 @@ countries:
       West Africa Province (ISWAP), Fulani ethnic militias, and a newer group called
       Mahmuda all target Christian co
     acn_classification: persecution
+    icc_articles: 1
+    icc_samples:
+    - title: Cross Desecrated, Churches Destroyed in Myanmar Days Before Christmas
+      url: https://persecution.org/2026/12/25/cross-desecrated-churches-destroyed-in-myanmar-days-before-christmas
+      date: '2026-12-25'
+      description: Several Burmese church buildings have been destroyed and damaged
+        by the Tatmadaw military junta in the week leading up to Christmas Day. The
+        Burma Research Institute (BRI) and local news sources within Myanmar reported
+        the desecration of a Cross at a local church in Tanai, Kachin state, after
+        intens
+      source: International Christian Concern
     vom_articles: 1
     vom_samples:
     - title: Imprisoned Pastor Leads Inmates to Christ
@@ -13160,6 +13199,15 @@ countries:
       and include ethnic and religious minorities to reflect the diversity of the
       country.</p>
     recent_incidents:
+    - title: Cross Desecrated, Churches Destroyed in Myanmar Days Before Christmas
+      url: https://persecution.org/2026/12/25/cross-desecrated-churches-destroyed-in-myanmar-days-before-christmas
+      date: '2026-12-25'
+      description: Several Burmese church buildings have been destroyed and damaged
+        by the Tatmadaw military junta in the week leading up to Christmas Day. The
+        Burma Research Institute (BRI) and local news sources within Myanmar reported
+        the desecration of a Cross at a local church in Tanai, Kachin state, after
+        intens
+      source: International Christian Concern
     - title: Imprisoned Pastor Leads Inmates to Christ
       url: https://www.persecution.com/stories/imprisoned-pastor-leads-inmates-to-christ
       date: '2026-12-17'
@@ -13238,7 +13286,6 @@ countries:
     - gcr2026
     - acn2025
     - morningstarnews2026
-    - icc2026
     - gdelt2025
     - ohchr2024
     - vdem2025forb
@@ -13429,7 +13476,6 @@ countries:
     - gcr2026
     - acn2025
     - morningstarnews2026
-    - icc2026
     - gdelt2025
     - ohchr2024
     - vdem2025forb
@@ -13453,7 +13499,6 @@ countries:
     - *id005
     - *id006
     - *id013
-    - *id009
     - *id020
     - *id007
     - *id008
@@ -13492,17 +13537,6 @@ countries:
         sources said. The Christians had been acquitted in 2018 and in 2020. After
         a
       source: Morning Star News
-    icc_articles: 1
-    icc_samples:
-    - title: Drone Attack Claims More Than 30 Lives in West Kordofan
-      url: https://persecution.org/2026/12/09/drone-attack-claims-more-than-30-lives-in-west-kordofan
-      date: '2026-12-09'
-      description: A drone attack recently killed more than 30 people — 20 of whom
-        were Christians — as they traveled in the Dabab area of West Kordofan, Sudan.
-        The Sudan People’s Liberation Movement-North (SPLM-N), led by Abdelaziz Adam
-        Al-Hilu, has strongly condemned the attack, describing it as a war crime and
-        a gr
-      source: International Christian Concern
     gdelt_articles: 1
     gdelt_samples:
     - title: 'Sudan : The Church in the Militia Line of Fire - Sudan Advisory Board
@@ -13568,15 +13602,6 @@ countries:
         sources said. The Christians had been acquitted in 2018 and in 2020. After
         a
       source: Morning Star News
-    - title: Drone Attack Claims More Than 30 Lives in West Kordofan
-      url: https://persecution.org/2026/12/09/drone-attack-claims-more-than-30-lives-in-west-kordofan
-      date: '2026-12-09'
-      description: A drone attack recently killed more than 30 people — 20 of whom
-        were Christians — as they traveled in the Dabab area of West Kordofan, Sudan.
-        The Sudan People’s Liberation Movement-North (SPLM-N), led by Abdelaziz Adam
-        Al-Hilu, has strongly condemned the attack, describing it as a war crime and
-        a gr
-      source: International Christian Concern
     - title: 'Sudan : The Church in the Militia Line of Fire - Sudan Advisory Board
         Report Documents  Rsf Attacks On Churche , Radio Dabanga Cited As a Key Source'
       url: https://allafrica.com/stories/202611300089.html
@@ -14993,7 +15018,9 @@ countries:
       Benin to the southeast, Togo and Ghana to the south, and Ivory Coast to the
       southwest. It covers an area of 274,223 km2 (105,878 sq mi). In 2024, the country
       had an estimated population of approximately 23,286,000. Its citizens are known
-      as Burkinabes, and its capital and largest city is Ouagadougou.
+      as Burkinabes, and its capital and largest city is Ouagadougou. Although French
+      is Burkina Faso's official language, many other languages are recognised, of
+      which the most common is Mòóré, spoken by nearly half its population.
     country_polygon: true
     source_ids:
     - odwwl2024
@@ -16771,9 +16798,8 @@ countries:
     opendoors_score: 70
     christian_population: 365012
     christian_percentage: 8.07
-    gcr_notes: 'praying-over-the-bible.jpg" /> {"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/globalchristianrelief.org\/stories\/christian-persecution-statistics\/#article","isPartOf":{"@id":"https:\/\/globalchristianrelief.org\/stories\/christian-persecution-statistics\/"},"author":{"name":"Global
-      Christian Relief","@id":"https:\/\/globalchristianrelief.org\/#\/schema\/person\/d72fc33d5b8961c2ed9b72cb197413c9"},"headline":"Christian
-      Persecution by the Numbers: 2026 Global Tre'
+    gcr_notes: praying-over-the-bible.jpg" fetchpriority="high"> <meta name="twitter:site"
+      content="@GC_
     acn_classification: discrimination
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/oman/
     state_dept_executive_summary: The Basic Law declares Islam to be the state religion
@@ -22661,9 +22687,10 @@ countries:
     wiki_extract: 'The Philippines, officially the Republic of the Philippines, is
       an archipelagic country in Southeast Asia. Located in the western Pacific Ocean,
       it consists of about 7,641 islands, with a total area of about 300,000 square
-      kilometers. The islands are broadly categorized into three main geographical
-      divisions: from north to south, Luzon, Visayas, and Mindanao. With a population
-      of over 114 million, it is the world''s thirteenth-most-populous country.'
+      kilometers (120,000 sq mi). The islands are broadly categorized into three main
+      geographical divisions: from north to south, Luzon, Visayas, and Mindanao. With
+      a population of over 114 million, it is the world''s thirteenth-most-populous
+      country.'
     country_polygon: true
     source_ids:
     - odwwl2024
@@ -25168,83 +25195,83 @@ sources:
     date: '2023'
 fetched:
   natural_earth_geojson: data/fetched/natural_earth_110m.geojson
-  generated_at: 2026-12-24 13:44 UTC
+  generated_at: 2026-12-25 13:38 UTC
   source_statuses:
   - name: aciprensa
     status: ok
-    fetched_at: '2026-12-24T13:44:19.728928+00:00'
+    fetched_at: '2026-12-25T13:37:30.912381+00:00'
     message: null
   - name: acn
     status: ok
-    fetched_at: '2026-12-24T13:43:56.726688+00:00'
+    fetched_at: '2026-12-25T13:37:08.060362+00:00'
     message: null
   - name: adf
     status: ok
-    fetched_at: '2026-12-24T13:44:21.350604+00:00'
+    fetched_at: '2026-12-25T13:37:32.528623+00:00'
     message: null
   - name: amnesty
     status: ok
-    fetched_at: '2026-12-24T13:44:12.393599+00:00'
+    fetched_at: '2026-12-25T13:37:22.117805+00:00'
     message: null
   - name: barnabas
     status: ok
-    fetched_at: '2026-12-24T13:44:15.249890+00:00'
+    fetched_at: '2026-12-25T13:37:24.634272+00:00'
     message: null
   - name: bitterwinter
     status: ok
-    fetched_at: '2026-12-24T13:44:00.870194+00:00'
+    fetched_at: '2026-12-25T13:37:11.927405+00:00'
     message: null
   - name: chinaaid
     status: failed
-    fetched_at: '2026-12-24T13:44:06.212677+00:00'
+    fetched_at: '2026-12-25T13:37:16.576892+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: cna
     status: ok
-    fetched_at: '2026-12-24T13:44:18.403095+00:00'
+    fetched_at: '2026-12-25T13:37:29.411223+00:00'
     message: null
   - name: csi
     status: ok
-    fetched_at: '2026-12-24T13:44:18.025717+00:00'
+    fetched_at: '2026-12-25T13:37:28.975311+00:00'
     message: null
   - name: csw
     status: ok
-    fetched_at: '2026-12-24T13:43:58.224794+00:00'
+    fetched_at: '2026-12-25T13:37:09.289639+00:00'
     message: null
   - name: fides
     status: failed
-    fetched_at: '2026-12-24T13:44:19.347403+00:00'
+    fetched_at: '2026-12-25T13:37:30.521631+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 404: Not Found'
   - name: forum18
     status: ok
-    fetched_at: '2026-12-24T13:43:59.907068+00:00'
+    fetched_at: '2026-12-25T13:37:10.846702+00:00'
     message: null
   - name: freedomhouse
     status: ok
-    fetched_at: '2026-12-24T13:38:07.105161+00:00'
+    fetched_at: '2026-12-25T13:28:43.394408+00:00'
     message: null
   - name: gcr
     status: ok
-    fetched_at: '2026-12-24T13:43:55.458576+00:00'
+    fetched_at: '2026-12-25T13:37:06.984389+00:00'
     message: null
   - name: gdelt
-    status: ok
-    fetched_at: '2026-12-24T13:41:51.298103+00:00'
-    message: null
+    status: partial
+    fetched_at: '2026-12-25T13:34:35.506444+00:00'
+    message: 1 of 4 queries failed
   - name: hrw
     status: ok
-    fetched_at: '2026-12-24T13:44:11.914173+00:00'
+    fetched_at: '2026-12-25T13:37:21.565485+00:00'
     message: null
   - name: hrwf
     status: ok
-    fetched_at: '2026-12-24T13:44:20.571217+00:00'
+    fetched_at: '2026-12-25T13:37:31.844502+00:00'
     message: null
   - name: icc
     status: ok
-    fetched_at: '2026-12-24T13:43:59.015979+00:00'
+    fetched_at: '2026-12-25T13:37:10.005347+00:00'
     message: null
   - name: infochretienne
     status: ok
-    fetched_at: '2026-12-24T13:44:08.487247+00:00'
+    fetched_at: '2026-12-25T13:37:18.233186+00:00'
     message: null
   - name: ippforb
     status: failed
@@ -25252,44 +25279,44 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: jubilee
     status: ok
-    fetched_at: '2026-12-24T13:44:26.181759+00:00'
+    fetched_at: '2026-12-25T13:37:34.293759+00:00'
     message: null
   - name: mec
     status: ok
-    fetched_at: '2026-12-24T13:44:00.580043+00:00'
+    fetched_at: '2026-12-25T13:37:11.599265+00:00'
     message: null
   - name: morningstarnews
     status: ok
-    fetched_at: '2026-12-24T13:43:47.433505+00:00'
+    fetched_at: '2026-12-25T13:36:57.754687+00:00'
     message: null
   - name: natural_earth_110m
     url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/refs/heads/master/geojson/ne_110m_admin_0_countries.geojson
     status: ok
-    fetched_at: '2026-12-24T13:44:26.532007+00:00'
+    fetched_at: '2026-12-25T13:37:34.683167+00:00'
     message: null
   - name: ohchr
     status: ok
-    fetched_at: '2026-12-24T13:43:47.230416+00:00'
+    fetched_at: '2026-12-25T13:36:57.569311+00:00'
     message: null
   - name: opendoors
     status: ok
-    fetched_at: '2026-12-24T13:38:06.080021+00:00'
+    fetched_at: '2026-12-25T13:28:42.562642+00:00'
     message: null
   - name: osce
     status: failed
-    fetched_at: '2026-12-24T13:44:11.641164+00:00'
+    fetched_at: '2026-12-25T13:37:21.284160+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: owid
     status: ok
-    fetched_at: '2026-12-24T13:38:08.981591+00:00'
+    fetched_at: '2026-12-25T13:28:45.506165+00:00'
     message: null
   - name: releaseintl
     status: ok
-    fetched_at: '2026-12-24T13:44:02.330598+00:00'
+    fetched_at: '2026-12-25T13:37:12.819556+00:00'
     message: null
   - name: statedepartment
     status: ok
-    fetched_at: '2026-12-24T13:40:34.506072+00:00'
+    fetched_at: '2026-12-25T13:31:16.458194+00:00'
     message: null
   - name: unsrforb
     status: failed
@@ -25297,23 +25324,23 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: uscirf
     status: ok
-    fetched_at: '2026-12-24T13:38:46.547624+00:00'
+    fetched_at: '2026-12-25T13:29:25.070242+00:00'
     message: null
   - name: vid
     status: partial
-    fetched_at: '2026-12-24T13:43:53.941953+00:00'
+    fetched_at: '2026-12-25T13:37:05.865448+00:00'
     message: parse_limited
   - name: vom
     status: ok
-    fetched_at: '2026-12-24T13:44:03.252661+00:00'
+    fetched_at: '2026-12-25T13:37:13.549166+00:00'
     message: null
   - name: wea
     status: ok
-    fetched_at: '2026-12-24T13:44:22.302511+00:00'
+    fetched_at: '2026-12-25T13:37:33.506989+00:00'
     message: null
   - name: wikipedia
     status: ok
-    fetched_at: '2026-12-24T13:44:50.906677+00:00'
+    fetched_at: '2026-12-25T13:37:59.660885+00:00'
     message: ok=70 partial=0 failed=0
   data_sources:
     freedom_house: data/fetched/freedom_house.json
