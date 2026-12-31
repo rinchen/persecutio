@@ -40,6 +40,7 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
+    - vom2026
     - infochretienne
     - ohchr2024
     - vdem2025forb
@@ -208,6 +209,7 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
+    - vom2026
     - infochretienne
     - ohchr2024
     - vdem2025forb
@@ -252,15 +254,19 @@ countries:
       title: Aid to the Church in Need - Religious Freedom Report 2025
       url: https://acninternational.org/religiousfreedomreport/
       date: '2025'
-    - &id010
+    - &id007
+      title: Voice of the Martyrs - Stories
+      url: https://www.persecution.com/
+      date: '2026'
+    - &id011
       title: Info Chrétienne - Actualités chrétiennes
       url: https://www.infochretienne.com/
       date: '2026'
-    - &id007
+    - &id008
       title: OHCHR Universal Human Rights Index
       url: https://uhri.ohchr.org/
       date: '2024'
-    - &id008
+    - &id009
       title: V-Dem Dataset — Freedom of Religion Indicators (CC BY-SA)
       url: https://www.v-dem.net/data/the-v-dem-dataset/
       date: '2025'
@@ -280,6 +286,17 @@ countries:
       armed groups drive this violence. Boko Haram, the Islamic State West Africa
       Province (ISWAP), Fulani ethnic militias, an
     acn_classification: persecution
+    vom_articles: 1
+    vom_samples:
+    - title: Five Christians Sentenced to Death
+      url: https://www.persecution.com/stories/five-christians-sentenced-to-death
+      date: '2026-12-31'
+      description: 'Five Christians in Afghanistan have been sentenced to death for
+        converting to Christianity and sharing the gospel inside the country. "It
+        is a new development for the Taliban government to be sentencing Christians
+        to death for apostasy and for ‘spreading other religions'' within the country,"
+        said a '
+      source: Voice of the Martyrs
     infochretienne_articles: 1
     infochretienne_samples:
     - title: 'Afghanistan : l’effacement des femmes, une double peine pour les chrétiennes'
@@ -481,6 +498,15 @@ countries:
       rights mechanisms ,  including  treaty bodies  and other  s pecial  procedures  of
       the Human Rights Council .</p>
     recent_incidents:
+    - title: Five Christians Sentenced to Death
+      url: https://www.persecution.com/stories/five-christians-sentenced-to-death
+      date: '2026-12-31'
+      description: 'Five Christians in Afghanistan have been sentenced to death for
+        converting to Christianity and sharing the gospel inside the country. "It
+        is a new development for the Taliban government to be sentencing Christians
+        to death for apostasy and for ‘spreading other religions'' within the country,"
+        said a '
+      source: Voice of the Martyrs
     - title: 'Afghanistan : l’effacement des femmes, une double peine pour les chrétiennes'
       url: https://www.infochretienne.com/articles/afghanistan-leffacement-des-femmes-une-double-peine-pour-les-chretiennes
       date: '2026-12-08'
@@ -1102,20 +1128,17 @@ countries:
       title: Bitter Winter - Religious Liberty and Human Rights
       url: https://bitterwinter.org/
       date: '2026'
-    - &id009
+    - &id010
       title: Release International - Serving the Persecuted Church
       url: https://releaseinternational.org/
       date: '2026'
+    - *id007
     - &id013
-      title: Voice of the Martyrs - Stories
-      url: https://www.persecution.com/
-      date: '2026'
-    - &id012
       title: Human Rights Without Frontiers
       url: https://hrwf.eu/
       date: '2026'
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -1585,8 +1608,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Free
     freedom_house_pr: 2
     freedom_house_cl: 3
@@ -1873,16 +1896,16 @@ countries:
     - *id003
     - *id004
     - *id006
-    - &id011
+    - &id012
       title: Catholic News Agency
       url: https://www.catholicnewsagency.com/
       date: '2026'
-    - &id022
+    - &id023
       title: ACI Prensa - Noticias católicas
       url: https://www.aciprensa.com/
       date: '2026'
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -1917,7 +1940,7 @@ countries:
         very close here, and the detonations followed one after another with more
         force.”
       source: Catholic News Agency
-    aciprensa_articles: 3
+    aciprensa_articles: 2
     aciprensa_samples:
     - title: El Papa León XIV insta a Estados Unidos y Cuba a entablar un diálogo
         “urgente” tras ataque aéreo
@@ -1933,14 +1956,6 @@ countries:
       description: Desde Camagüey, el P. Alberto Reyes, precisa que el ataque ha demostrado
         que hay una “voluntad real” de ayudar para abrir un camino de libertad y democracia
         para Cuba.
-      source: ACI Prensa
-    - title: 'Sacerdote en Cuba tras ataque de Estados Unidos: “La primera bomba parecía
-        un trueno”'
-      url: https://www.ewtnnews.com/es/mundo/america/sacerdote-cuba-ataque-estados-unidos
-      date: '2026-12-28'
-      description: 'El P. Yosvany Carvajal describió desde La Habana a la Cadena COPE
-        cómo vivió el ataque realizado por los EE.UU. en la madrugada del 28 de diciembre
-        de 2026: "La primera bomba parecía un trueno".'
       source: ACI Prensa
     uscirf_designation: CPC
     uscirf_key_findings:
@@ -2143,14 +2158,6 @@ countries:
         very close here, and the detonations followed one after another with more
         force.”
       source: Catholic News Agency
-    - title: 'Sacerdote en Cuba tras ataque de Estados Unidos: “La primera bomba parecía
-        un trueno”'
-      url: https://www.ewtnnews.com/es/mundo/america/sacerdote-cuba-ataque-estados-unidos
-      date: '2026-12-28'
-      description: 'El P. Yosvany Carvajal describió desde La Habana a la Cadena COPE
-        cómo vivió el ataque realizado por los EE.UU. en la madrugada del 28 de diciembre
-        de 2026: "La primera bomba parecía un trueno".'
-      source: ACI Prensa
     archive_modern_excerpt: Since 1959 Cuba has been governed by a single party, the
       Communist Party of Cuba, which seeks to control the Church according to its
       Communist ideology. The government reacts harshly against opposition voices
@@ -2322,8 +2329,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 7
@@ -2813,20 +2820,20 @@ countries:
       title: International Christian Concern - Global Persecution Reports
       url: https://www.persecution.org/
       date: '2026'
-    - *id009
     - *id010
+    - *id011
     - &id016
       title: Christian Solidarity International
       url: https://www.csi-int.org/
       date: '2026'
-    - *id011
     - *id012
+    - *id013
     - &id017
       title: ADF International
       url: https://adfinternational.org/
       date: '2026'
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 2
     freedom_house_cl: 4
@@ -2911,7 +2918,7 @@ countries:
       date: ''
       description: ''
       source: Christian Solidarity International
-    cna_articles: 2
+    cna_articles: 1
     cna_samples:
     - title: '‘Not symbols of slavery’: India’s bishops reject call to erase churches'
       url: https://www.ewtnnews.com/world/asia-pacific/not-symbols-of-slavery-india-s-bishops-reject-call-to-erase-churches
@@ -2919,13 +2926,6 @@ countries:
       description: The bishops said churches, mosques, and temples are symbols of
         “faith, unity, service and brotherhood,” and pointed to constitutional guarantees
         of religious freedom.
-      source: Catholic News Agency
-    - title: Mobs attack Christians celebrating Christmas in India’s West Bengal
-      url: https://www.ewtnnews.com/world/asia-pacific/mobs-attack-christians-celebrating-christmas-in-india-s-west-bengal
-      date: '2026-12-26'
-      description: Pastor Nitai Pandit said police did not formally accept his complaint
-        after masked men stormed his house church. Christian groups count three Christmas
-        Day attacks.
       source: Catholic News Agency
     hrwf_articles: 1
     hrwf_samples:
@@ -3024,13 +3024,6 @@ countries:
       date: '2026-12-29'
       description: ''
       source: Info Chrétienne
-    - title: Mobs attack Christians celebrating Christmas in India’s West Bengal
-      url: https://www.ewtnnews.com/world/asia-pacific/mobs-attack-christians-celebrating-christmas-in-india-s-west-bengal
-      date: '2026-12-26'
-      description: Pastor Nitai Pandit said police did not formally accept his complaint
-        after masked men stormed his house church. Christian groups count three Christmas
-        Day attacks.
-      source: Catholic News Agency
     - title: Christians Attacked Following Christmas Carol Program in Madhya Pradesh
       url: https://persecution.org/2026/12/21/christians-attacked-following-christmas-carol-program-in-madhya-pradesh
       date: '2026-12-21'
@@ -3713,13 +3706,13 @@ countries:
       title: Morning Star News - Christian Persecution Reports
       url: https://morningstarnews.org/
       date: '2026'
-    - *id013
-    - &id021
+    - *id007
+    - &id022
       title: Human Rights Watch
       url: https://www.hrw.org/
       date: '2026'
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 3
     freedom_house_cl: 4
@@ -4085,14 +4078,14 @@ countries:
     - *id004
     - *id005
     - *id006
-    - &id020
+    - &id021
       title: Middle East Concern - News
       url: https://www.meconcern.org/
       date: '2026'
-    - *id009
-    - *id013
+    - *id010
     - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 7
@@ -4449,8 +4442,8 @@ countries:
     - *id005
     - *id006
     - *id014
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 5
     freedom_house_cl: 6
@@ -4759,8 +4752,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -5255,8 +5248,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 3
     freedom_house_cl: 4
@@ -5503,9 +5496,9 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id011
-    - *id007
+    - *id012
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -5644,6 +5637,7 @@ countries:
     - csi
     - adf
     - jubilee
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -5797,6 +5791,7 @@ countries:
     - csi
     - adf
     - jubilee
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
@@ -5820,8 +5815,8 @@ countries:
     - *id006
     - *id015
     - *id014
-    - *id013
-    - *id010
+    - *id007
+    - *id011
     - &id018
       title: Barnabas Aid - Persecuted Church News
       url: https://www.barnabasaid.org/
@@ -5832,8 +5827,12 @@ countries:
       title: Jubilee Campaign
       url: https://jubileecampaign.org/
       date: '2026'
-    - *id007
+    - &id020
+      title: GDELT Global Database of Events, Language, and Tone
+      url: https://www.gdeltproject.org/
+      date: '2025'
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 4
     freedom_house_cl: 5
@@ -5990,6 +5989,23 @@ countries:
         against Christians in the Middle Belt of Nigeria. Rayburn House Office 2172
         was packed wh
       source: Jubilee Campaign
+    gdelt_articles: 2
+    gdelt_samples:
+    - title: 'They Were Simply Living Their Lives : Thousands Of Nigerian Christians
+        Murdered While The West Looks Away'
+      url: https://www.zerohedge.com/geopolitical/they-were-simply-living-their-lives-thousands-nigerian-christians-murdered-while-west
+      date: '2026-12-31'
+      description: ''
+      source: GDELT
+    - title: Those Killing Nigerian Christians Are Obeying Islamic Teachings
+      url: https://thefederalist.com/2026/12/29/those-massacring-nigerian-christians-are-obeying-dominant-islamic-teachings
+      date: '2026-12-29'
+      description: ''
+      source: GDELT
+    gdelt_recent_articles: 2
+    gdelt_sample_urls:
+    - https://www.zerohedge.com/geopolitical/they-were-simply-living-their-lives-thousands-nigerian-christians-murdered-while-west
+    - https://thefederalist.com/2026/12/29/those-massacring-nigerian-christians-are-obeying-dominant-islamic-teachings
     uscirf_designation: CPC
     uscirf_key_findings:
     - Religious freedom conditions in Nigeria are particularly severe as the government
@@ -6026,6 +6042,17 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1353
     recent_incidents:
+    - title: 'They Were Simply Living Their Lives : Thousands Of Nigerian Christians
+        Murdered While The West Looks Away'
+      url: https://www.zerohedge.com/geopolitical/they-were-simply-living-their-lives-thousands-nigerian-christians-murdered-while-west
+      date: '2026-12-31'
+      description: ''
+      source: GDELT
+    - title: Those Killing Nigerian Christians Are Obeying Islamic Teachings
+      url: https://thefederalist.com/2026/12/29/those-massacring-nigerian-christians-are-obeying-dominant-islamic-teachings
+      date: '2026-12-29'
+      description: ''
+      source: GDELT
     - title: Operation Enduring Peace Assures Plateau Residents of Christmas Security
         After December Killings
       url: https://persecution.org/2026/12/23/operation-enduring-peace-assures-plateau-residents-of-christmas-security-after-december-killings
@@ -6153,6 +6180,7 @@ countries:
       date: ''
       description: ''
       source: ADF International
+    historical_incidents:
     - title: Press Release August 27, 2026 Nigerian Journalist Cleared of Criminal
         Defamation Charges After Reporting on Christian Persecution Read More
       url: https://adfinternational.org/news/nigerian-journalist-cleared-of-criminal-defamation-charges-after-reporting-on-christian-persecution
@@ -6166,7 +6194,6 @@ countries:
       date: ''
       description: ''
       source: ADF International
-    historical_incidents:
     - title: Press Release August 11, 2026 Nigerian Court Rules Religious Police Cannot
         Arrest Christian Woman for Converting from Islam Read More
       url: https://adfinternational.org/news/nigerian-court-rules-religious-police-cannot-arrest-christian-woman-for-converting-from-islam
@@ -6483,8 +6510,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 7
@@ -6812,14 +6839,14 @@ countries:
     - *id005
     - *id006
     - *id015
-    - *id010
+    - *id011
     - *id018
     - *id016
-    - *id012
+    - *id013
     - *id017
     - *id019
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 5
     freedom_house_cl: 5
@@ -7391,8 +7418,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -7787,8 +7814,8 @@ countries:
     - *id005
     - *id006
     - *id015
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 7
@@ -7982,6 +8009,7 @@ countries:
     - gcr2026
     - acn2025
     - adf
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -8064,6 +8092,7 @@ countries:
     - gcr2026
     - acn2025
     - adf
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
@@ -8086,8 +8115,9 @@ countries:
     - *id005
     - *id006
     - *id017
-    - *id007
+    - *id020
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -8112,6 +8142,23 @@ countries:
       date: ''
       description: ''
       source: ADF International
+    gdelt_articles: 2
+    gdelt_samples:
+    - title: 'Sabra : Claims of Christian persecution serve Syria enemies'
+      url: https://sana.sy/en/syria/2372510
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
+    - title: 'Sabra : Les allégations de persécution des chrétiens servent les ennemis
+        de la Syrie'
+      url: https://sana.sy/fr/syrie/2351431
+      date: '2026-12-29'
+      description: ''
+      source: GDELT
+    gdelt_recent_articles: 2
+    gdelt_sample_urls:
+    - https://sana.sy/en/syria/2372510
+    - https://sana.sy/fr/syrie/2351431
     uscirf_designation: CPC
     uscirf_key_findings:
     - Although President Bashar al-Assad’s government fell in December 2024, ending
@@ -8149,6 +8196,17 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1242
     recent_incidents:
+    - title: 'Sabra : Claims of Christian persecution serve Syria enemies'
+      url: https://sana.sy/en/syria/2372510
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
+    - title: 'Sabra : Les allégations de persécution des chrétiens servent les ennemis
+        de la Syrie'
+      url: https://sana.sy/fr/syrie/2351431
+      date: '2026-12-29'
+      description: ''
+      source: GDELT
     - title: Press Release July 10, 2025 European Parliament Calls for Urgent Protection
         of Christians and other Religious Minorities in Syria Following Targeted Attacks
         Read More
@@ -8364,8 +8422,8 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -8623,8 +8681,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -9685,14 +9743,14 @@ countries:
     - *id006
     - *id014
     - *id016
-    - *id011
+    - *id012
     - *id017
-    - &id023
+    - &id024
       title: World Evangelical Alliance - Religious Liberty
       url: https://worldea.org/
       date: '2026'
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Free
     freedom_house_pr: 2
     freedom_house_cl: 2
@@ -10419,8 +10477,8 @@ countries:
     - *id004
     - *id006
     - *id017
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Free
     freedom_house_pr: 2
     freedom_house_cl: 3
@@ -10692,8 +10750,8 @@ countries:
     - *id004
     - *id006
     - *id015
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 5
@@ -10972,9 +11030,9 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id020
-    - *id007
+    - *id021
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 5
@@ -11298,8 +11356,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 5
     freedom_house_cl: 4
@@ -11625,8 +11683,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 7
@@ -11893,10 +11951,10 @@ countries:
     - *id004
     - *id006
     - *id014
-    - *id013
-    - *id017
     - *id007
+    - *id017
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 6
@@ -12178,8 +12236,8 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 5
@@ -12424,9 +12482,9 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id020
-    - *id007
+    - *id021
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -12737,8 +12795,8 @@ countries:
     - *id004
     - *id006
     - *id014
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 4
     freedom_house_cl: 4
@@ -12954,7 +13012,6 @@ countries:
     - gcr2026
     - acn2025
     - icc2026
-    - vom2026
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -13122,7 +13179,6 @@ countries:
     - gcr2026
     - acn2025
     - icc2026
-    - vom2026
     - ohchr2024
     - vdem2025forb
     sources:
@@ -13145,9 +13201,8 @@ countries:
     - *id005
     - *id006
     - *id014
-    - *id013
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 7
@@ -13175,17 +13230,6 @@ countries:
         the desecration of a Cross at a local church in Tanai, Kachin state, after
         intens
       source: International Christian Concern
-    vom_articles: 1
-    vom_samples:
-    - title: Imprisoned Pastor Leads Inmates to Christ
-      url: https://www.persecution.com/stories/imprisoned-pastor-leads-inmates-to-christ
-      date: '2026-12-17'
-      description: In July 2026, a group of Buddhist and Hindu leaders demanded close
-        to $5,000 from a pastor to avoid conscription into the Myanmar military. When
-        Pastor James could not pay, his family - which includes 20 foster children
-        - faced increased pressure. The group found a photo on the pastor's social
-        media
-      source: Voice of the Martyrs
     uscirf_designation: CPC
     uscirf_key_findings:
     - Religious freedom conditions in Burma have deteriorated amid the country’s ongoing
@@ -13363,15 +13407,6 @@ countries:
         the desecration of a Cross at a local church in Tanai, Kachin state, after
         intens
       source: International Christian Concern
-    - title: Imprisoned Pastor Leads Inmates to Christ
-      url: https://www.persecution.com/stories/imprisoned-pastor-leads-inmates-to-christ
-      date: '2026-12-17'
-      description: In July 2026, a group of Buddhist and Hindu leaders demanded close
-        to $5,000 from a pastor to avoid conscription into the Myanmar military. When
-        Pastor James could not pay, his family - which includes 20 foster children
-        - faced increased pressure. The group found a photo on the pastor's social
-        media
-      source: Voice of the Martyrs
     archive_modern_excerpt: As 2025 sees Myanmar entering a fifth year of an increasingly
       violent conflict, solutions-or even just a ceasefire-are nowhere in sight. After
       the army staged a coup on 1 February 2021, fighting has continued and increased
@@ -13652,8 +13687,8 @@ countries:
     - *id005
     - *id006
     - *id015
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 7
@@ -14002,8 +14037,8 @@ countries:
     - *id014
     - *id016
     - *id017
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 5
     freedom_house_cl: 6
@@ -14393,17 +14428,16 @@ countries:
           - 5.200277
     wiki_url: https://en.wikipedia.org/wiki/Venezuela
     wiki_extract: Venezuela, officially the Bolivarian Republic of Venezuela, is a
-      country on the northern coast of South America, consisting of a continental
-      landmass and various islands and islets in the Caribbean Sea. It comprises an
-      area of 912,050 km2 (352,140 sq mi), with a population estimated at 31.8 million
-      in 2025. The capital and largest urban agglomeration is Caracas. The continental
-      territory is bordered on the north by the Caribbean Sea and the Atlantic Ocean,
-      on the west by Colombia, on the south by Brazil, on the east by Guyana, and
-      on the northeast by Trinidad and Tobago. Venezuela consists of 23 states, the
-      Capital District, and the Federal Dependencies covering Venezuela's offshore
-      islands. Venezuela is among the most urbanized countries in Latin America, with
-      an estimated urbanization rate of 88.4% in 2022. The vast majority of Venezuelans
-      live in urban areas in the north, including in the capital.
+      country on the north coast of South America, consisting of a continental landmass
+      and islands and islets in the Caribbean Sea. It comprises an area of 912,050 km2
+      (352,140 sq mi), with a population estimated at 32 million in 2025. The capital
+      and largest urban agglomeration is Caracas. The continental territory is bordered
+      to the north by the Caribbean Sea and Atlantic Ocean, to the west by Colombia,
+      to the south by Brazil, to the east by Guyana, and to the northeast by Trinidad
+      and Tobago. Venezuela consists of 23 states, the Capital District, and the Federal
+      Dependencies covering offshore islands. Venezuela is among the most urbanized
+      countries in Latin America, with an estimated urbanization rate of 88% in 2022.
+      Most Venezuelans live in urban areas in the north, including Caracas.
     country_polygon: true
     source_ids:
     - odwwl2024
@@ -14432,8 +14466,8 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -14619,8 +14653,8 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 5
@@ -14899,8 +14933,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 5
@@ -15162,8 +15196,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 5
@@ -15305,8 +15339,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 4
     freedom_house_cl: 5
@@ -15544,8 +15578,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 5
     freedom_house_cl: 5
@@ -15835,8 +15869,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 5
     freedom_house_cl: 5
@@ -16089,8 +16123,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -16192,7 +16226,6 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - vom2026
     - hrw
     - ohchr2024
     - vdem2025forb
@@ -16337,7 +16370,6 @@ countries:
     - owid2024
     - gcr2026
     - acn2025
-    - vom2026
     - hrw
     - ohchr2024
     - vdem2025forb
@@ -16356,10 +16388,9 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id013
-    - *id021
-    - *id007
+    - *id022
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 5
@@ -16375,16 +16406,6 @@ countries:
       "name": "What are the main causes of modern Christian persecution?", "acceptedAnswer":
       { "@type": "Answer", "t'
     acn_classification: persecution
-    vom_articles: 1
-    vom_samples:
-    - title: Rejected Christian Becomes Evangelist
-      url: https://www.persecution.com/stories/rejected-christian-becomes-evangelist
-      date: '2026-12-17'
-      description: 'A Christian persecuted by his village is now a devoted evangelist.
-        Usman Alhaji came to know Christ in 2024 through Christian radio broadcasts
-        in his remote village in Niger. But when others in his Muslim village learned
-        of his new faith, they ordered him to renounce it or face severe consequences. '
-      source: Voice of the Martyrs
     hrw_articles: 1
     hrw_samples:
     - title: 'Niger: Arab Community Faces Mass Expulsion'
@@ -16431,14 +16452,6 @@ countries:
         © 2026 Yves Ditchibé Dangourbé (Nairobi) – Niger’s military authorities have
         begun the unlawful mass expulsion of the Mahamid, an Arab pastoralist communi
       source: Human Rights Watch
-    - title: Rejected Christian Becomes Evangelist
-      url: https://www.persecution.com/stories/rejected-christian-becomes-evangelist
-      date: '2026-12-17'
-      description: 'A Christian persecuted by his village is now a devoted evangelist.
-        Usman Alhaji came to know Christ in 2024 through Christian radio broadcasts
-        in his remote village in Niger. But when others in his Muslim village learned
-        of his new faith, they ordered him to renounce it or face severe consequences. '
-      source: Voice of the Martyrs
     archive_modern_excerpt: The jihadist group al-Sunnah wa Jama'ah (ASWJ) has made
       life increasingly difficult for Christians in Niger. In areas under their influence,
       Christian gatherings are severely restricted, and communal worship often occurs
@@ -16660,8 +16673,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 7
@@ -16904,8 +16917,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 5
@@ -17165,8 +17178,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 6
@@ -17380,8 +17393,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 6
     freedom_house_cl: 4
@@ -17486,6 +17499,7 @@ countries:
     - owid2024
     - acn2025
     - icc2026
+    - vom2026
     - barnabas
     - adf
     - ohchr2024
@@ -17767,6 +17781,7 @@ countries:
     - owid2024
     - acn2025
     - icc2026
+    - vom2026
     - barnabas
     - adf
     - ohchr2024
@@ -17785,10 +17800,11 @@ countries:
     - *id004
     - *id006
     - *id014
+    - *id007
     - *id018
     - *id017
-    - *id007
     - *id008
+    - *id009
     opendoors_ranking: 29
     opendoors_score: 72
     christian_population: 92401422
@@ -17805,6 +17821,16 @@ countries:
         an Allied Democratic Forces (ADF) attack on Dec. 1. At least 10 people were
         kil
       source: International Christian Concern
+    vom_articles: 1
+    vom_samples:
+    - title: Surge of Violent Islamist Attacks
+      url: https://www.persecution.com/stories/surge-of-violent-islamist-attacks
+      date: '2026-12-31'
+      description: Since the beginning of November 2026, the Allied Democratic Forces
+        and other Islamist rebels have significantly increased their attacks in eastern
+        DRC. "These attacks have caused massive population displacements, looting
+        of people's belongings, killings and destruction of infrastructure," a front-li
+      source: Voice of the Martyrs
     barnabas_articles: 2
     barnabas_samples:
     - title: Nine Christians Captured and Killed as DRC Violence Continues
@@ -17856,6 +17882,14 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1597
     recent_incidents:
+    - title: Surge of Violent Islamist Attacks
+      url: https://www.persecution.com/stories/surge-of-violent-islamist-attacks
+      date: '2026-12-31'
+      description: Since the beginning of November 2026, the Allied Democratic Forces
+        and other Islamist rebels have significantly increased their attacks in eastern
+        DRC. "These attacks have caused massive population displacements, looting
+        of people's belongings, killings and destruction of infrastructure," a front-li
+      source: Voice of the Martyrs
     - title: Man Survives Throat Slashing Following ADF Attack in the DRC
       url: https://persecution.org/2026/12/21/man-survives-throat-slashing-following-adf-attack-in-the-drc
       date: '2026-12-21'
@@ -18018,8 +18052,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Free
     freedom_house_pr: 2
     freedom_house_cl: 3
@@ -18332,17 +18366,14 @@ countries:
     - *id005
     - *id006
     - *id014
-    - *id010
-    - *id018
     - *id011
-    - *id022
+    - *id018
     - *id012
-    - &id024
-      title: GDELT Global Database of Events, Language, and Tone
-      url: https://www.gdeltproject.org/
-      date: '2025'
-    - *id007
+    - *id023
+    - *id013
+    - *id020
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 5
     freedom_house_cl: 4
@@ -18369,8 +18400,14 @@ countries:
         that armed men entered the chapel as worshippers were gathering for Mass.
         “They forced p
       source: International Christian Concern
-    infochretienne_articles: 2
+    infochretienne_articles: 3
     infochretienne_samples:
+    - title: 'Mozambique : attaques jihadistes meurtrières contre des chrétiens, condamnations
+        internationales'
+      url: https://www.infochretienne.com/articles/mozambique-attaques-jihadistes-meurtrieres-contre-des-chretiens-condamnations-internationales
+      date: '2026-12-31'
+      description: ''
+      source: Info Chrétienne
     - title: 'Mozambique : 34 chrétiens décapités dans une église, selon la police'
       url: https://www.infochretienne.com/articles/mozambique-34-chretiens-decapites-dans-une-eglise-selon-la-police
       date: '2026-12-28'
@@ -18388,8 +18425,22 @@ countries:
       date: ''
       description: ''
       source: Barnabas Aid
-    cna_articles: 2
+    cna_articles: 4
     cna_samples:
+    - title: 'Archbishop of Mozambique: ‘Christians have been an explicit target of
+        attacks’'
+      url: https://www.ewtnnews.com/world/africa/archbishop-of-mozambique-christians-have-been-an-explicit-target-of-attacks
+      date: '2026-12-30'
+      description: Archbishop Inácio Saúre denounced that Christians are targets of
+        jihadist attacks in northern Mozambique.
+      source: Catholic News Agency
+    - title: State Department condemns ‘devastating murder’ of more than 30 Christians
+        in Mozambique
+      url: https://www.ewtnnews.com/world/us/state-department-condemns-devastating-murder-of-more-than-30-christians-in-mozambique
+      date: '2026-12-30'
+      description: The brutal attack occurred on Dec. 20 in Niassa province in the
+        northern region of the country.
+      source: Catholic News Agency
     - title: Comboni Missionaries shelter over 600 people amid deadly attacks on Christians
         in Mozambique
       url: https://www.ewtnnews.com/world/africa/comboni-missionaries-shelter-over-600-people-amid-deadly-attacks-on-christians-in-mozambique
@@ -18398,16 +18449,15 @@ countries:
         in a chapel and school to escape ongoing extremist violence in the country’s
         northern region.
       source: Catholic News Agency
-    - title: 'Mozambique: 34 kidnapped Christians found beheaded following attack
-        on church'
-      url: https://www.ewtnnews.com/world/africa/mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church
-      date: '2026-12-28'
-      description: At least 34 Christians were found beheaded in northern Mozambique
-        following a jihadist attack. The bishop of Lichinga condemned the killings
-        and called for protection for the population.
-      source: Catholic News Agency
     aciprensa_articles: 2
     aciprensa_samples:
+    - title: Departamento de Estado de EE.UU. condena "asesinato devastador" de más
+        de 30 cristianos en Mozambique
+      url: https://www.ewtnnews.com/es/mundo/condena-asesinato-30-cristianos-mozambique
+      date: '2026-12-30'
+      description: El brutal ataque ocurrió el 20 de diciembre en la provincia de
+        Niassa, en la región norte del país.
+      source: ACI Prensa
     - title: 'Arzobispo de Mozambique: “Los cristianos han sido blanco explícito de
         los ataques”'
       url: https://www.ewtnnews.com/es/mundo/arzobispo-mozambique-cristianos-blanco-ataques
@@ -18415,14 +18465,6 @@ countries:
       description: El Arzobispo Inácio Saúre denunció que los cristianos son blanco
         de ataques yihadistas en el norte de Mozambique y pidió ayuda para cerca de
         mil desplazados.
-      source: ACI Prensa
-    - title: 'Mozambique: hallan decapitados a 34 cristianos secuestrados durante
-        ataque contra una iglesia'
-      url: https://www.ewtnnews.com/es/mundo/mozambique-34-cristianos-secuestrados-decapitados
-      date: '2026-12-28'
-      description: Al menos 34 cristianos fueron hallados decapitados en el norte
-        de Mozambique tras un ataque yihadista. El obispo de Lichinga condenó los
-        asesinatos y pidió protección para la población.
       source: ACI Prensa
     hrwf_articles: 1
     hrwf_samples:
@@ -18436,29 +18478,28 @@ countries:
         Map of Southern Africa (Credit: Hoover Institute) HRWF (28.12.2026) On 20
         Dece'
       source: Human Rights Without Frontiers
-    gdelt_articles: 5
+    gdelt_articles: 14
     gdelt_samples:
-    - title: 34 Christians abducted , beheaded in jihadist attack on church in Mozambique
-      url: https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service
+    - title: Outcry over deadly Mozambique attacks on Christian communities
+      url: https://timesofmalta.com/article/outcry-deadly-mozambique-attacks-christian-communities.1139292
+      date: '2026-12-31'
+      description: ''
+      source: GDELT
+    - title: 30+ Christians Kidnapped then Beheaded by Islamic Jihadists in Mozambique
+      url: https://www.breitbart.com/politics/2026/12/29/30-christians-kidnapped-then-beheaded-by-islamic-jihadists-in-mozambique
       date: '2026-12-30'
       description: ''
       source: GDELT
-    - title: 34 abducted men found beheaded after Mozambique church attac
-      url: https://punchng.com/34-abducted-men-found-beheaded-after-mozambique-church-attack
+    - title: Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded
+      url: https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o
       date: '2026-12-30'
       description: ''
       source: GDELT
-    - title: Bishop Calls on the  Civilized World  to Condemn Massacre of Mozambique
-        Christians – PJ Media
-      url: https://pjmedia.com/catherinesalgado/2026/12/29/bishop-calls-on-the-civilized-world-to-condemn-massacre-of-mozambique-christians-n4960895
-      date: '2026-12-29'
-      description: ''
-      source: GDELT
-    gdelt_recent_articles: 5
+    gdelt_recent_articles: 14
     gdelt_sample_urls:
-    - https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service
-    - https://punchng.com/34-abducted-men-found-beheaded-after-mozambique-church-attack
-    - https://pjmedia.com/catherinesalgado/2026/12/29/bishop-calls-on-the-civilized-world-to-condemn-massacre-of-mozambique-christians-n4960895
+    - https://timesofmalta.com/article/outcry-deadly-mozambique-attacks-christian-communities.1139292
+    - https://www.breitbart.com/politics/2026/12/29/30-christians-kidnapped-then-beheaded-by-islamic-jihadists-in-mozambique
+    - https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/mozambique/
     state_dept_executive_summary: The constitution provides for the right to practice
       freely or not to practice religion and prohibits discrimination based on religion.
@@ -18553,6 +18594,38 @@ countries:
       host communities providing land for cultivation by internally displaced persons
       to mitigate intercommunity land disputes and risks of forced eviction;</p>
     recent_incidents:
+    - title: 'Mozambique : attaques jihadistes meurtrières contre des chrétiens, condamnations
+        internationales'
+      url: https://www.infochretienne.com/articles/mozambique-attaques-jihadistes-meurtrieres-contre-des-chretiens-condamnations-internationales
+      date: '2026-12-31'
+      description: ''
+      source: Info Chrétienne
+    - title: Outcry over deadly Mozambique attacks on Christian communities
+      url: https://timesofmalta.com/article/outcry-deadly-mozambique-attacks-christian-communities.1139292
+      date: '2026-12-31'
+      description: ''
+      source: GDELT
+    - title: 'Archbishop of Mozambique: ‘Christians have been an explicit target of
+        attacks’'
+      url: https://www.ewtnnews.com/world/africa/archbishop-of-mozambique-christians-have-been-an-explicit-target-of-attacks
+      date: '2026-12-30'
+      description: Archbishop Inácio Saúre denounced that Christians are targets of
+        jihadist attacks in northern Mozambique.
+      source: Catholic News Agency
+    - title: State Department condemns ‘devastating murder’ of more than 30 Christians
+        in Mozambique
+      url: https://www.ewtnnews.com/world/us/state-department-condemns-devastating-murder-of-more-than-30-christians-in-mozambique
+      date: '2026-12-30'
+      description: The brutal attack occurred on Dec. 20 in Niassa province in the
+        northern region of the country.
+      source: Catholic News Agency
+    - title: Departamento de Estado de EE.UU. condena "asesinato devastador" de más
+        de 30 cristianos en Mozambique
+      url: https://www.ewtnnews.com/es/mundo/condena-asesinato-30-cristianos-mozambique
+      date: '2026-12-30'
+      description: El brutal ataque ocurrió el 20 de diciembre en la provincia de
+        Niassa, en la región norte del país.
+      source: ACI Prensa
     - title: 'Arzobispo de Mozambique: “Los cristianos han sido blanco explícito de
         los ataques”'
       url: https://www.ewtnnews.com/es/mundo/arzobispo-mozambique-cristianos-blanco-ataques
@@ -18561,13 +18634,57 @@ countries:
         de ataques yihadistas en el norte de Mozambique y pidió ayuda para cerca de
         mil desplazados.
       source: ACI Prensa
+    - title: 30+ Christians Kidnapped then Beheaded by Islamic Jihadists in Mozambique
+      url: https://www.breitbart.com/politics/2026/12/29/30-christians-kidnapped-then-beheaded-by-islamic-jihadists-in-mozambique
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
+    - title: Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded
+      url: https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
     - title: 34 Christians abducted , beheaded in jihadist attack on church in Mozambique
       url: https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service
       date: '2026-12-30'
       description: ''
       source: GDELT
-    - title: 34 abducted men found beheaded after Mozambique church attac
-      url: https://punchng.com/34-abducted-men-found-beheaded-after-mozambique-church-attack
+    - title: 'Mozambique : attaques jihadistes meurtrières contre des chrétiens ,
+        condamnations internationales'
+      url: https://www.seneweb.com/fr/news/Afrique/mozambique-attaques-jihadistes-meurtrieres-contre-des-chretiens-condamnations-internationales_n_999007850.html
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
+    - title: 'Mozambique : attaques jihadistes meurtrières contre des chrétiens ,
+        condamnations internationales'
+      url: http://www.seneweb.com/fr/news/Afrique/mozambique-attaques-jihadistes-meurtrieres-contre-des-chretiens-condamnations-internationales_n_999007850.html
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
+    - title: Outcry after reports 34 men were kidnapped from Catholic churches in
+        Mozambique and killed
+      url: https://www.thejournal.ie/reports-34-men-were-kidnapped-from-catholic-churches-in-mozambique-and-killed-7271724-Dec2026
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
+    - title: Outcry after reports 34 men were kidnapped from Catholic churches in
+        Mozambique and killed
+      url: https://www.thejournal.ie:443/reports-34-men-were-kidnapped-from-catholic-churches-in-mozambique-and-killed-7271724-Dec2026
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
+    - title: 34 men beheaded after Mozambique church kidnapping
+      url: https://www.oregonlive.com/nation/2026/12/34-men-found-beheaded-after-church-kidnapping-in-mozambique-16-others-missing.html
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
+    - title: 34 men beheaded after Mozambique church kidnapping
+      url: https://www.masslive.com/news/2026/12/34-men-found-beheaded-after-church-kidnapping-in-mozambique-16-others-missing.html
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
+    - title: DIRCO condemns Mozambique church attack that killed 34
+      url: https://www.enca.com/news/dirco-condemns-mozambique-church-attack-killed-34
       date: '2026-12-30'
       description: ''
       source: GDELT
@@ -18589,21 +18706,21 @@ countries:
         Map of Southern Africa (Credit: Hoover Institute) HRWF (28.12.2026) On 20
         Dece'
       source: Human Rights Without Frontiers
+    - title: 30+ Christians Kidnapped then Beheaded by Islamic Jihadists in Mozambique
+      url: https://www.breitbart.com/africa/2026/12/29/30-christians-kidnapped-then-beheaded-by-islamic-jihadists-in-mozambique
+      date: '2026-12-29'
+      description: ''
+      source: GDELT
     - title: Bishop Calls on the  Civilized World  to Condemn Massacre of Mozambique
         Christians – PJ Media
       url: https://pjmedia.com/catherinesalgado/2026/12/29/bishop-calls-on-the-civilized-world-to-condemn-massacre-of-mozambique-christians-n4960895
       date: '2026-12-29'
       description: ''
       source: GDELT
+    historical_incidents:
     - title: 34 men beheaded after being kidnapped from church in Mozambique , aid
         group says
       url: https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique
-      date: '2026-12-29'
-      description: ''
-      source: GDELT
-    - title: ISIS terrorists behead at least 34 Christians kidnapped from Mozambique
-        church they then set fire to
-      url: https://nypost.com/2026/12/29/world-news/isis-linked-terrorists-behead-at-least-34-christians-kidnapped-from-mozambique-church-they-then-set-fire-to
       date: '2026-12-29'
       description: ''
       source: GDELT
@@ -18629,14 +18746,6 @@ countries:
         following a jihadist attack. The bishop of Lichinga condemned the killings
         and called for protection for the population.
       source: Catholic News Agency
-    - title: 'Mozambique: hallan decapitados a 34 cristianos secuestrados durante
-        ataque contra una iglesia'
-      url: https://www.ewtnnews.com/es/mundo/mozambique-34-cristianos-secuestrados-decapitados
-      date: '2026-12-28'
-      description: Al menos 34 cristianos fueron hallados decapitados en el norte
-        de Mozambique tras un ataque yihadista. El obispo de Lichinga condenó los
-        asesinatos y pidió protección para la población.
-      source: ACI Prensa
     - title: Deux hommes décapités en raison de leur foi chrétienne au Mozambique
       url: https://www.infochretienne.com/articles/deux-hommes-decapites-en-raison-de-leur-foi-chretienne-au-mozambique
       date: '2026-12-08'
@@ -18987,8 +19096,8 @@ countries:
       title: Forum 18 - Freedom of Religion or Belief News
       url: https://www.forum18.org/
       date: '2026'
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 5
@@ -19261,8 +19370,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 7
@@ -19451,8 +19560,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 5
@@ -19704,8 +19813,8 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 5
     freedom_house_cl: 4
@@ -19978,8 +20087,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 6
@@ -20148,7 +20257,7 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id007
+    - *id008
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 5
@@ -20358,8 +20467,8 @@ countries:
     - *id002
     - *id003
     - *id004
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 5
@@ -20657,11 +20766,11 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id012
-    - *id023
+    - *id013
     - *id024
-    - *id007
+    - *id020
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 5
     freedom_house_cl: 5
@@ -22142,9 +22251,9 @@ countries:
     - *id006
     - *id025
     - *id026
-    - *id012
-    - *id007
+    - *id013
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -22466,8 +22575,8 @@ countries:
     - *id004
     - *id006
     - *id016
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 7
@@ -22635,8 +22744,8 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 3
     freedom_house_cl: 4
@@ -22993,8 +23102,8 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 3
     freedom_house_cl: 4
@@ -23281,8 +23390,8 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 5
@@ -23409,8 +23518,8 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
     - *id008
+    - *id009
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -23622,9 +23731,9 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id013
     - *id007
     - *id008
+    - *id009
     freedom_house_status: Partly Free
     freedom_house_pr: 4
     freedom_house_cl: 4
@@ -23859,7 +23968,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
+    - *id008
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 5
@@ -23980,7 +24089,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
+    - *id008
     freedom_house_status: Not Free
     freedom_house_pr: 6
     freedom_house_cl: 5
@@ -24127,7 +24236,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
+    - *id008
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 6
@@ -24248,7 +24357,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
+    - *id008
     freedom_house_status: Partly Free
     freedom_house_pr: 5
     freedom_house_cl: 4
@@ -24403,7 +24512,7 @@ countries:
     - *id004
     - *id006
     - *id014
-    - *id007
+    - *id008
     freedom_house_status: Partly Free
     freedom_house_pr: 3
     freedom_house_cl: 4
@@ -24769,7 +24878,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id007
+    - *id008
     freedom_house_status: Not Free
     freedom_house_pr: 7
     freedom_house_cl: 7
@@ -24873,8 +24982,8 @@ sources:
   statedepartment2023lebanon: *id068
   statedepartment2023nepal: *id069
   statedepartment2023southsudan: *id070
-  ohchr2024: *id007
-  gdelt2025: *id024
+  ohchr2024: *id008
+  gdelt2025: *id020
   owid2024: *id004
   odwwl2026: *id003
   uscirf2025russia: *id071
@@ -24886,12 +24995,12 @@ sources:
   uscirf2025uzbekistan: *id077
   uscirf2025tajikistan: *id078
   morningstarnews2026: *id015
-  infochretienne: *id010
+  infochretienne: *id011
   fides:
     title: Agenzia Fides - Pontifical Mission Societies News
     url: https://www.fides.org/en
     date: '2026'
-  aciprensa: *id022
+  aciprensa: *id023
   vid2026:
     title: Violent Incidents Database (IIRF/GCR)
     url: https://iirf.global/vid/
@@ -24904,10 +25013,10 @@ sources:
     date: '2026'
   icc2026: *id014
   forum18: *id025
-  mec: *id020
+  mec: *id021
   bitterwinter: *id026
-  releaseintl: *id009
-  vom2026: *id013
+  releaseintl: *id010
+  vom2026: *id007
   chinaaid:
     title: ChinaAid - Persecution Monitoring
     url: https://www.chinaaid.org/
@@ -24916,17 +25025,17 @@ sources:
     title: OSCE / ODIHR - Freedom of Religion or Belief
     url: https://www.osce.org/odihr/freedom-of-religion-or-belief
     date: '2026'
-  hrw: *id021
+  hrw: *id022
   amnesty:
     title: Amnesty International
     url: https://www.amnesty.org/
     date: '2026'
   barnabas: *id018
   csi: *id016
-  cna: *id011
-  hrwf: *id012
+  cna: *id012
+  hrwf: *id013
   adf: *id017
-  wea: *id023
+  wea: *id024
   jubilee: *id019
   statedepartment2023afghanistan: *id079
   odwwl2025archiveafghanistan: *id080
@@ -24938,7 +25047,7 @@ sources:
     title: USCIRF Country Page — Afghanistan
     url: https://www.uscirf.gov/countries/afghanistan
     date: '2025'
-  vdem2025forb: *id008
+  vdem2025forb: *id009
   statedepartment2023china: *id081
   odwwl2025archivechina: *id082
   statedepartment2023archivechina:
@@ -25471,83 +25580,83 @@ sources:
     date: '2023'
 fetched:
   natural_earth_geojson: data/fetched/natural_earth_110m.geojson
-  generated_at: 2026-12-30 14:06 UTC
+  generated_at: 2026-12-31 14:21 UTC
   source_statuses:
   - name: aciprensa
     status: ok
-    fetched_at: '2026-12-30T14:05:57.839262+00:00'
+    fetched_at: '2026-12-31T14:20:57.403244+00:00'
     message: null
   - name: acn
     status: ok
-    fetched_at: '2026-12-30T14:05:34.380334+00:00'
+    fetched_at: '2026-12-31T14:20:35.072098+00:00'
     message: null
   - name: adf
     status: ok
-    fetched_at: '2026-12-30T14:05:59.279728+00:00'
+    fetched_at: '2026-12-31T14:20:59.680013+00:00'
     message: null
   - name: amnesty
     status: ok
-    fetched_at: '2026-12-30T14:05:50.842443+00:00'
+    fetched_at: '2026-12-31T14:20:50.183272+00:00'
     message: null
   - name: barnabas
     status: ok
-    fetched_at: '2026-12-30T14:05:53.307008+00:00'
+    fetched_at: '2026-12-31T14:20:52.755654+00:00'
     message: null
   - name: bitterwinter
     status: ok
-    fetched_at: '2026-12-30T14:05:39.372333+00:00'
+    fetched_at: '2026-12-31T14:20:39.406081+00:00'
     message: null
   - name: chinaaid
     status: failed
-    fetched_at: '2026-12-30T14:05:45.421074+00:00'
+    fetched_at: '2026-12-31T14:20:44.330238+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: cna
     status: ok
-    fetched_at: '2026-12-30T14:05:56.795212+00:00'
+    fetched_at: '2026-12-31T14:20:56.275921+00:00'
     message: null
   - name: csi
     status: ok
-    fetched_at: '2026-12-30T14:05:56.343350+00:00'
+    fetched_at: '2026-12-31T14:20:55.877310+00:00'
     message: null
   - name: csw
     status: ok
-    fetched_at: '2026-12-30T14:05:36.174462+00:00'
+    fetched_at: '2026-12-31T14:20:36.628318+00:00'
     message: null
   - name: fides
     status: failed
-    fetched_at: '2026-12-30T14:05:57.485752+00:00'
+    fetched_at: '2026-12-31T14:20:56.993361+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 404: Not Found'
   - name: forum18
     status: ok
-    fetched_at: '2026-12-30T14:05:37.715560+00:00'
+    fetched_at: '2026-12-31T14:20:38.341984+00:00'
     message: null
   - name: freedomhouse
     status: ok
-    fetched_at: '2026-12-30T13:58:40.099824+00:00'
+    fetched_at: '2026-12-31T14:13:54.206712+00:00'
     message: null
   - name: gcr
     status: ok
-    fetched_at: '2026-12-30T14:05:33.146523+00:00'
+    fetched_at: '2026-12-31T14:20:33.846901+00:00'
     message: null
   - name: gdelt
     status: partial
-    fetched_at: '2026-12-30T14:03:25.029196+00:00'
-    message: 2 of 4 queries failed
+    fetched_at: '2026-12-31T14:18:37.472779+00:00'
+    message: 1 of 4 queries failed
   - name: hrw
     status: ok
-    fetched_at: '2026-12-30T14:05:50.405687+00:00'
+    fetched_at: '2026-12-31T14:20:49.769945+00:00'
     message: null
   - name: hrwf
     status: ok
-    fetched_at: '2026-12-30T14:05:58.631146+00:00'
+    fetched_at: '2026-12-31T14:20:58.900923+00:00'
     message: null
   - name: icc
     status: ok
-    fetched_at: '2026-12-30T14:05:36.900364+00:00'
+    fetched_at: '2026-12-31T14:20:37.437874+00:00'
     message: null
   - name: infochretienne
     status: ok
-    fetched_at: '2026-12-30T14:05:47.049219+00:00'
+    fetched_at: '2026-12-31T14:20:46.296216+00:00'
     message: null
   - name: ippforb
     status: failed
@@ -25555,44 +25664,44 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: jubilee
     status: ok
-    fetched_at: '2026-12-30T14:06:00.893218+00:00'
+    fetched_at: '2026-12-31T14:21:01.336469+00:00'
     message: null
   - name: mec
     status: ok
-    fetched_at: '2026-12-30T14:05:39.139557+00:00'
+    fetched_at: '2026-12-31T14:20:39.123837+00:00'
     message: null
   - name: morningstarnews
     status: ok
-    fetched_at: '2026-12-30T14:05:24.846027+00:00'
+    fetched_at: '2026-12-31T14:20:25.011300+00:00'
     message: null
   - name: natural_earth_110m
     url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/refs/heads/master/geojson/ne_110m_admin_0_countries.geojson
     status: ok
-    fetched_at: '2026-12-30T14:06:01.223809+00:00'
+    fetched_at: '2026-12-31T14:21:01.700871+00:00'
     message: null
   - name: ohchr
     status: ok
-    fetched_at: '2026-12-30T14:05:24.643868+00:00'
+    fetched_at: '2026-12-31T14:20:24.829760+00:00'
     message: null
   - name: opendoors
     status: ok
-    fetched_at: '2026-12-30T13:58:39.170863+00:00'
+    fetched_at: '2026-12-31T14:13:52.980152+00:00'
     message: null
   - name: osce
     status: failed
-    fetched_at: '2026-12-30T14:05:50.205745+00:00'
+    fetched_at: '2026-12-31T14:20:49.467745+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: owid
     status: ok
-    fetched_at: '2026-12-30T13:58:41.741401+00:00'
+    fetched_at: '2026-12-31T14:13:55.824380+00:00'
     message: null
   - name: releaseintl
     status: ok
-    fetched_at: '2026-12-30T14:05:41.802383+00:00'
+    fetched_at: '2026-12-31T14:20:40.442119+00:00'
     message: null
   - name: statedepartment
     status: ok
-    fetched_at: '2026-12-30T14:01:08.349634+00:00'
+    fetched_at: '2026-12-31T14:16:22.289098+00:00'
     message: null
   - name: unsrforb
     status: failed
@@ -25600,23 +25709,23 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: uscirf
     status: ok
-    fetched_at: '2026-12-30T13:59:19.142084+00:00'
+    fetched_at: '2026-12-31T14:14:33.141130+00:00'
     message: null
   - name: vid
     status: partial
-    fetched_at: '2026-12-30T14:05:31.679462+00:00'
+    fetched_at: '2026-12-31T14:20:32.075911+00:00'
     message: parse_limited
   - name: vom
     status: ok
-    fetched_at: '2026-12-30T14:05:42.556657+00:00'
+    fetched_at: '2026-12-31T14:20:41.304671+00:00'
     message: null
   - name: wea
     status: ok
-    fetched_at: '2026-12-30T14:06:00.158020+00:00'
+    fetched_at: '2026-12-31T14:21:00.571309+00:00'
     message: null
   - name: wikipedia
     status: ok
-    fetched_at: '2026-12-30T14:06:25.578101+00:00'
+    fetched_at: '2026-12-31T14:21:26.075354+00:00'
     message: ok=70 partial=0 failed=0
   data_sources:
     freedom_house: data/fetched/freedom_house.json
