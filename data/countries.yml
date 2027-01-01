@@ -1763,6 +1763,7 @@ countries:
     - acn2025
     - cna
     - aciprensa
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -1876,6 +1877,7 @@ countries:
     - acn2025
     - cna
     - aciprensa
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
@@ -1904,6 +1906,10 @@ countries:
       title: ACI Prensa - Noticias católicas
       url: https://www.aciprensa.com/
       date: '2026'
+    - &id014
+      title: GDELT Global Database of Events, Language, and Tone
+      url: https://www.gdeltproject.org/
+      date: '2025'
     - *id008
     - *id009
     freedom_house_status: Not Free
@@ -1914,7 +1920,7 @@ countries:
     christian_population: 6778898
     christian_percentage: 60.65
     acn_classification: discrimination
-    cna_articles: 3
+    cna_articles: 1
     cna_samples:
     - title: Cuba’s people do not want war but the U.S. attack gave them hope, Cuban
         priest says
@@ -1923,22 +1929,6 @@ countries:
       description: From Camagüey, Father Alberto Reyes indicated that the Cuban people
         have read the attack "as proof that there really is an intention to pressure
         for democratic change in Cuba.”
-      source: Catholic News Agency
-    - title: Catholic bishops of Cuba, U.S. call for prioritizing the well-being of
-        the Cuban people
-      url: https://www.ewtnnews.com/world/americas/bishops-of-cuba-and-the-u-s-call-for-prioritizing-the-well-being-of-the-cuban-people-following
-      date: '2026-12-28'
-      description: Following the attack on Havana, the bishops conferences of both
-        countries called for prayers for peace and expressed their concern for the
-        situation of the most vulnerable.
-      source: Catholic News Agency
-    - title: 'Priest in Cuba near site of U.S. attack: ‘The first bomb sounded like
-        thunder’'
-      url: https://www.ewtnnews.com/world/americas/priest-in-cuba-after-u-s-attack-the-first-bomb-sounded-like-thunder
-      date: '2026-12-28'
-      description: The explosions, Father Yosvany Carvajal indicated, "were heard
-        very close here, and the detonations followed one after another with more
-        force.”
       source: Catholic News Agency
     aciprensa_articles: 2
     aciprensa_samples:
@@ -1957,6 +1947,17 @@ countries:
         que hay una “voluntad real” de ayudar para abrir un camino de libertad y democracia
         para Cuba.
       source: ACI Prensa
+    gdelt_articles: 1
+    gdelt_samples:
+    - title: What Pope Leo Has Said About Christian Persecution in Africa Amid Cuba
+        Backlash
+      url: https://www.newsweek.com/what-pope-leo-has-said-about-christian-persecution-in-africa-amid-backlash-12902786
+      date: '2026-12-31'
+      description: ''
+      source: GDELT
+    gdelt_recent_articles: 1
+    gdelt_sample_urls:
+    - https://www.newsweek.com/what-pope-leo-has-said-about-christian-persecution-in-africa-amid-backlash-12902786
     uscirf_designation: CPC
     uscirf_key_findings:
     - The Cuban government’s legal framework for controlling religious activity extends
@@ -2119,6 +2120,12 @@ countries:
       \ measures, which have been condemned repeatedly in resolutions of the Human\
       \ Rights Council and the General Assembly."
     recent_incidents:
+    - title: What Pope Leo Has Said About Christian Persecution in Africa Amid Cuba
+        Backlash
+      url: https://www.newsweek.com/what-pope-leo-has-said-about-christian-persecution-in-africa-amid-backlash-12902786
+      date: '2026-12-31'
+      description: ''
+      source: GDELT
     - title: El Papa León XIV insta a Estados Unidos y Cuba a entablar un diálogo
         “urgente” tras ataque aéreo
       url: https://www.ewtnnews.com/es/vaticano/papa-estados-unidos-cuba-dialogo
@@ -2142,22 +2149,6 @@ countries:
         que hay una “voluntad real” de ayudar para abrir un camino de libertad y democracia
         para Cuba.
       source: ACI Prensa
-    - title: Catholic bishops of Cuba, U.S. call for prioritizing the well-being of
-        the Cuban people
-      url: https://www.ewtnnews.com/world/americas/bishops-of-cuba-and-the-u-s-call-for-prioritizing-the-well-being-of-the-cuban-people-following
-      date: '2026-12-28'
-      description: Following the attack on Havana, the bishops conferences of both
-        countries called for prayers for peace and expressed their concern for the
-        situation of the most vulnerable.
-      source: Catholic News Agency
-    - title: 'Priest in Cuba near site of U.S. attack: ‘The first bomb sounded like
-        thunder’'
-      url: https://www.ewtnnews.com/world/americas/priest-in-cuba-after-u-s-attack-the-first-bomb-sounded-like-thunder
-      date: '2026-12-28'
-      description: The explosions, Father Yosvany Carvajal indicated, "were heard
-        very close here, and the detonations followed one after another with more
-        force.”
-      source: Catholic News Agency
     archive_modern_excerpt: Since 1959 Cuba has been governed by a single party, the
       Communist Party of Cuba, which seeks to control the Church according to its
       Communist ideology. The government reacts harshly against opposition voices
@@ -2491,6 +2482,7 @@ countries:
     - cna
     - hrwf
     - adf
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -2795,6 +2787,7 @@ countries:
     - cna
     - hrwf
     - adf
+    - gdelt2025
     - ohchr2024
     - vdem2025forb
     sources:
@@ -2816,22 +2809,23 @@ countries:
     - *id004
     - *id005
     - *id006
-    - &id014
+    - &id015
       title: International Christian Concern - Global Persecution Reports
       url: https://www.persecution.org/
       date: '2026'
     - *id010
     - *id011
-    - &id016
+    - &id017
       title: Christian Solidarity International
       url: https://www.csi-int.org/
       date: '2026'
     - *id012
     - *id013
-    - &id017
+    - &id018
       title: ADF International
       url: https://adfinternational.org/
       date: '2026'
+    - *id014
     - *id008
     - *id009
     freedom_house_status: Partly Free
@@ -2946,6 +2940,16 @@ countries:
       date: ''
       description: ''
       source: ADF International
+    gdelt_articles: 1
+    gdelt_samples:
+    - title: Mobs Attack Christians Celebrating Christmas in India West Bengal
+      url: https://www.ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi
+      date: '2026-12-27'
+      description: ''
+      source: GDELT
+    gdelt_recent_articles: 1
+    gdelt_sample_urls:
+    - https://www.ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi
     uscirf_designation: CPC
     uscirf_key_findings:
     - The Indian government tolerates and perpetrates widespread harassment and violence
@@ -3024,6 +3028,11 @@ countries:
       date: '2026-12-29'
       description: ''
       source: Info Chrétienne
+    - title: Mobs Attack Christians Celebrating Christmas in India West Bengal
+      url: https://www.ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi
+      date: '2026-12-27'
+      description: ''
+      source: GDELT
     - title: Christians Attacked Following Christmas Carol Program in Madhya Pradesh
       url: https://persecution.org/2026/12/21/christians-attacked-following-christmas-carol-program-in-madhya-pradesh
       date: '2026-12-21'
@@ -3702,7 +3711,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - &id015
+    - &id016
       title: Morning Star News - Christian Persecution Reports
       url: https://morningstarnews.org/
       date: '2026'
@@ -4441,7 +4450,7 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id014
+    - *id015
     - *id008
     - *id009
     freedom_house_status: Not Free
@@ -5347,7 +5356,6 @@ countries:
     - odwwl2026
     - owid2024
     - acn2025
-    - cna
     - ohchr2024
     - vdem2025forb
   pew_slug: ''
@@ -5475,7 +5483,6 @@ countries:
     - odwwl2026
     - owid2024
     - acn2025
-    - cna
     - ohchr2024
     - vdem2025forb
     sources:
@@ -5496,7 +5503,6 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id012
     - *id008
     - *id009
     freedom_house_status: Not Free
@@ -5507,15 +5513,6 @@ countries:
     christian_population: 5567748
     christian_percentage: 84.81
     acn_classification: persecution
-    cna_articles: 1
-    cna_samples:
-    - title: Exiled Nicaraguan bishop, priests celebrate Christmas in Rome
-      url: https://www.ewtnnews.com/world/americas/exiled-nicaraguan-bishop-priests-celebrate-christmas-in-rome
-      date: '2026-12-28'
-      description: Exiled bishops and priests "find ourselves outside our homeland
-        because of the religious persecution taking place in Nicaragua under the Ortega-Murillo
-        dictatorship."
-      source: Catholic News Agency
     uscirf_designation: CPC
     uscirf_key_findings:
     - The Nicaraguan regime continues to enforce a total crackdown on religious organizations.
@@ -5552,14 +5549,6 @@ countries:
       their citizenship.
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1358
-    recent_incidents:
-    - title: Exiled Nicaraguan bishop, priests celebrate Christmas in Rome
-      url: https://www.ewtnnews.com/world/americas/exiled-nicaraguan-bishop-priests-celebrate-christmas-in-rome
-      date: '2026-12-28'
-      description: Exiled bishops and priests "find ourselves outside our homeland
-        because of the religious persecution taking place in Nicaragua under the Ortega-Murillo
-        dictatorship."
-      source: Catholic News Agency
     archive_modern_excerpt: Under President Ortega, churches and Christians are viewed
       as destabilizing agents, thus making them a target for intimidation, harassment,
       monitoring, legal prosecution, closure and expropriation of many Christian organizations
@@ -5813,24 +5802,21 @@ countries:
     - *id004
     - *id005
     - *id006
+    - *id016
     - *id015
-    - *id014
     - *id007
     - *id011
-    - &id018
+    - &id019
       title: Barnabas Aid - Persecuted Church News
       url: https://www.barnabasaid.org/
       date: '2026'
-    - *id016
     - *id017
-    - &id019
+    - *id018
+    - &id020
       title: Jubilee Campaign
       url: https://jubileecampaign.org/
       date: '2026'
-    - &id020
-      title: GDELT Global Database of Events, Language, and Tone
-      url: https://www.gdeltproject.org/
-      date: '2025'
+    - *id014
     - *id008
     - *id009
     freedom_house_status: Partly Free
@@ -6838,13 +6824,13 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id015
-    - *id011
-    - *id018
     - *id016
-    - *id013
-    - *id017
+    - *id011
     - *id019
+    - *id017
+    - *id013
+    - *id018
+    - *id020
     - *id008
     - *id009
     freedom_house_status: Partly Free
@@ -6862,7 +6848,7 @@ countries:
       "What are the main causes of modern Christian persecution?", "acceptedAnswer":
       { "@type": "Answer", "text": "Islam'
     acn_classification: persecution
-    morningstarnews_articles: 2
+    morningstarnews_articles: 1
     morningstarnews_samples:
     - title: Christian Entrapped in Blasphemy Case Acquitted in Pakistan
       url: https://morningstarnews.org/2026/12/christian-entrapped-in-blasphemy-case-acquitted-in-pakistan
@@ -6871,15 +6857,6 @@ countries:
         – A court in Pakistan on Thursday (Dec. 17) acquitted a Christian who spent
         four years in prison facing a possible death sentence after he was falsely
         accused of sharing blasphemous images on social media, his lawyer said. Islamabad '
-      source: Morning Star News
-    - title: Effort Begins to Quash Report on Blasphemy Entrapment Cases
-      url: https://morningstarnews.org/2026/12/effort-begins-to-quash-report-on-blasphemy-entrapment-cases
-      date: '2026-12-11'
-      description: LAHORE, Pakistan (Christian Daily International Morning Star News)
-        – A legal effort began on Wednesday (Dec. 9) in Pakistan to quash a report
-        detailing how hundreds of people were entrapped in fabricated blasphemy cases
-        for blackmail and extortion. The Lahore High Court in Pakistan held its first
-        he
       source: Morning Star News
     infochretienne_articles: 1
     infochretienne_samples:
@@ -7062,15 +7039,6 @@ countries:
         – A court in Pakistan on Thursday (Dec. 17) acquitted a Christian who spent
         four years in prison facing a possible death sentence after he was falsely
         accused of sharing blasphemous images on social media, his lawyer said. Islamabad '
-      source: Morning Star News
-    - title: Effort Begins to Quash Report on Blasphemy Entrapment Cases
-      url: https://morningstarnews.org/2026/12/effort-begins-to-quash-report-on-blasphemy-entrapment-cases
-      date: '2026-12-11'
-      description: LAHORE, Pakistan (Christian Daily International Morning Star News)
-        – A legal effort began on Wednesday (Dec. 9) in Pakistan to quash a report
-        detailing how hundreds of people were entrapped in fabricated blasphemy cases
-        for blackmail and extortion. The Lahore High Court in Pakistan held its first
-        he
       source: Morning Star News
     - title: Pakistani Christian Acquitted of “Blasphemy” Accusation After Four Years
         in Prison
@@ -7813,7 +7781,7 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id015
+    - *id016
     - *id008
     - *id009
     freedom_house_status: Not Free
@@ -8114,8 +8082,8 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id017
-    - *id020
+    - *id018
+    - *id014
     - *id008
     - *id009
     freedom_house_status: Not Free
@@ -9741,10 +9709,10 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id014
-    - *id016
-    - *id012
+    - *id015
     - *id017
+    - *id012
+    - *id018
     - &id024
       title: World Evangelical Alliance - Religious Liberty
       url: https://worldea.org/
@@ -9796,7 +9764,7 @@ countries:
       date: ''
       description: ''
       source: Christian Solidarity International
-    cna_articles: 3
+    cna_articles: 1
     cna_samples:
     - title: Cuba’s people do not want war but the U.S. attack gave them hope, Cuban
         priest says
@@ -9805,22 +9773,6 @@ countries:
       description: From Camagüey, Father Alberto Reyes indicated that the Cuban people
         have read the attack "as proof that there really is an intention to pressure
         for democratic change in Cuba.”
-      source: Catholic News Agency
-    - title: Catholic bishops of Cuba, U.S. call for prioritizing the well-being of
-        the Cuban people
-      url: https://www.ewtnnews.com/world/americas/bishops-of-cuba-and-the-u-s-call-for-prioritizing-the-well-being-of-the-cuban-people-following
-      date: '2026-12-28'
-      description: Following the attack on Havana, the bishops conferences of both
-        countries called for prayers for peace and expressed their concern for the
-        situation of the most vulnerable.
-      source: Catholic News Agency
-    - title: 'Priest in Cuba near site of U.S. attack: ‘The first bomb sounded like
-        thunder’'
-      url: https://www.ewtnnews.com/world/americas/priest-in-cuba-after-u-s-attack-the-first-bomb-sounded-like-thunder
-      date: '2026-12-28'
-      description: The explosions, Father Yosvany Carvajal indicated, "were heard
-        very close here, and the detonations followed one after another with more
-        force.”
       source: Catholic News Agency
     adf_articles: 12
     adf_samples:
@@ -9866,22 +9818,6 @@ countries:
       description: From Camagüey, Father Alberto Reyes indicated that the Cuban people
         have read the attack "as proof that there really is an intention to pressure
         for democratic change in Cuba.”
-      source: Catholic News Agency
-    - title: Catholic bishops of Cuba, U.S. call for prioritizing the well-being of
-        the Cuban people
-      url: https://www.ewtnnews.com/world/americas/bishops-of-cuba-and-the-u-s-call-for-prioritizing-the-well-being-of-the-cuban-people-following
-      date: '2026-12-28'
-      description: Following the attack on Havana, the bishops conferences of both
-        countries called for prayers for peace and expressed their concern for the
-        situation of the most vulnerable.
-      source: Catholic News Agency
-    - title: 'Priest in Cuba near site of U.S. attack: ‘The first bomb sounded like
-        thunder’'
-      url: https://www.ewtnnews.com/world/americas/priest-in-cuba-after-u-s-attack-the-first-bomb-sounded-like-thunder
-      date: '2026-12-28'
-      description: The explosions, Father Yosvany Carvajal indicated, "were heard
-        very close here, and the detonations followed one after another with more
-        force.”
       source: Catholic News Agency
     - title: Christians Worldwide Expect Persecution as They Celebrate Christmas
       url: https://persecution.org/2026/12/23/christians-worldwide-expect-persecution-as-they-celebrate-christmas
@@ -10476,7 +10412,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id017
+    - *id018
     - *id008
     - *id009
     freedom_house_status: Free
@@ -10749,7 +10685,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id015
+    - *id016
     - *id008
     - *id009
     freedom_house_status: Not Free
@@ -10758,8 +10694,17 @@ countries:
     christian_population: 39008617
     christian_percentage: 87.74
     acn_classification: unclassified
-    morningstarnews_articles: 1
+    morningstarnews_articles: 2
     morningstarnews_samples:
+    - title: Christian Beaten for Converting at Christmas Service in Uganda
+      url: https://morningstarnews.org/2026/12/christian-beaten-for-converting-at-christmas-service-in-uganda
+      date: '2026-12-31'
+      description: NAIROBI, Kenya (Morning Star News) – A Muslim in Uganda who accepted
+        Christ on Christmas Day is at risk of losing his sight after his brothers
+        severely beat him the same day, sources said. Latifu Kivuga, 26, was recovering
+        at a private clinic from multiple injuries to his face after three Muslim
+        bro
+      source: Morning Star News
     - title: Attack Leaves Pastor in Uganda with Broken Leg
       url: https://morningstarnews.org/2026/12/attack-leaves-pastor-in-uganda-with-broken-leg-in-uganda
       date: '2026-12-26'
@@ -10794,6 +10739,15 @@ countries:
     state_dept_christian_mentions: true
     ohchr_recommendation_count: 1227
     recent_incidents:
+    - title: Christian Beaten for Converting at Christmas Service in Uganda
+      url: https://morningstarnews.org/2026/12/christian-beaten-for-converting-at-christmas-service-in-uganda
+      date: '2026-12-31'
+      description: NAIROBI, Kenya (Morning Star News) – A Muslim in Uganda who accepted
+        Christ on Christmas Day is at risk of losing his sight after his brothers
+        severely beat him the same day, sources said. Latifu Kivuga, 26, was recovering
+        at a private clinic from multiple injuries to his face after three Muslim
+        bro
+      source: Morning Star News
     - title: Attack Leaves Pastor in Uganda with Broken Leg
       url: https://morningstarnews.org/2026/12/attack-leaves-pastor-in-uganda-with-broken-leg-in-uganda
       date: '2026-12-26'
@@ -11950,9 +11904,9 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id014
+    - *id015
     - *id007
-    - *id017
+    - *id018
     - *id008
     - *id009
     freedom_house_status: Not Free
@@ -12794,7 +12748,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id014
+    - *id015
     - *id008
     - *id009
     freedom_house_status: Partly Free
@@ -13200,7 +13154,7 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id014
+    - *id015
     - *id008
     - *id009
     freedom_house_status: Not Free
@@ -13686,7 +13640,7 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id015
+    - *id016
     - *id008
     - *id009
     freedom_house_status: Not Free
@@ -14034,9 +13988,9 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id014
-    - *id016
+    - *id015
     - *id017
+    - *id018
     - *id008
     - *id009
     freedom_house_status: Not Free
@@ -17799,10 +17753,10 @@ countries:
     - *id003
     - *id004
     - *id006
-    - *id014
+    - *id015
     - *id007
+    - *id019
     - *id018
-    - *id017
     - *id008
     - *id009
     opendoors_ranking: 29
@@ -18365,13 +18319,13 @@ countries:
     - *id004
     - *id005
     - *id006
-    - *id014
+    - *id015
     - *id011
-    - *id018
+    - *id019
     - *id012
     - *id023
     - *id013
-    - *id020
+    - *id014
     - *id008
     - *id009
     freedom_house_status: Partly Free
@@ -18425,8 +18379,22 @@ countries:
       date: ''
       description: ''
       source: Barnabas Aid
-    cna_articles: 4
+    cna_articles: 5
     cna_samples:
+    - title: Pope Leo XIV deplores attacks on Christians in Mozambique
+      url: https://www.ewtnnews.com/vatican/pope-leo-xiv-deplores-attacks-on-christians-in-mozambique
+      date: '2027-01-01'
+      description: The pontiff appealed to authorities to protect religious freedom
+        following deadly attacks on Christian communities in northern Mozambique.
+      source: Catholic News Agency
+    - title: Mozambique Ministry of Defense condemns ‘religious persecution’ after
+        34 Christians beheaded.
+      url: https://www.ewtnnews.com/world/africa/mozambique-ministry-of-national-defense-condemns-religious-persecution-after-34-christians
+      date: '2026-12-31'
+      description: Mozambique, the U.S., and the U.N. have condemned the terrorist
+        attack. Religious freedom advocates warn of the rising Islamist insurgency
+        in the northern part of the country.
+      source: Catholic News Agency
     - title: 'Archbishop of Mozambique: ‘Christians have been an explicit target of
         attacks’'
       url: https://www.ewtnnews.com/world/africa/archbishop-of-mozambique-christians-have-been-an-explicit-target-of-attacks
@@ -18434,23 +18402,15 @@ countries:
       description: Archbishop Inácio Saúre denounced that Christians are targets of
         jihadist attacks in northern Mozambique.
       source: Catholic News Agency
-    - title: State Department condemns ‘devastating murder’ of more than 30 Christians
-        in Mozambique
-      url: https://www.ewtnnews.com/world/us/state-department-condemns-devastating-murder-of-more-than-30-christians-in-mozambique
-      date: '2026-12-30'
-      description: The brutal attack occurred on Dec. 20 in Niassa province in the
-        northern region of the country.
-      source: Catholic News Agency
-    - title: Comboni Missionaries shelter over 600 people amid deadly attacks on Christians
-        in Mozambique
-      url: https://www.ewtnnews.com/world/africa/comboni-missionaries-shelter-over-600-people-amid-deadly-attacks-on-christians-in-mozambique
-      date: '2026-12-29'
-      description: Hundreds of people, mainly women and children, have sought refuge
-        in a chapel and school to escape ongoing extremist violence in the country’s
-        northern region.
-      source: Catholic News Agency
-    aciprensa_articles: 2
+    aciprensa_articles: 3
     aciprensa_samples:
+    - title: El Papa lamenta los ataques contra cristianos en Mozambique y pide respetar
+        la libertad religiosa
+      url: https://www.ewtnnews.com/es/vaticano/papa-ataques-cristianos-mozambique
+      date: '2027-01-01'
+      description: León XIV dirigió un “sentido” llamado a las autoridades para que
+        “protejan el derecho de todos a la vida y a la libertad religiosa”.
+      source: ACI Prensa
     - title: Departamento de Estado de EE.UU. condena "asesinato devastador" de más
         de 30 cristianos en Mozambique
       url: https://www.ewtnnews.com/es/mundo/condena-asesinato-30-cristianos-mozambique
@@ -18478,28 +18438,28 @@ countries:
         Map of Southern Africa (Credit: Hoover Institute) HRWF (28.12.2026) On 20
         Dece'
       source: Human Rights Without Frontiers
-    gdelt_articles: 14
+    gdelt_articles: 12
     gdelt_samples:
-    - title: Outcry over deadly Mozambique attacks on Christian communities
-      url: https://timesofmalta.com/article/outcry-deadly-mozambique-attacks-christian-communities.1139292
-      date: '2026-12-31'
+    - title: Pope Leo urges Mozambique to protect Christians after deadly attacks
+      url: https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/pope-leo-urges-mozambique-to-protect-christians-after-deadly-attacks
+      date: '2027-01-01'
       description: ''
       source: GDELT
-    - title: 30+ Christians Kidnapped then Beheaded by Islamic Jihadists in Mozambique
-      url: https://www.breitbart.com/politics/2026/12/29/30-christians-kidnapped-then-beheaded-by-islamic-jihadists-in-mozambique
+    - title: 34 Christians abducted , beheaded in jihadist attack on church in Mozambique
+      url: https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service
       date: '2026-12-30'
       description: ''
       source: GDELT
-    - title: Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded
-      url: https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o
+    - title: 34 men beheaded after Mozambique church kidnapping
+      url: https://www.oregonlive.com/nation/2026/12/34-men-found-beheaded-after-church-kidnapping-in-mozambique-16-others-missing.html
       date: '2026-12-30'
       description: ''
       source: GDELT
-    gdelt_recent_articles: 14
+    gdelt_recent_articles: 12
     gdelt_sample_urls:
-    - https://timesofmalta.com/article/outcry-deadly-mozambique-attacks-christian-communities.1139292
-    - https://www.breitbart.com/politics/2026/12/29/30-christians-kidnapped-then-beheaded-by-islamic-jihadists-in-mozambique
-    - https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o
+    - https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/pope-leo-urges-mozambique-to-protect-christians-after-deadly-attacks
+    - https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service
+    - https://www.oregonlive.com/nation/2026/12/34-men-found-beheaded-after-church-kidnapping-in-mozambique-16-others-missing.html
     state_dept_url: https://www.state.gov/reports/2023-report-on-international-religious-freedom/mozambique/
     state_dept_executive_summary: The constitution provides for the right to practice
       freely or not to practice religion and prohibits discrimination based on religion.
@@ -18594,17 +18554,38 @@ countries:
       host communities providing land for cultivation by internally displaced persons
       to mitigate intercommunity land disputes and risks of forced eviction;</p>
     recent_incidents:
+    - title: Pope Leo XIV deplores attacks on Christians in Mozambique
+      url: https://www.ewtnnews.com/vatican/pope-leo-xiv-deplores-attacks-on-christians-in-mozambique
+      date: '2027-01-01'
+      description: The pontiff appealed to authorities to protect religious freedom
+        following deadly attacks on Christian communities in northern Mozambique.
+      source: Catholic News Agency
+    - title: El Papa lamenta los ataques contra cristianos en Mozambique y pide respetar
+        la libertad religiosa
+      url: https://www.ewtnnews.com/es/vaticano/papa-ataques-cristianos-mozambique
+      date: '2027-01-01'
+      description: León XIV dirigió un “sentido” llamado a las autoridades para que
+        “protejan el derecho de todos a la vida y a la libertad religiosa”.
+      source: ACI Prensa
+    - title: Pope Leo urges Mozambique to protect Christians after deadly attacks
+      url: https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/pope-leo-urges-mozambique-to-protect-christians-after-deadly-attacks
+      date: '2027-01-01'
+      description: ''
+      source: GDELT
     - title: 'Mozambique : attaques jihadistes meurtrières contre des chrétiens, condamnations
         internationales'
       url: https://www.infochretienne.com/articles/mozambique-attaques-jihadistes-meurtrieres-contre-des-chretiens-condamnations-internationales
       date: '2026-12-31'
       description: ''
       source: Info Chrétienne
-    - title: Outcry over deadly Mozambique attacks on Christian communities
-      url: https://timesofmalta.com/article/outcry-deadly-mozambique-attacks-christian-communities.1139292
+    - title: Mozambique Ministry of Defense condemns ‘religious persecution’ after
+        34 Christians beheaded.
+      url: https://www.ewtnnews.com/world/africa/mozambique-ministry-of-national-defense-condemns-religious-persecution-after-34-christians
       date: '2026-12-31'
-      description: ''
-      source: GDELT
+      description: Mozambique, the U.S., and the U.N. have condemned the terrorist
+        attack. Religious freedom advocates warn of the rising Islamist insurgency
+        in the northern part of the country.
+      source: Catholic News Agency
     - title: 'Archbishop of Mozambique: ‘Christians have been an explicit target of
         attacks’'
       url: https://www.ewtnnews.com/world/africa/archbishop-of-mozambique-christians-have-been-an-explicit-target-of-attacks
@@ -18634,42 +18615,8 @@ countries:
         de ataques yihadistas en el norte de Mozambique y pidió ayuda para cerca de
         mil desplazados.
       source: ACI Prensa
-    - title: 30+ Christians Kidnapped then Beheaded by Islamic Jihadists in Mozambique
-      url: https://www.breitbart.com/politics/2026/12/29/30-christians-kidnapped-then-beheaded-by-islamic-jihadists-in-mozambique
-      date: '2026-12-30'
-      description: ''
-      source: GDELT
-    - title: Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded
-      url: https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o
-      date: '2026-12-30'
-      description: ''
-      source: GDELT
     - title: 34 Christians abducted , beheaded in jihadist attack on church in Mozambique
       url: https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service
-      date: '2026-12-30'
-      description: ''
-      source: GDELT
-    - title: 'Mozambique : attaques jihadistes meurtrières contre des chrétiens ,
-        condamnations internationales'
-      url: https://www.seneweb.com/fr/news/Afrique/mozambique-attaques-jihadistes-meurtrieres-contre-des-chretiens-condamnations-internationales_n_999007850.html
-      date: '2026-12-30'
-      description: ''
-      source: GDELT
-    - title: 'Mozambique : attaques jihadistes meurtrières contre des chrétiens ,
-        condamnations internationales'
-      url: http://www.seneweb.com/fr/news/Afrique/mozambique-attaques-jihadistes-meurtrieres-contre-des-chretiens-condamnations-internationales_n_999007850.html
-      date: '2026-12-30'
-      description: ''
-      source: GDELT
-    - title: Outcry after reports 34 men were kidnapped from Catholic churches in
-        Mozambique and killed
-      url: https://www.thejournal.ie/reports-34-men-were-kidnapped-from-catholic-churches-in-mozambique-and-killed-7271724-Dec2026
-      date: '2026-12-30'
-      description: ''
-      source: GDELT
-    - title: Outcry after reports 34 men were kidnapped from Catholic churches in
-        Mozambique and killed
-      url: https://www.thejournal.ie:443/reports-34-men-were-kidnapped-from-catholic-churches-in-mozambique-and-killed-7271724-Dec2026
       date: '2026-12-30'
       description: ''
       source: GDELT
@@ -18683,8 +18630,18 @@ countries:
       date: '2026-12-30'
       description: ''
       source: GDELT
-    - title: DIRCO condemns Mozambique church attack that killed 34
-      url: https://www.enca.com/news/dirco-condemns-mozambique-church-attack-killed-34
+    - title: 30+ Christians Kidnapped then Beheaded by Islamic Jihadists in Mozambique
+      url: https://www.breitbart.com/politics/2026/12/29/30-christians-kidnapped-then-beheaded-by-islamic-jihadists-in-mozambique
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
+    - title: 34 abducted men found beheaded after Mozambique church attac
+      url: https://punchng.com/34-abducted-men-found-beheaded-after-mozambique-church-attack
+      date: '2026-12-30'
+      description: ''
+      source: GDELT
+    - title: Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded
+      url: https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o
       date: '2026-12-30'
       description: ''
       source: GDELT
@@ -18706,14 +18663,19 @@ countries:
         Map of Southern Africa (Credit: Hoover Institute) HRWF (28.12.2026) On 20
         Dece'
       source: Human Rights Without Frontiers
-    - title: 30+ Christians Kidnapped then Beheaded by Islamic Jihadists in Mozambique
-      url: https://www.breitbart.com/africa/2026/12/29/30-christians-kidnapped-then-beheaded-by-islamic-jihadists-in-mozambique
+    - title: At least 34 Christians beheaded in Mozambique after attack on church
+      url: https://cruxnow.com/church-in-africa/2026/12/at-least-34-christians-beheaded-in-mozambique-after-attack-on-church
       date: '2026-12-29'
       description: ''
       source: GDELT
-    - title: Bishop Calls on the  Civilized World  to Condemn Massacre of Mozambique
-        Christians – PJ Media
-      url: https://pjmedia.com/catherinesalgado/2026/12/29/bishop-calls-on-the-civilized-world-to-condemn-massacre-of-mozambique-christians-n4960895
+    - title: ISIS terrorists behead at least 34 Christians kidnapped from Mozambique
+        church they then set fire to
+      url: https://nypost.com/2026/12/29/world-news/isis-linked-terrorists-behead-at-least-34-christians-kidnapped-from-mozambique-church-they-then-set-fire-to
+      date: '2026-12-29'
+      description: ''
+      source: GDELT
+    - title: 30+ Christians Kidnapped then Beheaded by Islamic Jihadists in Mozambique
+      url: https://www.breitbart.com/africa/2026/12/29/30-christians-kidnapped-then-beheaded-by-islamic-jihadists-in-mozambique
       date: '2026-12-29'
       description: ''
       source: GDELT
@@ -18721,6 +18683,12 @@ countries:
     - title: 34 men beheaded after being kidnapped from church in Mozambique , aid
         group says
       url: https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique
+      date: '2026-12-29'
+      description: ''
+      source: GDELT
+    - title: Bishop Calls on the  Civilized World  to Condemn Massacre of Mozambique
+        Christians – PJ Media
+      url: https://pjmedia.com/catherinesalgado/2026/12/29/bishop-calls-on-the-civilized-world-to-condemn-massacre-of-mozambique-christians-n4960895
       date: '2026-12-29'
       description: ''
       source: GDELT
@@ -18738,14 +18706,6 @@ countries:
       date: '2026-12-28'
       description: ''
       source: Info Chrétienne
-    - title: 'Mozambique: 34 kidnapped Christians found beheaded following attack
-        on church'
-      url: https://www.ewtnnews.com/world/africa/mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church
-      date: '2026-12-28'
-      description: At least 34 Christians were found beheaded in northern Mozambique
-        following a jihadist attack. The bishop of Lichinga condemned the killings
-        and called for protection for the population.
-      source: Catholic News Agency
     - title: Deux hommes décapités en raison de leur foi chrétienne au Mozambique
       url: https://www.infochretienne.com/articles/deux-hommes-decapites-en-raison-de-leur-foi-chretienne-au-mozambique
       date: '2026-12-08'
@@ -20768,7 +20728,7 @@ countries:
     - *id006
     - *id013
     - *id024
-    - *id020
+    - *id014
     - *id008
     - *id009
     freedom_house_status: Partly Free
@@ -22574,7 +22534,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id016
+    - *id017
     - *id008
     - *id009
     freedom_house_status: Not Free
@@ -24511,7 +24471,7 @@ countries:
     - *id002
     - *id004
     - *id006
-    - *id014
+    - *id015
     - *id008
     freedom_house_status: Partly Free
     freedom_house_pr: 3
@@ -24983,7 +24943,7 @@ sources:
   statedepartment2023nepal: *id069
   statedepartment2023southsudan: *id070
   ohchr2024: *id008
-  gdelt2025: *id020
+  gdelt2025: *id014
   owid2024: *id004
   odwwl2026: *id003
   uscirf2025russia: *id071
@@ -24994,7 +24954,7 @@ sources:
   uscirf2025turkmenistan: *id076
   uscirf2025uzbekistan: *id077
   uscirf2025tajikistan: *id078
-  morningstarnews2026: *id015
+  morningstarnews2026: *id016
   infochretienne: *id011
   fides:
     title: Agenzia Fides - Pontifical Mission Societies News
@@ -25011,7 +24971,7 @@ sources:
     title: Christian Solidarity Worldwide - Persecution Reports
     url: https://www.csw.org.uk/
     date: '2026'
-  icc2026: *id014
+  icc2026: *id015
   forum18: *id025
   mec: *id021
   bitterwinter: *id026
@@ -25030,13 +24990,13 @@ sources:
     title: Amnesty International
     url: https://www.amnesty.org/
     date: '2026'
-  barnabas: *id018
-  csi: *id016
+  barnabas: *id019
+  csi: *id017
   cna: *id012
   hrwf: *id013
-  adf: *id017
+  adf: *id018
   wea: *id024
-  jubilee: *id019
+  jubilee: *id020
   statedepartment2023afghanistan: *id079
   odwwl2025archiveafghanistan: *id080
   statedepartment2023archiveafghanistan:
@@ -25580,83 +25540,83 @@ sources:
     date: '2023'
 fetched:
   natural_earth_geojson: data/fetched/natural_earth_110m.geojson
-  generated_at: 2026-12-31 14:21 UTC
+  generated_at: 2027-01-01 14:55 UTC
   source_statuses:
   - name: aciprensa
     status: ok
-    fetched_at: '2026-12-31T14:20:57.403244+00:00'
+    fetched_at: '2027-01-01T14:55:10.754629+00:00'
     message: null
   - name: acn
     status: ok
-    fetched_at: '2026-12-31T14:20:35.072098+00:00'
+    fetched_at: '2027-01-01T14:54:19.245307+00:00'
     message: null
   - name: adf
     status: ok
-    fetched_at: '2026-12-31T14:20:59.680013+00:00'
+    fetched_at: '2027-01-01T14:55:12.335659+00:00'
     message: null
   - name: amnesty
     status: ok
-    fetched_at: '2026-12-31T14:20:50.183272+00:00'
+    fetched_at: '2027-01-01T14:55:03.020405+00:00'
     message: null
   - name: barnabas
     status: ok
-    fetched_at: '2026-12-31T14:20:52.755654+00:00'
+    fetched_at: '2027-01-01T14:55:05.472222+00:00'
     message: null
   - name: bitterwinter
     status: ok
-    fetched_at: '2026-12-31T14:20:39.406081+00:00'
+    fetched_at: '2027-01-01T14:54:52.689235+00:00'
     message: null
   - name: chinaaid
     status: failed
-    fetched_at: '2026-12-31T14:20:44.330238+00:00'
+    fetched_at: '2027-01-01T14:54:57.590026+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: cna
     status: ok
-    fetched_at: '2026-12-31T14:20:56.275921+00:00'
+    fetched_at: '2027-01-01T14:55:09.561552+00:00'
     message: null
   - name: csi
     status: ok
-    fetched_at: '2026-12-31T14:20:55.877310+00:00'
+    fetched_at: '2027-01-01T14:55:09.202649+00:00'
     message: null
   - name: csw
     status: ok
-    fetched_at: '2026-12-31T14:20:36.628318+00:00'
+    fetched_at: '2027-01-01T14:54:49.099629+00:00'
     message: null
   - name: fides
     status: failed
-    fetched_at: '2026-12-31T14:20:56.993361+00:00'
+    fetched_at: '2027-01-01T14:55:10.332451+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 404: Not Found'
   - name: forum18
     status: ok
-    fetched_at: '2026-12-31T14:20:38.341984+00:00'
+    fetched_at: '2027-01-01T14:54:51.743748+00:00'
     message: null
   - name: freedomhouse
     status: ok
-    fetched_at: '2026-12-31T14:13:54.206712+00:00'
+    fetched_at: '2027-01-01T14:48:10.347073+00:00'
     message: null
   - name: gcr
     status: ok
-    fetched_at: '2026-12-31T14:20:33.846901+00:00'
+    fetched_at: '2027-01-01T14:54:17.980215+00:00'
     message: null
   - name: gdelt
     status: partial
-    fetched_at: '2026-12-31T14:18:37.472779+00:00'
+    fetched_at: '2027-01-01T14:52:21.491210+00:00'
     message: 1 of 4 queries failed
   - name: hrw
     status: ok
-    fetched_at: '2026-12-31T14:20:49.769945+00:00'
+    fetched_at: '2027-01-01T14:55:02.587183+00:00'
     message: null
   - name: hrwf
     status: ok
-    fetched_at: '2026-12-31T14:20:58.900923+00:00'
+    fetched_at: '2027-01-01T14:55:11.521326+00:00'
     message: null
   - name: icc
     status: ok
-    fetched_at: '2026-12-31T14:20:37.437874+00:00'
+    fetched_at: '2027-01-01T14:54:49.706301+00:00'
     message: null
   - name: infochretienne
     status: ok
-    fetched_at: '2026-12-31T14:20:46.296216+00:00'
+    fetched_at: '2027-01-01T14:54:59.444021+00:00'
     message: null
   - name: ippforb
     status: failed
@@ -25664,44 +25624,44 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: jubilee
     status: ok
-    fetched_at: '2026-12-31T14:21:01.336469+00:00'
+    fetched_at: '2027-01-01T14:55:13.924686+00:00'
     message: null
   - name: mec
     status: ok
-    fetched_at: '2026-12-31T14:20:39.123837+00:00'
+    fetched_at: '2027-01-01T14:54:52.414553+00:00'
     message: null
   - name: morningstarnews
     status: ok
-    fetched_at: '2026-12-31T14:20:25.011300+00:00'
+    fetched_at: '2027-01-01T14:54:09.335104+00:00'
     message: null
   - name: natural_earth_110m
     url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/refs/heads/master/geojson/ne_110m_admin_0_countries.geojson
     status: ok
-    fetched_at: '2026-12-31T14:21:01.700871+00:00'
+    fetched_at: '2027-01-01T14:55:14.270674+00:00'
     message: null
   - name: ohchr
     status: ok
-    fetched_at: '2026-12-31T14:20:24.829760+00:00'
+    fetched_at: '2027-01-01T14:54:09.100889+00:00'
     message: null
   - name: opendoors
     status: ok
-    fetched_at: '2026-12-31T14:13:52.980152+00:00'
+    fetched_at: '2027-01-01T14:48:09.164510+00:00'
     message: null
   - name: osce
     status: failed
-    fetched_at: '2026-12-31T14:20:49.467745+00:00'
+    fetched_at: '2027-01-01T14:55:02.300825+00:00'
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: owid
     status: ok
-    fetched_at: '2026-12-31T14:13:55.824380+00:00'
+    fetched_at: '2027-01-01T14:48:11.954778+00:00'
     message: null
   - name: releaseintl
     status: ok
-    fetched_at: '2026-12-31T14:20:40.442119+00:00'
+    fetched_at: '2027-01-01T14:54:53.798662+00:00'
     message: null
   - name: statedepartment
     status: ok
-    fetched_at: '2026-12-31T14:16:22.289098+00:00'
+    fetched_at: '2027-01-01T14:50:35.614182+00:00'
     message: null
   - name: unsrforb
     status: failed
@@ -25709,23 +25669,23 @@ fetched:
     message: 'fetch failed: HTTPError: HTTP Error 403: Forbidden'
   - name: uscirf
     status: ok
-    fetched_at: '2026-12-31T14:14:33.141130+00:00'
+    fetched_at: '2027-01-01T14:48:48.138897+00:00'
     message: null
   - name: vid
     status: partial
-    fetched_at: '2026-12-31T14:20:32.075911+00:00'
+    fetched_at: '2027-01-01T14:54:15.887928+00:00'
     message: parse_limited
   - name: vom
     status: ok
-    fetched_at: '2026-12-31T14:20:41.304671+00:00'
+    fetched_at: '2027-01-01T14:54:54.679469+00:00'
     message: null
   - name: wea
     status: ok
-    fetched_at: '2026-12-31T14:21:00.571309+00:00'
+    fetched_at: '2027-01-01T14:55:13.254441+00:00'
     message: null
   - name: wikipedia
     status: ok
-    fetched_at: '2026-12-31T14:21:26.075354+00:00'
+    fetched_at: '2027-01-01T14:55:38.776024+00:00'
     message: ok=70 partial=0 failed=0
   data_sources:
     freedom_house: data/fetched/freedom_house.json
